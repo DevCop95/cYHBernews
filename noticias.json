@@ -1,5 +1,29 @@
 [
   {
+    "id": 4145,
+    "fecha": "2026-11-29T06:01:53Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad en KDE Smb4K <4.0.7 permite montar shares SMB v1 y evade parche CVE-2025-66003",
+    "resumen": "CVE-2026-138341 afecta al helper de montaje de Smb4K, habilitando la conexión a recursos SMB 1.0 pese a la mitigación parcial de CVE-2025-66003, lo que expone a ataques de relaying y ejecución de código remoto en entornos Linux.",
+    "url_imagen": "https://images.unsplash.com/photo-1583743493454-f122b10f8920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5MzIxMTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/485104",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2025-66003,cve-2026-138341",
+    "ttps": [
+      {
+        "id": "T1021.002",
+        "name": "SMB/Windows Admin Shares"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2025-66003",
+        "CVE-2026-138341"
+      ]
+    }
+  },
+  {
     "id": 4144,
     "fecha": "2026-11-29T03:01:52Z",
     "categoria": "Ciberseguridad",
