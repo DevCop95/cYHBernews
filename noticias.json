@@ -1,5 +1,68 @@
 [
   {
+    "id": 4155,
+    "fecha": "2026-11-29T21:01:36Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-138309 permite lectura fuera de límites en libnodave 0.8.5",
+    "resumen": "La función _daveSetupReceivedPDU en nodave.c de libnodave 0.8.5 presenta una lectura fuera de límites que puede ser explotada de forma remota; el exploit ya está disponible públicamente. No se ha recibido respuesta del proyecto tras la notificación inicial.",
+    "url_imagen": "https://images.unsplash.com/photo-1568027762272-e4da8b386fe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5ODYwOTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/485189",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-138309",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-138309"
+      ]
+    }
+  },
+  {
+    "id": 4154,
+    "fecha": "2026-11-29T21:01:33Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Microsoft Perception automatiza detección y mitigación de ataques ARTEX en tiempo real",
+    "resumen": "La solución Microsoft Perception convierte informes de amenazas ARTEX en verificaciones de exposición, detecciones y parches priorizados, reduciendo la ventana de ataque a milisegundos. Se integra con SIEM y EDR para respuesta automática en entornos híbridos.",
+    "url_imagen": "https://images.unsplash.com/photo-1768839721176-2fa91fdce725?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5ODYwOTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+    "fuente": "Microsoft Security",
+    "dedup_key": "txt:defending against artex with microsoft perception",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4153,
+    "fecha": "2026-11-29T21:01:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Herramienta web de ofuscación PHP encontrada con backdoor incorporado permite evasión de detección y ejecución remota",
+    "resumen": "Investigadores de DNSBunker.org identificaron un ofuscador PHP en línea que inserta código malicioso oculto, facilitando la implantación de webshells y la evasión de escáneres estáticos. El vector de ataque se basa en la carga de scripts PHP ofuscados que se ejecutan en servidores vulnerables sin validación de entrada.",
+    "url_imagen": "https://images.unsplash.com/photo-1596457233038-45a990575b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5ODYwOTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://isc.sans.edu/diary/rss/33556",
+    "fuente": "SANS ISC",
+    "dedup_key": "txt:backdoored php obfuscator sun nov 29th",
+    "ttps": [
+      {
+        "id": "T1027",
+        "name": "Obfuscated Files or Information"
+      },
+      {
+        "id": "T1059.004",
+        "name": "Unix Shell"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "dnsbunker.org"
+      ]
+    }
+  },
+  {
     "id": 4152,
     "fecha": "2026-11-29T18:02:07Z",
     "categoria": "Ciberseguridad",
