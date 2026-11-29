@@ -1,5 +1,94 @@
 [
   {
+    "id": 4152,
+    "fecha": "2026-11-29T18:02:07Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-138286 permite bypass de autenticación en Telegram Remote-Control Service de ComputerUseAgent",
+    "resumen": "La vulnerabilidad en la función _is_owner_chat del módulo service.py permite a un atacante remoto eludir la autenticación y tomar control del servicio de Telegram. Se corrige en la versión 0.2.0 del agente, recomendada su inmediata actualización.",
+    "url_imagen": "https://images.unsplash.com/photo-1596397125864-8d99cd4af8fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5NzUzMjd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-138286",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-138286",
+    "ttps": [
+      {
+        "id": "T1556",
+        "name": "Modify Authentication Process"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "sha1": [
+        "c3191faadf0922f0a446196a0f4aec6877431a6f"
+      ],
+      "cve": [
+        "CVE-2026-138286"
+      ]
+    }
+  },
+  {
+    "id": 4151,
+    "fecha": "2026-11-29T18:02:00Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Webz.io lanza APIs autoservicio para la dark web con créditos mensuales gratuitos",
+    "resumen": "La plataforma ofrece cinco APIs que permiten a equipos de seguridad detectar cuentas comprometidas, cookies robadas, claves API expuestas y conversaciones clandestinas sobre sus organizaciones, con $5 de crédito gratuito mensual y modelo pay-as-you-go.",
+    "url_imagen": "https://images.unsplash.com/photo-1616329967295-4adbd4660c45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5NzUzMjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:webz io launches self service dark web apis with free monthly credits",
+    "ttps": [],
+    "iocs": {
+      "domain": [
+        "webz.io"
+      ]
+    }
+  },
+  {
+    "id": 4150,
+    "fecha": "2026-11-29T18:00:26Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-138289 permite ejecución de comandos en D-Link DSL-2640B 3.0.6.0.41",
+    "resumen": "La falla en la función SecCfgMngr::setDmzHost del manejador DMZ Host permite inyección de comandos del sistema operativo mediante manipulación remota del parámetro address; el exploit ya está disponible públicamente.",
+    "url_imagen": "https://images.unsplash.com/photo-1534665482403-a909d0d97c67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5NzUyMjZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/485174",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-138289",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-138289"
+      ]
+    }
+  },
+  {
+    "id": 4149,
+    "fecha": "2026-11-29T18:00:25Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "DDoS masivo contra el foro VXUG durante el Día de Acción de Gracias interrumpe el servicio",
+    "resumen": "Un ataque de denegación de servicio distribuido (DDoS) saturó la infraestructura de VXUG en la jornada festiva, provocando la caída del sitio sin detección previa. El incidente evidencia la vulnerabilidad de plataformas de comunidad ante ataques volumétricos cuando la monitorización es reducida.",
+    "url_imagen": "https://images.unsplash.com/photo-1585816193150-a7538a4b2a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5NzUyMjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/vxunderground/9629",
+    "fuente": "TG: vx-underground",
+    "dedup_key": "txt:yeah so p much on thanksgiving someone was ddosing vxug but i didnt notice because it was a holiday",
+    "ttps": [
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1499.001",
+        "name": "OS Exhaustion Flood"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4147,
     "fecha": "2026-11-29T18:00:16Z",
     "categoria": "Ciberseguridad",
