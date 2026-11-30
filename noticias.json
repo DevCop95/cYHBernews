@@ -1,5 +1,109 @@
 [
   {
+    "id": 4183,
+    "fecha": "2026-11-30T21:01:56Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Olmicro lanza modelos híbridos pequeños y eficientes de código abierto para IA",
+    "resumen": "Olmicro presenta una familia de modelos híbridos que combinan arquitectura densa y sparsity, optimizados para ejecución en GPUs de consumo y dispositivos edge, reduciendo costos de inferencia sin sacrificar precisión. Su disponibilidad bajo licencia abierta permite su integración rápida en pipelines de RAG y embeddings en entornos corporativos.",
+    "url_imagen": "https://images.unsplash.com/photo-1674544362969-a4269ef0ea69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNzI1MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://huggingface.co/blog/allenai/olmicro",
+    "fuente": "Hugging Face",
+    "dedup_key": "txt:introducing olmicro small efficient hybrid models built in the open",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4182,
+    "fecha": "2026-11-30T21:01:54Z",
+    "categoria": "IA",
+    "severidad": "INFO",
+    "titulo": "Anthropic publica investigación que podría comprometer criptografía post-cuántica sin afectar cifrados actuales",
+    "resumen": "El estudio de Anthropic explora vulnerabilidades en algoritmos candidatos a criptografía post-cuántica, lo que podría habilitar futuros ataques de agentes con capacidad cuántica, aunque los esquemas de cifrado tradicionales permanecen intactos.",
+    "url_imagen": "https://images.unsplash.com/photo-1792263278178-902c7f7d0324?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNzI1MTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+    "fuente": "Wired Security",
+    "dedup_key": "txt:relax anthropic probably didn t break encryption but it could pose a post quantum threat",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4181,
+    "fecha": "2026-11-30T21:01:49Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Campaña React2Keys explota vulnerabilidad React2Shell en Next.js y roba credenciales de más de 400 organizaciones",
+    "resumen": "Un actor automatiza la explotación de la falla crítica React2Shell en aplicaciones Next.js, extrayendo decenas de miles de credenciales de entornos cloud, plataformas de IA y pipelines CI/CD. El vector combina inyección de código remoto y extracción de tokens de acceso, comprometiendo la cadena de suministro de software.",
+    "url_imagen": "https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNzI1MDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:react2keys campaign plunders org credentials via react2shell",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      },
+      {
+        "id": "T1555.004",
+        "name": "Windows Credential Manager"
+      },
+      {
+        "id": "T1569.002",
+        "name": "Service Execution"
+      },
+      {
+        "id": "T1608.003",
+        "name": "Install Digital Certificate"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4180,
+    "fecha": "2026-11-30T21:01:47Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Weight2Shell permite insertar backdoors en IA que se activan según el hardware específico",
+    "resumen": "Investigadores de CertiK revelan que la técnica Weight2Shell altera el comportamiento de modelos de IA idénticos al cargar los mismos pesos, habilitando puertas traseras que solo se ejecutan en hardware determinado, comprometiendo la integridad de despliegues distribuidos.",
+    "url_imagen": "https://images.unsplash.com/photo-1753513291124-4f615bf1f6de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNzI1MDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:new weight2shell attack hides ai backdoors that activate on specific hardware",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4179,
+    "fecha": "2026-11-30T21:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "dm revela fuga de datos de clientes tras vulnerabilidad en Bazaarvoice",
+    "resumen": "La cadena alemana dm informó que información personal de sus usuarios fue expuesta por una brecha en el servicio de terceros Bazaarvoice, utilizado para gestionar reseñas de productos, lo que implica riesgo de phishing y suplantación de identidad.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNzI1MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:german drugstore dm discloses bazaarvoice customer data breach",
+    "ttps": [
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4178,
     "fecha": "2026-11-30T18:01:38Z",
     "categoria": "IA",
