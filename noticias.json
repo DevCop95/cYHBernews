@@ -1,5 +1,86 @@
 [
   {
+    "id": 4166,
+    "fecha": "2026-11-30T12:01:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Dell Secure Connect Gateway Virtual Edition <5.36.00.16 expone información sensible a atacante local",
+    "resumen": "La vulnerabilidad permite que un atacante con privilegios locales invoque procesos que revelan datos confidenciales del sistema, facilitando la exposición de información sensible. Afecta a todas las instalaciones que ejecuten versiones anteriores a 5.36.00.16 del gateway.",
+    "url_imagen": "https://images.unsplash.com/photo-1664179212804-868bef932d5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNDAxMDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/485402",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-81067",
+    "ttps": [
+      {
+        "id": "T1082",
+        "name": "System Information Discovery"
+      },
+      {
+        "id": "T1005",
+        "name": "Data from Local System"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-81067"
+      ]
+    }
+  },
+  {
+    "id": 4165,
+    "fecha": "2026-11-30T12:01:37Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica en RubyGems permite ejecución remota mediante expresión regular manipulada",
+    "resumen": "Un flaw en la API de push de RubyGems.org permite a cualquier publicador inyectar expresiones regulares maliciosas en los metadatos de un gem, lo que, combinado con un bug de corrupción de memoria en el compilador de regexp de Ruby, conduce a ejecución de código remoto. La vulnerabilidad ha sido parcheada, pero expone un vector de ataque de alto riesgo para la cadena de suministro de Ruby.",
+    "url_imagen": "https://images.unsplash.com/photo-1591910957363-44bd276747cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNDAwOTd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:critical rubygems flaw could have let any gem publisher run code on the registry",
+    "ttps": [
+      {
+        "id": "T1195.001",
+        "name": "Compromise Software Dependencies and Development Tools"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "rubygems.org"
+      ]
+    }
+  },
+  {
+    "id": 4164,
+    "fecha": "2026-11-30T12:01:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-127054 permite XXE y SSRF en Informatica Multidomain MDM 10.5 HF3",
+    "resumen": "La vulnerabilidad XXE (CVE-2026-127054) en el componente REST Business Entity Services permite a un atacante autenticado ejecutar solicitudes HTTP externas (SSRF) y obtener indicios de archivos locales en el servidor. Afecta a la versión 10.5 HF3 de Informatica Multidomain MDM y no dispone aún de parche oficial.",
+    "url_imagen": "https://images.unsplash.com/photo-1567641091594-71640a68f847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNDAwOTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-entidades-externas-xml-en-multidomain-mdm-de-informatica",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-127054",
+    "ttps": [
+      {
+        "id": "T1221",
+        "name": "Template Injection"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-127054"
+      ]
+    }
+  },
+  {
     "id": 4163,
     "fecha": "2026-11-30T09:01:42Z",
     "categoria": "Ciberseguridad",
