@@ -1,5 +1,87 @@
 [
   {
+    "id": 4170,
+    "fecha": "2026-11-30T14:02:34Z",
+    "categoria": "IA",
+    "severidad": "MEDIA",
+    "titulo": "Criptógrafos de élite crean el Cryptography Incident Review Group para anticipar avances de IA en criptoanálisis",
+    "resumen": "Veintiuno expertos en criptografía fundan el CIRG con el objetivo de monitorizar y coordinar respuestas ante posibles vulnerabilidades de RSA y otros esquemas provocadas por IA, pese a la ausencia de evidencia pública de factorización de RSA-2048. El grupo enfocará la detección temprana, la divulgación responsable y la migración a algoritmos post-cuánticos si se confirma el riesgo.",
+    "url_imagen": "https://images.unsplash.com/photo-1763110305836-17790330be78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNDczNTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/seguridad/varios-criptografos-destacados-mundo-crean-comite-crisis-para-dia-que-ia-rompa-cifrado-rsa-hay-quien-dice-que-ha-pasado",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:varios de los criptografos mas destacados del mundo crean un comite de crisis para prepararse ante un posible avance de ia contra rsa",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4169,
+    "fecha": "2026-11-30T14:02:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "JERA, la mayor generadora de energía de Japón, confirma acceso no autorizado a sus sistemas",
+    "resumen": "Un actor no identificado comprometió la infraestructura de TI de JERA, potencialmente exponiendo datos operativos críticos y planteando riesgos de interrupción del suministro eléctrico. La empresa está activando protocolos de respuesta y notifica a autoridades regulatorias.",
+    "url_imagen": "https://images.unsplash.com/photo-1624718666169-674e3779c524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNDczNTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/japan-jera-cyberattack-energy",
+    "fuente": "The Record",
+    "dedup_key": "txt:japan s jera power company says it was hacked",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4168,
+    "fecha": "2026-11-30T14:02:27Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica en RabbitMQ OAuth2 permite acceso administrativo sin credenciales",
+    "resumen": "Una falla en el plugin de gestión OAuth2 de RabbitMQ permite a cualquier actor que alcance el puerto de gestión generar tokens privilegiados sin autenticación, afectando versiones anteriores a 4.4.1 y 4.3.8. Los parches fueron publicados el 16 de noviembre, mitigando el riesgo de escalada de privilegios en entornos de mensajería.",
+    "url_imagen": "https://images.unsplash.com/photo-1685716851721-7e1419f2db18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNDczNDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:critical rabbitmq oauth2 flaw could grant admin access without credentials",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1548",
+        "name": "Abuse Elevation Control Mechanism"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4167,
+    "fecha": "2026-11-30T14:02:24Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Desbordamiento de búfer crítico en router D-Link DI-8100 permite ejecución remota sin autenticación (CVE-2026-138391)",
+    "resumen": "Vulnerabilidad heap-based overflow en el servicio web jhttpd del DI-8100 permite a un atacante remoto corromper memoria, provocar DoS y ejecutar código arbitrario, sin necesidad de credenciales. El modelo está fuera de soporte y no existe parche, por lo que se recomienda su sustitución inmediata.",
+    "url_imagen": "https://images.unsplash.com/photo-1646215957764-f7bfe45d0c67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNDczNDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-el-router-di-8100-de-d-link",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-138391",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-138391"
+      ]
+    }
+  },
+  {
     "id": 4166,
     "fecha": "2026-11-30T12:01:43Z",
     "categoria": "Ciberseguridad",
