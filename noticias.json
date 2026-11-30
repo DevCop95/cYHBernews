@@ -1,5 +1,40 @@
 [
   {
+    "id": 4160,
+    "fecha": "2026-11-30T06:01:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-138387 permite omisión de autenticación en Claude-devtools HTTP Server hasta v0.5.0",
+    "resumen": "La vulnerabilidad en la función HttpServer.start de claude-devtools (≤ 0.5.0) elimina la verificación de credenciales, permitiendo a un atacante local ejecutar código sin autenticación. El exploit está publicado y podría ser reutilizado en entornos de desarrollo que integren herramientas de IA.",
+    "url_imagen": "https://images.unsplash.com/flagged/photo-1550949078-fbd850f36ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwMTg0OTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/485275",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-138387",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1556",
+        "name": "Modify Authentication Process"
+      },
+      {
+        "id": "T1548",
+        "name": "Abuse Elevation Control Mechanism"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-138387"
+      ]
+    }
+  },
+  {
     "id": 4159,
     "fecha": "2026-11-30T03:01:45Z",
     "categoria": "Ciberseguridad",
