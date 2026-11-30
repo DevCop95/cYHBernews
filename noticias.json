@@ -1,5 +1,92 @@
 [
   {
+    "id": 4178,
+    "fecha": "2026-11-30T18:01:38Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Obsidian habilita conectores oficiales para agentes IA y permite acceso directo a notas en la bóveda",
+    "resumen": "La nueva suite de siete plugins de código abierto permite que modelos como Claude o ChatGPT lean y escriban en los archivos de Obsidian, exponiendo riesgos de privacidad y vectores de inyección de prompts si se usan agentes en la nube sin control.",
+    "url_imagen": "https://images.unsplash.com/photo-1717501217912-933d2792d493?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNjE2OTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/robotica-e-ia/obsidian-no-queria-meter-a-ia-su-app-asi-que-encontro-solucion-que-sean-agentes-quienes-aprendan-a-usar-obsidian",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:obsidian no queria meter una ia nativa en su app de notas en su lugar ahora deja conectar agentes para que cada usuario decida",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4177,
+    "fecha": "2026-11-30T18:01:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "TrojanPony compromete herramientas de codificación IA y propaga malware en más de 400 repositorios",
+    "resumen": "El grupo detrás de TrojanPony inserta payloads maliciosos en plugins de agentes de codificación IA, como Copilot, logrando la distribución de MopsStealer a través de más de 400 repositorios de código. La cadena de suministro se ve afectada, incrementando el riesgo de exfiltración de credenciales y ejecución de ransomware.",
+    "url_imagen": "https://images.unsplash.com/photo-1593407088324-762bb4a610e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNjE2OTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:trojanpony targets ai coding tools sends malware galloping across 400 repos",
+    "ttps": [
+      {
+        "id": "T1195.001",
+        "name": "Compromise Software Dependencies and Development Tools"
+      },
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4176,
+    "fecha": "2026-11-30T18:01:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "GreedyRat compromete Android TV Boxes y vende ancho de banda mediante apps legítimas",
+    "resumen": "El botnet GreedyRat secuestra dispositivos Android TV económicos, ejecuta de 6 a 8 aplicaciones de compartición de ancho de banda como Pawns.app, Honeygain y Repocket, y monetiza el tráfico de los usuarios sin su conocimiento, creando una amenaza persistente de abuso de recursos de red.",
+    "url_imagen": "https://images.unsplash.com/photo-1585835301403-3046a2509a12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNjE2OTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:greedyrat botnet turns hijacked android tv boxes into cash via legitimate bandwidth sharing apps",
+    "ttps": [
+      {
+        "id": "T1496",
+        "name": "Resource Hijacking"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4175,
+    "fecha": "2026-11-30T18:01:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hackers explotan vulnerabilidad crítica WP Rocket (CVE-2026-125812) para ejecutar PHP en WordPress",
+    "resumen": "Se está aprovechando activamente una falla de ejecución remota de código en el plugin de caché WP Rocket, permitiendo a los atacantes inyectar y ejecutar código PHP arbitrario en sitios WordPress comprometidos. El vector de ataque se basa en peticiones HTTP manipuladas que desencadenan la carga de payloads maliciosos, exponiendo datos y posibilitando la instalación de ransomware o backdoors.",
+    "url_imagen": "https://images.unsplash.com/photo-1543148898-0a32d4cf6d1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwNjE2OTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "cve:cve-2026-125812",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1105",
+        "name": "Ingress Tool Transfer"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-125812"
+      ]
+    }
+  },
+  {
     "id": 4174,
     "fecha": "2026-11-30T15:01:46Z",
     "categoria": "Ciberseguridad",
