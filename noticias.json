@@ -1,5 +1,59 @@
 [
   {
+    "id": 4163,
+    "fecha": "2026-11-30T09:01:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-138392 permite inyección de comandos remota en routers Tenda CP3 Pro 27.5.52.101",
+    "resumen": "La vulnerabilidad en la función CNetApp::OnConfigNetwork del binario /bin/Kylin permite a un atacante remoto ejecutar comandos arbitrarios con privilegios de sistema, exponiendo a los dispositivos Tenda a compromisos críticos. Se recomienda aplicar el parche del fabricante y bloquear tráfico de gestión no autorizado.",
+    "url_imagen": "https://images.unsplash.com/photo-1609602420235-b1be6de11059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwMjkzMDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-138392",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-138392",
+    "ttps": [
+      {
+        "id": "T1059.008",
+        "name": "Network Device CLI"
+      }
+    ],
+    "iocs": {
+      "ipv4": [
+        "27.5.52.101"
+      ],
+      "cve": [
+        "CVE-2026-138392"
+      ]
+    }
+  },
+  {
+    "id": 4162,
+    "fecha": "2026-11-30T09:01:36Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Llega Bel-0, el primer LLM con cifrado homomórfico completo pero con rendimiento limitado",
+    "resumen": "Bel-0 implementa fully homomorphic encryption (FHE) para ofrecer procesamiento de datos totalmente privado en un modelo de lenguaje, aunque su latencia extrema restringe su uso práctico. Representa un posible avance para herramientas de IA confidenciales, pero su velocidad insuficiente impide la adopción inmediata.",
+    "url_imagen": "https://images.unsplash.com/photo-1793030880709-d16d3cd065ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwMjkyOTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "fuente": "Wired Security",
+    "dedup_key": "txt:an actual end to end encrypted ai chatbot has arrived sort of",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4161,
+    "fecha": "2026-11-30T09:01:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Malware Android apunta a 182 bancos y usa IA para identificar víctimas con más dinero",
+    "resumen": "Investigadores de CloudSEK revelaron Godfather Tech, un malware bancario y cripto para Android que suplantó a 182 entidades financieras en 56 países y emplea algoritmos de IA para priorizar usuarios con mayores saldos. El código fuente expuesto indica una oferta comercial de servicio de malware como plataforma (MaaS), incrementando el riesgo de fraude financiero y robo de criptomonedas.",
+    "url_imagen": "https://images.unsplash.com/photo-1611418636162-eb07ae0aa4a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwMjkyOTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:android malware targets 182 banks and uses ai to find victims with the most money",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4160,
     "fecha": "2026-11-30T06:01:30Z",
     "categoria": "Ciberseguridad",
