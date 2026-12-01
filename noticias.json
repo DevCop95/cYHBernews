@@ -1,5 +1,103 @@
 [
   {
+    "id": 4192,
+    "fecha": "2026-12-01T03:02:00Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-140094 permite escalada de privilegios en OpenShift API Server por validación incompleta",
+    "resumen": "La vulnerabilidad en openshift-apiserver omite la verificación de grupos al crear TemplateInstance, permitiendo a un atacante autenticado con permisos de creación de plantillas forjar membresías de grupos administrativos y lograr escalada de privilegios. El controlador de OpenShift confía en esos grupos no validados, lo que puede resultar en control total del clúster.",
+    "url_imagen": "https://images.unsplash.com/photo-1606606767399-01e271823a2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwOTQxMjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/488277",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-140094",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-140094"
+      ]
+    }
+  },
+  {
+    "id": 4191,
+    "fecha": "2026-12-01T03:01:58Z",
+    "categoria": "IA",
+    "severidad": "INFO",
+    "titulo": "Claude de Anthropic propone algoritmo cuántico que debilita ML-KEM y ML-DSA",
+    "resumen": "Un modelo interno de investigación de Claude ha generado un algoritmo teórico capaz de reducir el coste computacional de atacar los estándares poscuánticos ML-KEM y ML-DSA, aunque aún requiere recursos cuánticos inalcanzables para ser práctico. El hallazgo alerta a la comunidad criptográfica y sugiere acelerar la diversificación de algoritmos antes de la adopción masiva.",
+    "url_imagen": "https://images.unsplash.com/photo-1675557009317-bb59e35aba82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwOTQxMTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/robotica-e-ia/anthropic-ha-desvelado-su-hallazgo-claude-ha-descubierto-ataque-teorico-fundamentos-dos-estandares-poscuanticos",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:anthropic ha desvelado su hallazgo claude ha descubierto un ataque teorico contra los fundamentos de dos estandares poscuanticos",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4190,
+    "fecha": "2026-12-01T03:01:57Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Grupo de amenaza apunta a sistemas de control industrial expuestos en el sector de agua y saneamiento",
+    "resumen": "Se detectó una campaña dirigida a PLC y SCADA expuestos en redes públicas de plantas de tratamiento de agua, explotando vulnerabilidades de acceso remoto y técnicas de phishing para comprometer la disponibilidad del servicio. El ataque destaca la necesidad de segmentación de red y monitoreo continuo en infraestructuras críticas.",
+    "url_imagen": "https://images.unsplash.com/photo-1542255034-288a8a58a2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwOTQxMTd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:the evolution of cyberav3ngers water and wastewater systems targeting",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1021",
+        "name": "Remote Services"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4189,
+    "fecha": "2026-12-01T03:01:52Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "1Password sufre brecha, iPhone vulnerado y Drupal expone exploits críticos en la semana",
+    "resumen": "La filtración de credenciales de 1Password expone miles de usuarios; se detectan vulnerabilidades activas en iOS que permiten ejecución remota y varios CVE de Drupal que permanecen sin parchear, aumentando la superficie de ataque para actores de APT.",
+    "url_imagen": "https://images.unsplash.com/photo-1618060932014-4deda4932554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwOTQxMTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:weekly recap 1password breach iphone attacks drupal exploits and the encryption backdoor battle",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1555",
+        "name": "Credentials from Password Stores"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4188,
     "fecha": "2026-12-01T00:02:10Z",
     "categoria": "Ciberseguridad",
@@ -29412,33 +29510,6 @@
     "dedup_key": "txt:apple plans tighter macos full disk access controls over ai agent data access",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 2946,
-    "fecha": "2026-10-05T13:05:24Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad crítica CVE-2026-61500 en Rejetto HFS permite secuestro de sesión y ejecución remota de código",
-    "resumen": "La falla afecta a versiones 3.0.0-3.2.0 de Rejetto HTTP File Server y permite a un atacante falsificar la cookie de administrador para ejecutar código arbitrario en el servidor, con explotación activa en la wild. Se recomienda actualizar a la versión 3.2.1 y restringir el acceso externo.",
-    "url_imagen": "https://images.unsplash.com/photo-1592609930961-219235eded71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTEyMDU1MjV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://unaaldia.hispasec.com/una-vulnerabilidad-critica-en-rejetto-hfs-permite-falsificar-sesiones-de-administrador-y-ejecutar-codigo/?utm_source=rss&utm_medium=rss&utm_campaign=una-vulnerabilidad-critica-en-rejetto-hfs-permite-falsificar-sesiones-de-administrador-y-ejecutar-codigo",
-    "fuente": "Una al Día (Hispasec)",
-    "dedup_key": "cve:cve-2026-61500",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1539",
-        "name": "Steal Web Session Cookie"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-61500"
-      ]
-    }
   },
   {
     "id": 2945,
