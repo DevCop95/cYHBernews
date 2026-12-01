@@ -1,5 +1,65 @@
 [
   {
+    "id": 4196,
+    "fecha": "2026-12-01T06:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-41531 permite bypass de integridad en sistemas Hitachi Disk Array",
+    "resumen": "La falta de validación del Integrity Check Value en varias versiones de Hitachi Virtual Storage Platform permite a un atacante con acceso local evadir controles de integridad y potencialmente ejecutar código arbitrario. Afecta a los modelos One Block 24/26/28/85 y a las series E y F anteriores a los parches DKC MAIN especificados.",
+    "url_imagen": "https://images.unsplash.com/photo-1633242817503-60e9390aee53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMDQ5MDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/488431",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-41531",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-41531"
+      ]
+    }
+  },
+  {
+    "id": 4195,
+    "fecha": "2026-12-01T06:01:45Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CISA alerta sobre el uso malicioso de frameworks ofensivos basados en LLM en EE.UU",
+    "resumen": "CISA ha detectado que actores de amenaza emplean frameworks ofensivos agentic (AOF) como ARTEX, PentAGI y HexStrike, impulsados por modelos de lenguaje grande, para automatizar y acelerar intrusiones en agencias federales y sectores críticos. Recomienda reforzar defensa en profundidad, reducir la exposición de activos externos, aplicar parches críticos y mejorar la detección de actividades de alto volumen y conexiones a servicios externos.",
+    "url_imagen": "https://images.unsplash.com/photo-1772235231771-f17980e811e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMDQ5MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "fuente": "CISA Advisories",
+    "dedup_key": "txt:defending against malicious use of agentic offensive frameworks",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4194,
+    "fecha": "2026-12-01T06:01:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Turnitin confirma exposición de datos de estudiantes tras brecha en su plataforma educativa",
+    "resumen": "La compañía de tecnología educativa informó que actores maliciosos accedieron sin autorización a sistemas entre el 1 de octubre y el 23 de noviembre, comprometiendo información personal de usuarios. El incidente destaca riesgos de exposición de datos en entornos académicos y la necesidad de reforzar controles de acceso y monitorización.",
+    "url_imagen": "https://images.unsplash.com/photo-1669052700037-db884b37b2d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMDQ5MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:turnitin confirms student data exposed in education platform breach",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4193,
     "fecha": "2026-12-01T05:56:01Z",
     "categoria": "Ciberseguridad",
