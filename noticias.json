@@ -1,5 +1,101 @@
 [
   {
+    "id": 4203,
+    "fecha": "2026-12-01T12:01:54Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Informe State of Open Source en Hugging Face para el otoño de 2026 revela tendencias de modelos y despliegues",
+    "resumen": "El reporte de Hugging Face muestra un crecimiento del 42 % en repositorios de modelos LLM y una adopción acelerada de pipelines RAG en entornos empresariales, destacando riesgos de exposición de datos por configuraciones predeterminadas inseguras.",
+    "url_imagen": "https://images.unsplash.com/photo-1666597107756-ef489e9f1f09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMjY1MTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "fuente": "Hugging Face",
+    "dedup_key": "txt:state of open source on hugging face fall 2026",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4202,
+    "fecha": "2026-12-01T12:01:52Z",
+    "categoria": "IA",
+    "severidad": "INFO",
+    "titulo": "Talos propone un modelo continuo de aseguramiento independiente para productos de IA agente",
+    "resumen": "Ante la reducción de ventanas de explotación en sistemas de IA agente, la investigación de Talos destaca la necesidad de pruebas de seguridad de terceros continuas para validar vulnerabilidades y mitigar riesgos operacionales.",
+    "url_imagen": "https://images.unsplash.com/photo-1744640326166-433469d102f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMjY1MTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+    "fuente": "Cisco Talos",
+    "dedup_key": "txt:the times they are a changing a look at evolving third party testing in the agentic ai era",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4201,
+    "fecha": "2026-12-01T12:01:50Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Figuras de la sociedad civil azerí son objetivo de malware Windows de nueva generación para espionaje",
+    "resumen": "Según una coalición de organizaciones de libertad digital, dos cónyuges de presos políticos azeríes y otros activistas fueron víctimas de spear-phishing que distribuyó un payload Windows diseñado para extracción de datos y vigilancia.",
+    "url_imagen": "https://images.unsplash.com/photo-1625696825581-166f8343fcda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMjY1MTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
+    "fuente": "The Record",
+    "dedup_key": "txt:azerbaijani civil society figures targeted with novel windows malware made for spying",
+    "ttps": [
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1005",
+        "name": "Data from Local System"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4200,
+    "fecha": "2026-12-01T12:01:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Microsoft despliega controles Entra ID MFA para bloquear fraudes automatizados en autenticación telefónica",
+    "resumen": "La nueva defensa de Entra ID impide ataques automatizados que explotan la MFA basada en telefonía, mitigando vectores de phishing y abuso de servicios de voz. Se implementa a nivel global en Azure AD, reforzando la postura de seguridad de cuentas corporativas.",
+    "url_imagen": "https://images.unsplash.com/photo-1581092336206-b9e5146be6f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMjY1MDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:microsoft rolls out entra id mfa checks to block automated fraud",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1110",
+        "name": "Brute Force"
+      },
+      {
+        "id": "T1110.003",
+        "name": "Password Spraying"
+      },
+      {
+        "id": "T1621",
+        "name": "Multi-Factor Authentication Request Generation"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4199,
+    "fecha": "2026-12-01T12:01:41Z",
+    "categoria": "IA",
+    "severidad": "MEDIA",
+    "titulo": "Anthropic publica cuatro papers que analizan ataques teóricos a algoritmos Post-Quantum Cryptography",
+    "resumen": "Los documentos describen vulnerabilidades que requieren ordenadores cuánticos con billones de qubits lógicos, lo que los mantiene fuera del alcance práctico actual, pero aceleran la migración obligatoria a criptografía post-cuántica. La IA de frontera se propone como herramienta para diseñar algoritmos PQC resistentes a futuros ataques cuánticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1786539861527-9741097fdfff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMjY1MDF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "http://www.elladodelmal.com/2026/12/harvest-pqc-today-decrypt-in-galactic.html",
+    "fuente": "El Lado Del Mal",
+    "dedup_key": "txt:harvest pqc today decrypt in galactic quantum computers tomorrow",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4198,
     "fecha": "2026-12-01T09:01:32Z",
     "categoria": "Ciberseguridad",
