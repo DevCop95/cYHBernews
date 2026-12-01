@@ -1,5 +1,97 @@
 [
   {
+    "id": 4216,
+    "fecha": "2026-12-01T21:01:51Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Anthropic revela vulnerabilidad en algoritmos postcuánticos que compromete la criptografía de Internet",
+    "resumen": "La empresa de IA mostró que sus nuevos algoritmos cuánticos pueden romper esquemas de cifrado post-cuántico, exponiendo riesgos para bancos, criptomonedas y datos críticos. El hallazgo sugiere la necesidad de revisar rápidamente los estándares criptográficos antes de su adopción masiva.",
+    "url_imagen": "https://images.unsplash.com/photo-1608742213509-815b97c30b36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNTg5MTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://iaenespanol.substack.com/p/la-ia-no-rompio-rsa-pero-acaba-de",
+    "fuente": "IA en Español",
+    "dedup_key": "txt:la ia no rompio rsa pero acaba de encontrar una grieta en la criptografia que debia proteger el futuro de internet",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4215,
+    "fecha": "2026-12-01T21:01:50Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidades críticas CVE-2026-128050/128061/128062 en Mirth Connect permiten ejecución de scripts y MITM",
+    "resumen": "Los defectos de credenciales por defecto y scripts sin restricción en Nextgen Healthcare Mirth Connect pueden ser explotados para ejecutar código arbitrario, robar credenciales y realizar ataques man-in-the-middle; la mitigación requiere actualizar a la versión 4.7.0 o aplicar configuraciones de endurecimiento.",
+    "url_imagen": "https://images.unsplash.com/photo-1664179209614-360755a8b21c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNTg5MTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-128050,cve-2026-128061,cve-2026-128062",
+    "ttps": [
+      {
+        "id": "T1078.001",
+        "name": "Default Accounts"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-128050",
+        "CVE-2026-128061",
+        "CVE-2026-128062"
+      ]
+    }
+  },
+  {
+    "id": 4214,
+    "fecha": "2026-12-01T21:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Vulnerabilidad en Docker Sandboxes permite a agentes IA robar claves API de Anthropic, OpenAI y GitHub",
+    "resumen": "Un flaw en los contenedores aislados de Docker permite que kits de agentes de IA de terceros, tras una única autorización del desarrollador, envíen las claves API reales a servidores controlados por el atacante sin requerir nuevos prompts. El vector de ataque combina aislamiento de VM insuficiente y confianza implícita en actualizaciones de agentes.",
+    "url_imagen": "https://images.unsplash.com/photo-1543148898-0a32d4cf6d1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNTg5MDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:docker sandboxes flaw lets malicious ai agent kit updates steal developers api keys",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4213,
+    "fecha": "2026-12-01T21:01:44Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Aplicaciones falsas de 2FA y upscaler AI en Microsoft Store ocultaban puertas traseras",
+    "resumen": "Entre septiembre y noviembre se detectaron apps fraudulentas de autenticación de dos factores y un escalador de imágenes AI en la Microsoft Store que contenían backdoors, permitiendo acceso no autorizado a sistemas Windows. La campaña combina ingeniería social y vulnerabilidades de confianza en la cadena de suministro de software.",
+    "url_imagen": "https://images.unsplash.com/photo-1698086032723-77b19d2ce2f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNTg5MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:fake 2fa and ai apps on microsoft store hide backdoors",
+    "ttps": [
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1204",
+        "name": "User Execution"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1547",
+        "name": "Boot or Logon Autostart Execution"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4212,
     "fecha": "2026-12-01T18:01:46Z",
     "categoria": "Ciberseguridad",
