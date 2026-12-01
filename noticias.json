@@ -1,5 +1,123 @@
 [
   {
+    "id": 4212,
+    "fecha": "2026-12-01T18:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CISA alerta sobre múltiples ataques con marcos ofensivos de IA contra agencias federales y estatales",
+    "resumen": "La agencia de ciberseguridad federal emitió un advisory que identifica el uso de plataformas de IA agente, como Artex y Cairn, en campañas de explotación dirigidas a sistemas gubernamentales, señalando vectores de ataque automatizados y generación de payloads.",
+    "url_imagen": "https://images.unsplash.com/photo-1719400471588-575b23e27bd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNDgxMDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+    "fuente": "The Record",
+    "dedup_key": "txt:cisa responding to numerous ai attacks on federal state agencies",
+    "ttps": [
+      {
+        "id": "T1105",
+        "name": "Ingress Tool Transfer"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1608.003",
+        "name": "Install Digital Certificate"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4211,
+    "fecha": "2026-12-01T18:01:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Grupo pro-Irán despliega plataforma de ataque contra sistemas de agua estadounidenses",
+    "resumen": "El actor conocido como CyberAv3ngers ha evolucionado de defaceos a comprometer controladores OT PLC de múltiples proveedores, apuntando a infraestructuras críticas de suministro de agua en EE. UU. La campaña sugiere uso de técnicas de movimiento lateral y manipulación de protocolos industriales para interrumpir operaciones.",
+    "url_imagen": "https://images.unsplash.com/photo-1504139969750-3244f9258fce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNDgxMDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:pro iran adversary builds attack platform to target us water systems",
+    "ttps": [
+      {
+        "id": "T1021.006",
+        "name": "Windows Remote Management"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1069.001",
+        "name": "Local Groups"
+      },
+      {
+        "id": "T1489",
+        "name": "Service Stop"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4210,
+    "fecha": "2026-12-01T18:01:41Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "WhatsApp insta a usuarios de iPhone a actualizar iOS por vulnerabilidad que permite malware vía web",
+    "resumen": "Se detectó una vulnerabilidad en versiones antiguas de iOS que permite la ejecución de malware al visitar sitios web maliciosos, comprometiendo todas las aplicaciones, incluido WhatsApp; la actualización inmediata del sistema operativo es crítica para mitigar el riesgo.",
+    "url_imagen": "https://images.unsplash.com/photo-1669054626218-f0b57b8ec632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNDgxMDF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:whatsapp to force iphone users to update ios as website based malware attacks spread",
+    "ttps": [
+      {
+        "id": "T1189",
+        "name": "Drive-by Compromise"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4209,
+    "fecha": "2026-12-01T18:01:39Z",
+    "categoria": "IA",
+    "severidad": "INFO",
+    "titulo": "Anthropic recibe críticas por divulgar investigación de IA que supuestamente rompe RSA-2048",
+    "resumen": "La empresa de IA Anthropic publicó resultados que afirman que un modelo de lenguaje avanzado logró vulnerar RSA-2048, generando alarma en la comunidad de seguridad y cuestionamientos sobre la responsabilidad de divulgar técnicas de criptoanálisis asistidas por IA.",
+    "url_imagen": "https://images.unsplash.com/photo-1736430043488-0c369959a5c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNDgxMDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:anthropic cryptography disclosure draws backlash after rsa panic",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4208,
+    "fecha": "2026-12-01T18:01:36Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Omisión de autenticación crítica en phpMiniAdmin (CVE-2026-129715) permite acceso remoto sin credenciales",
+    "resumen": "La vulnerabilidad de tipo authentication bypass en phpMiniAdmin versiones 1.9.150108-1.9.240801 permite a un atacante remoto evadir la autenticación mediante comparación no estricta de contraseñas, obteniendo acceso administrativo y ejecución de consultas SQL. No existe parche disponible, lo que eleva el riesgo de explotación en entornos expuestos.",
+    "url_imagen": "https://images.unsplash.com/photo-1583743493454-f122b10f8920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNDgwOTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-phpminiadmin-de-osalabs",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-129715",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1556",
+        "name": "Modify Authentication Process"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-129715"
+      ]
+    }
+  },
+  {
     "id": 4207,
     "fecha": "2026-12-01T15:02:25Z",
     "categoria": "Ciberseguridad",
