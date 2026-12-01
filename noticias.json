@@ -1,5 +1,108 @@
 [
   {
+    "id": 4207,
+    "fecha": "2026-12-01T15:02:25Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-137180 permite ejecución remota de código en Breeze antes de la versión 0.115.0",
+    "resumen": "La vulnerabilidad en el agente de Breeze sustituye marcadores {{param}} con cadenas sin sanitizar, permitiendo a usuarios con permiso scripts:execute inyectar código vía POST /scripts/:id/execute, la herramienta AI run_script o la acción automation run_script, eludiendo la lista de denegación. Impacta la integridad de sistemas gestionados remotamente y requiere actualización inmediata.",
+    "url_imagen": "https://images.unsplash.com/photo-1607971584791-aca00eb17fd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzczNDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-137180",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-137180",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      },
+      {
+        "id": "T1059.004",
+        "name": "Unix Shell"
+      },
+      {
+        "id": "T1059.003",
+        "name": "Windows Command Shell"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-137180"
+      ]
+    }
+  },
+  {
+    "id": 4206,
+    "fecha": "2026-12-01T15:02:17Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Descubrimiento de IA que rompe cifrado no representa amenaza inmediata para la criptografía actual",
+    "resumen": "Investigadores afirman que el modelo de IA citado no vulnera los estándares criptográficos ampliamente desplegados; el hallazgo es puramente teórico y no habilita vectores de ataque prácticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1780253256194-34e5867ccb8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzczMzd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat",
+    "fuente": "The Record",
+    "dedup_key": "txt:ai encryption breaking discovery is not a threat cryptographers say",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4205,
+    "fecha": "2026-12-01T15:02:14Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hackers inundan Hugging Face y GitHub con más de 5 000 páginas falsas de cheats que distribuyen malware",
+    "resumen": "Se detectaron 3 501 espacios en Hugging Face y repositorios en GitHub que alojan páginas de trucos de juegos falsos, redirigiendo a usuarios a un payload Windows que roba contraseñas de navegador, cookies y sesiones de juego. El ataque apunta a la cadena de suministro de IA, explotando la confianza en plataformas de código abierto para distribuir malware.",
+    "url_imagen": "https://images.unsplash.com/photo-1773245148692-bb4fa68e26fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzczMzR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:hackers flood hugging face and github with 5 000 fake game cheat malware lures",
+    "ttps": [
+      {
+        "id": "T1195.001",
+        "name": "Compromise Software Dependencies and Development Tools"
+      },
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      },
+      {
+        "id": "T1539",
+        "name": "Steal Web Session Cookie"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4204,
+    "fecha": "2026-12-01T15:02:07Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-97631 permite ejecución remota en firmware PXE de HPE",
+    "resumen": "Un desbordamiento de búfer en el controlador PXE de TianoCore EDK II afecta a múltiples servidores ProLiant, posibilitando a un atacante sin credenciales ejecutar código en UEFI o bloquear el arranque antes del SO. Se requiere aplicar las actualizaciones de BIOS publicadas por HPE de inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1740560051546-bdcc3ee72def?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMzczMjd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-productos-de-hpe",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-97631",
+    "ttps": [
+      {
+        "id": "T1542.003",
+        "name": "Bootkit"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-97631"
+      ]
+    }
+  },
+  {
     "id": 4203,
     "fecha": "2026-12-01T12:01:54Z",
     "categoria": "IA",
