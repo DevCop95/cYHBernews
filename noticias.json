@@ -1,5 +1,67 @@
 [
   {
+    "id": 4228,
+    "fecha": "2026-12-02T06:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-59041 permite escalada local de privilegios por confused deputy en GrammaticalInflectionService",
+    "resumen": "La vulnerabilidad CVE-2026-59041 en el método setRequestedApplicationGrammaticalGender de GrammaticalInflectionService.java permite un bypass de permisos sin interacción del usuario, facilitando escalada de privilegios local. No se requieren privilegios de ejecución adicionales para su explotación.",
+    "url_imagen": "https://images.unsplash.com/photo-1719255417989-b6858e87359e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxOTEzMDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/490783",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-59041",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-59041"
+      ]
+    }
+  },
+  {
+    "id": 4227,
+    "fecha": "2026-12-02T06:01:44Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-137286 permite a atacante remoto sin autenticación comprometer HPE Networking Central On-Premises",
+    "resumen": "La vulnerabilidad de credenciales codificadas en HPE Networking Central On-Premises (COP) otorga acceso remoto no autenticado para leer o modificar datos sensibles, con CVSS 10.0. Requiere parcheo inmediato y revisión de credenciales estáticas.",
+    "url_imagen": "https://images.unsplash.com/photo-1618060931775-18ed14951776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxOTEzMDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-137286",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-137286",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      },
+      {
+        "id": "T1552.001",
+        "name": "Credentials In Files"
+      },
+      {
+        "id": "T1565.001",
+        "name": "Stored Data Manipulation"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-137286"
+      ]
+    }
+  },
+  {
     "id": 4226,
     "fecha": "2026-12-02T03:09:16Z",
     "categoria": "Ciberseguridad",
