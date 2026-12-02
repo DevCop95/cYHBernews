@@ -1,5 +1,84 @@
 [
   {
+    "id": 4240,
+    "fecha": "2026-12-02T18:01:47Z",
+    "categoria": "IA",
+    "severidad": "ALTA",
+    "titulo": "Neural Override, RAT de Python con IA que planifica ataques y compromete sistemas SCADA",
+    "resumen": "Unidad 42 describe un RAT Windows que emplea modelos de IA para generar campañas de ransomware, DDoS y robo de credenciales, comunicándose vía Telegram y apuntando a infraestructuras SCADA críticas. El uso de IA para la automatización de vectores de ataque eleva el riesgo de compromisos en entornos industriales.",
+    "url_imagen": "https://images.unsplash.com/photo-1751448582395-27fc57293f1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyMzQ1MDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:neural override the evolution of a python rat that uses ai to plan its own attacks and target scada systems",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4239,
+    "fecha": "2026-12-02T18:01:45Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Hackers rusos comprometen sitio web de la distribuidora eléctrica de Kyiv durante apagones masivos",
+    "resumen": "Grupo de amenaza atribuido a Rusia infiltró la página de la empresa eléctrica ucraniana, alterando la información de suministro y dificultando la gestión de cortes prolongados provocados por ataques a la infraestructura energética.",
+    "url_imagen": "https://images.unsplash.com/photo-1669054626218-f0b57b8ec632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyMzQ1MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+    "fuente": "The Record",
+    "dedup_key": "txt:russian hackers target kyiv electric utility website amid widespread power outages",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1565.001",
+        "name": "Stored Data Manipulation"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4238,
+    "fecha": "2026-12-02T18:01:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Vulnerabilidad de inyección de prompts en Artex permite ejecutar comandos shell desde sitios web",
+    "resumen": "Un flaw de prompt-injection en la herramienta de pruebas de penetración basada en IA, Artex, permite a un atacante inyectar instrucciones maliciosas que se traducen en ejecución de comandos shell en el servidor web comprometido. El vector de ataque se basa en la manipulación de prompts de modelo de lenguaje, exponiendo a organizaciones que integran Artex en sus pipelines de seguridad.",
+    "url_imagen": "https://images.unsplash.com/photo-1666875758381-9e627d24133e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyMzQ1MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:artex flaw turns websites into platforms for attacker commands",
+    "ttps": [
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4237,
+    "fecha": "2026-12-02T18:01:37Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Google corrige vulnerabilidades críticas en Android que permitían ejecución remota sin interacción del usuario",
+    "resumen": "Tres fallas en el decodificador de video y en el stack IMS de Android 17 QPR2 (CVE sin ID público) permiten ejecución de código arbitrario sin acción del usuario; el parche está disponible desde el nivel de seguridad 2026-12-01.",
+    "url_imagen": "https://images.unsplash.com/photo-1608742213509-815b97c30b36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyMzQ0OTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:google fixes android video decoder and ims flaws that could allow rce without user interaction",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4236,
     "fecha": "2026-12-02T15:01:40Z",
     "categoria": "Ciberseguridad",
