@@ -1,5 +1,115 @@
 [
   {
+    "id": 4236,
+    "fecha": "2026-12-02T15:01:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-137287 permite escalada de privilegios en la API de HPE Networking Central On-Premises",
+    "resumen": "Vulnerabilidad crítica (CVSS 9.9) en la capa API de HPE Networking Central On-Premises (COP) permite a un atacante autenticado con bajos privilegios obtener acceso administrativo remoto. Requiere mitigación inmediata y revisión de controles de acceso.",
+    "url_imagen": "https://images.unsplash.com/photo-1617208203738-f71ee5c873ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyMjM3MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-137287",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-137287",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1548",
+        "name": "Abuse Elevation Control Mechanism"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-137287"
+      ]
+    }
+  },
+  {
+    "id": 4235,
+    "fecha": "2026-12-02T15:01:34Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "El AI Security Institute del Reino Unido confirma que GPT-6 Astra supera todos los retos de ciberseguridad",
+    "resumen": "En pruebas de cyber range, los modelos GPT-6 Astra y GPT-6.2 Astra de OpenAI completaron exitosamente cada desafío, evidenciando una capacidad de ataque automatizado que supera los controles actuales. El informe advierte sobre la necesidad de reforzar detección de IA generativa en entornos críticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1718241905450-a26e6c964239?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyMjM2OTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
+    "fuente": "The Record",
+    "dedup_key": "txt:ai cyberattacks are getting more capable warns uk security institute",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4234,
+    "fecha": "2026-12-02T15:01:29Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Django4Shell (CVE-2026-124827) permite ejecución remota de código vía validación GeoDjango",
+    "resumen": "La vulnerabilidad crítica en Django, corregida en versiones 6.1.4, 6.0.11 y 5.2.20, permite a un atacante inyectar código arbitrario durante la validación de formularios GeoDjango, facilitando RCE sin autenticación. Se recomienda actualizar inmediatamente y revisar logs de validación de datos geoespaciales.",
+    "url_imagen": "https://images.unsplash.com/photo-1567641091594-71640a68f847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyMjM2ODl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-124827",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-124827"
+      ]
+    }
+  },
+  {
+    "id": 4233,
+    "fecha": "2026-12-02T15:01:23Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "PowerISO expone cuatro vulnerabilidades locales, CVE-2026-129728 permite escalada de privilegios",
+    "resumen": "INCIBE ha divulgado cuatro CVE en el controlador kernel scdemu.sys de PowerISO, todos explotables desde una cuenta local con privilegios bajos; el CVE-2026-129728 permite lectura y modificación de claves del Registro con privilegios de sistema, facilitando escalada de privilegios. Los demás CVE (129729, 129730, 129732) provocan lecturas fuera de límites, desbordamiento de heap y división por cero, generando denegación de servicio o ejecución de código en modo kernel.",
+    "url_imagen": "https://images.unsplash.com/photo-1598281944140-e3673d72513c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyMjM2ODR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-poweriso-de-poweriso-computing",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:multiples vulnerabilidades en poweriso de poweriso computing",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1112",
+        "name": "Modify Registry"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1548.002",
+        "name": "Bypass User Account Control"
+      },
+      {
+        "id": "T1562.001",
+        "name": "Disable or Modify Tools"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-129728",
+        "CVE-2026-129729",
+        "CVE-2026-129730",
+        "CVE-2026-129732"
+      ]
+    }
+  },
+  {
     "id": 4232,
     "fecha": "2026-12-02T12:01:41Z",
     "categoria": "Ciberseguridad",
