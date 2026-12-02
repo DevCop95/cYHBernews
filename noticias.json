@@ -1,5 +1,93 @@
 [
   {
+    "id": 4220,
+    "fecha": "2026-12-02T00:01:47Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Amenazas usan framework asistido por IA para comprometer servidores Linux en ataques automatizados",
+    "resumen": "Se describe cómo actores maliciosos emplean modelos de lenguaje y herramientas de generación de código para crear exploits dirigidos a vulnerabilidades en sistemas Linux, acelerando la fase de explotación y evasión. El informe detalla indicadores de compromiso y contramedidas para detección y contención en entornos de producción.",
+    "url_imagen": "https://images.unsplash.com/photo-1581397867212-e05b3692d16b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNjk3MDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+    "fuente": "Microsoft Security",
+    "dedup_key": "txt:threat actors use ai assisted framework to target linux systems",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1027",
+        "name": "Obfuscated Files or Information"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4219,
+    "fecha": "2026-12-02T00:01:45Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "EDR vulnerado mediante PPLhost permite eludir Windows Protected Process Light tras compromiso administrativo",
+    "resumen": "Se publica un PoC llamado PPLhost que explota BYOVSDLL y rutinas de servicio personalizadas para evadir la protección PPL de Windows, facilitando la manipulación de soluciones EDR tras escalada de privilegios. El vector combina abuso de procesos protegidos y carga de DLLs no firmadas, incrementando el riesgo de detección evadida en entornos corporativos.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064642639-e398cf05badb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNjk3MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:pushing the boundaries of ppl edr tampering via pplhost",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4218,
+    "fecha": "2026-12-02T00:01:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidades críticas CVE-2026-125130 y CVE-2026-126500 afectan OFFIS DCMTK DICOM Toolkit versiones 3.5.4-3.7.0",
+    "resumen": "Dos vulnerabilidades sin autenticación permiten a un atacante eliminar objetos DICOM y reemplazarlos, comprometiendo la integridad y disponibilidad del sistema de imágenes médicas; los parches ya están disponibles en los últimos commits del proyecto.",
+    "url_imagen": "https://images.unsplash.com/photo-1633948760408-acbd63da255b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNjk3MDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-125130,cve-2026-126500",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1565.001",
+        "name": "Stored Data Manipulation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-125130",
+        "CVE-2026-126500"
+      ]
+    }
+  },
+  {
+    "id": 4217,
+    "fecha": "2026-12-02T00:01:39Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Canadá detecta amenazas de IA contra redes gubernamentales y contempla cierres preventivos de sitios web",
+    "resumen": "Autoridades canadienses confirman la aparición de ataques impulsados por modelos de lenguaje que explotan vulnerabilidades en infraestructuras críticas, por lo que se evaluarán apagados temporales de portales para mitigar la exposición.",
+    "url_imagen": "https://images.unsplash.com/photo-1659274270360-eaa4475d5557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxNjk3MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:canada spots ai threats to government networks",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4216,
     "fecha": "2026-12-01T21:01:51Z",
     "categoria": "Ciberseguridad",
