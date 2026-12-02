@@ -1,5 +1,50 @@
 [
   {
+    "id": 4226,
+    "fecha": "2026-12-02T03:09:16Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "INFO",
+    "titulo": "Empleado cae en oferta laboral fraudulenta y compromete datos corporativos",
+    "resumen": "Un candidato respondió a una oferta de trabajo falsa en LinkedIn, lo que permitió a los atacantes acceder a credenciales internas y exfiltrar información sensible; el incidente está bajo investigación y se sospecha uso de técnicas de spear-phishing dirigidas.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxODA5NTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/cuando-el-objetivo-no-es-el-candidato-sino-su-empresa/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:cuando el objetivo no es el candidato sino su empresa",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4225,
+    "fecha": "2026-12-02T03:09:15Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-16688 permite a atacante no autenticado modificar archivos internos en routers ASUS",
+    "resumen": "La falta de autenticación en una función crítica del firmware de ciertos routers ASUS permite a un atacante adyacente enviar peticiones HTTP para alterar archivos del dispositivo, provocando la visualización incorrecta de nombres y potenciales vectores de escalada. Se recomienda aplicar de inmediato la actualización de seguridad publicada por ASUS.",
+    "url_imagen": "https://images.unsplash.com/photo-1740560051549-cc6799220d48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxODA5NTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/490703",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-16688",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1565.001",
+        "name": "Stored Data Manipulation"
+      },
+      {
+        "id": "T1222.001",
+        "name": "Windows File and Directory Permissions Modification"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-16688"
+      ]
+    }
+  },
+  {
     "id": 4224,
     "fecha": "2026-12-02T03:01:50Z",
     "categoria": "Ciberseguridad",
