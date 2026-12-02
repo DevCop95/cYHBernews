@@ -1,5 +1,117 @@
 [
   {
+    "id": 4224,
+    "fecha": "2026-12-02T03:01:50Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-137285 permite acceso SSH sin autenticación a HPE Networking Central On-Premises",
+    "resumen": "Credenciales codificadas en el appliance HPE Networking Central On-Premises (COP) habilitan a un atacante con acceso de red a iniciar sesión vía SSH y obtener control administrativo total. La vulnerabilidad tiene CVSS 10.0, lo que la clasifica como crítica y requiere mitigación inmediata.",
+    "url_imagen": "https://images.unsplash.com/photo-1751448555253-f39c06e29d82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxODA1MTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-137285",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-137285",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1021.004",
+        "name": "SSH"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-137285"
+      ]
+    }
+  },
+  {
+    "id": 4223,
+    "fecha": "2026-12-02T03:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "AI acelera la velocidad y volumen de ciberataques, Unit 42 urge defensas autónomas",
+    "resumen": "Unit 42 advierte que los modelos de lenguaje generativo y herramientas de IA están reduciendo los tiempos de desarrollo de exploits y aumentando la escala de campañas de phishing y ransomware. Recomienda la adopción inmediata de soluciones de detección basadas en IA y contención autónoma para mitigar la exposición.",
+    "url_imagen": "https://images.unsplash.com/photo-1532522750741-628fde798c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxODA1MDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/black-october/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:black october and this moment in cybersecurity",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing Link"
+      },
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4222,
+    "fecha": "2026-12-02T03:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "WAGO OS Linux < 4.10.0 vulnerable to remote OS command injection (CVE-2026-80466, CVE-2026-88850)",
+    "resumen": "Un atacante remoto con privilegios bajos puede inyectar comandos shell en parámetros de enrutamiento del WBM, que son procesados por un script privilegiado, comprometiendo dispositivos industriales críticos. La vulnerabilidad afecta a múltiples controladores WAGO y se mitiga actualizando a firmware 4.10.0 (FW32) o superior.",
+    "url_imagen": "https://images.unsplash.com/photo-1717802019159-74496e3ee504?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxODA1MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-80466,cve-2026-88850",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059.004",
+        "name": "Unix Shell"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1547.001",
+        "name": "Registry Run Keys / Startup Folder"
+      },
+      {
+        "id": "T1565.001",
+        "name": "Stored Data Manipulation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-80466",
+        "CVE-2026-88850"
+      ]
+    }
+  },
+  {
+    "id": 4221,
+    "fecha": "2026-12-02T03:01:41Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "ArtexPot despliega honeypot para capturar agentes maliciosos de IA dentro de contenedores",
+    "resumen": "El nuevo sistema de honeypot ArtexPot intercepta y neutraliza agentes de IA hostiles que ejecutan pruebas de penetración, permitiendo el análisis de comportamientos y técnicas de evasión desde el interior del contenedor.",
+    "url_imagen": "https://images.unsplash.com/photo-1594398985750-3b54ec074a0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxODA1MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:artexpot looks to turn tables on ai pen testing tool",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4220,
     "fecha": "2026-12-02T00:01:47Z",
     "categoria": "Ciberseguridad",
