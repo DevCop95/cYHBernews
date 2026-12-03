@@ -1,5 +1,89 @@
 [
   {
+    "id": 4255,
+    "fecha": "2026-12-03T06:01:51Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-138716 permite ejecución remota de código en WatchGuard Endpoint Security vía POP3",
+    "resumen": "Vulnerabilidad de desbordamiento de buffer basada en pila en el parser POP3 de WatchGuard Endpoint Security permite a un atacante no autenticado ejecutar código arbitrario o provocar denegación de servicio enviando comandos POP3 RETR malformados. El vector de ataque se basa en la explotación remota del driver del kernel sin requerir credenciales.",
+    "url_imagen": "https://images.unsplash.com/photo-1611418636162-eb07ae0aa4a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyNzc3MTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-138716",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-138716",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-138716"
+      ]
+    }
+  },
+  {
+    "id": 4254,
+    "fecha": "2026-12-03T06:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Microsoft investiga instaladores comprometidos de Q-Dir y DesktopOK que despliegan backdoor Python en Windows",
+    "resumen": "Los instaladores modificados de Q-Dir y DesktopOK incluyen un RAT escrito en Python y un backdoor nativo que permiten acceso remoto persistente a dispositivos Windows, evidenciando una cadena de ataque dirigida a usuarios finales. La investigación de Microsoft apunta a una campaña de distribución de malware mediante software de utilidad popular.",
+    "url_imagen": "https://images.unsplash.com/photo-1607428899307-ccc89f148912?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyNzc3MDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+    "fuente": "Microsoft Security",
+    "dedup_key": "txt:unpacking the softwareok attack chain a python rat and native backdoor",
+    "ttps": [
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      },
+      {
+        "id": "T1021",
+        "name": "Remote Services"
+      },
+      {
+        "id": "T1059.006",
+        "name": "Python"
+      },
+      {
+        "id": "T1547",
+        "name": "Boot or Logon Autostart Execution"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4253,
+    "fecha": "2026-12-03T06:01:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Hackers proiraníes intensifican campaña contra sistemas de agua y energía críticos en EE. UU. y Reino Unido",
+    "resumen": "El grupo estatal respaldado, identificado como TGR-STA-1128 (Bauxite/GreenJuliett), ha explotado interfaces expuestas de sistemas de control industrial (ICS) para infiltrar redes de suministro de agua, aguas residuales y energía, aumentando el riesgo de interrupciones operativas y sabotaje. La campaña se apoya en técnicas de movimiento lateral y credenciales comprometidas, afectando infraestructuras críticas en ambos países.",
+    "url_imagen": "https://images.unsplash.com/photo-1494778752932-64ee27ba2a37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyNzc3MDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:iran linked hackers escalate campaign targeting u s and u k water and energy systems",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4252,
     "fecha": "2026-12-03T03:01:57Z",
     "categoria": "Ciberseguridad",
