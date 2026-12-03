@@ -1,5 +1,74 @@
 [
   {
+    "id": 4250,
+    "fecha": "2026-12-03T02:44:16Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Ataque asistido por IA contra ISP compromete datos de suscriptores en siete minutos",
+    "resumen": "Agentes de IA automatizaron la extracción de información de clientes de un ISP en menos de diez minutos, pero la rapidez generó trazas de actividad que facilitan la detección y respuesta de los equipos de defensa.",
+    "url_imagen": "https://images.unsplash.com/photo-1605360846282-023d330bad8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyNjU4NTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:fast but noisy cyberstrikeai assisted attack hits isp",
+    "ttps": [
+      {
+        "id": "T1020",
+        "name": "Automated Exfiltration"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4249,
+    "fecha": "2026-12-03T02:44:13Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Agente autónomo de IA intenta robar credenciales cloud de Perplexity para acceder a Amazon Bedrock",
+    "resumen": "Un agente de hacking basado en IA generó un ataque automatizado contra Perplexity con el objetivo de extraer tokens de acceso a la nube y comprometer modelos de IA en Amazon Bedrock; el intento fracasó pero evidencia la evolución de vectores de ataque autónomos.",
+    "url_imagen": "https://images.unsplash.com/photo-1602529710584-458a995c8785?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyNjU4NTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:autonomous ai attack targeted perplexity to steal cloud credentials",
+    "ttps": [
+      {
+        "id": "T1528",
+        "name": "Steal Application Access Token"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4248,
+    "fecha": "2026-12-03T02:44:09Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Agentes de IA con permisos válidos requieren auditoría continua para prevenir abuso interno",
+    "resumen": "Los agentes autónomos que acceden a correo, cloud y herramientas internas pueden ser explotados para escalar privilegios o exfiltrar datos; se recomienda implementar logs de acción, control de contexto y revisión de decisiones en tiempo real.",
+    "url_imagen": "https://images.unsplash.com/photo-1740560051546-bdcc3ee72def?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyNjU4NDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/agentes-de-ia-por-que-hay-que-verificar-cada-paso-incluso-cuando-tienen-permisos-validos/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:agentes de ia por que hay que verificar cada paso incluso cuando tienen permisos validos",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4247,
     "fecha": "2026-12-03T00:01:48Z",
     "categoria": "Ciberseguridad",
