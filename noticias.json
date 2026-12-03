@@ -1,5 +1,96 @@
 [
   {
+    "id": 4265,
+    "fecha": "2026-12-03T15:02:35Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Gigantes de IA y Microsoft advierten sobre la necesidad urgente de adoptar cifrado post-cuántico",
+    "resumen": "Ante la escalada de amenazas impulsadas por modelos de lenguaje y la posible llegada de la computación cuántica, Anthropic, OpenAI y Microsoft recomiendan migrar inmediatamente a algoritmos resistentes a ataques cuánticos, pese a que la \"apocalipsis criptográfica\" aún no es inminente.",
+    "url_imagen": "https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMTAxNTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+    "fuente": "Wired Security",
+    "dedup_key": "txt:do not ignore this tech giants sound urgent alarm on new threats to encryption",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4264,
+    "fecha": "2026-12-03T15:02:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Reino Unido avanza con prohibición de pagos de ransomware a hospitales, escuelas y críticos y flexibiliza",
+    "resumen": "El gobierno británico implementará una normativa que impide a hospitales, colegios, ayuntamientos y operadores de infraestructuras críticas pagar rescates, mientras reduce la obligación de notificar incidentes de ransomware, afectando la gestión de incidentes y la visibilidad de amenazas.",
+    "url_imagen": "https://images.unsplash.com/photo-1563206767-5b18f218e8de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMTAxNTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/ransomware-united-kingdom-ban",
+    "fuente": "The Record",
+    "dedup_key": "txt:uk moves forward on ransomware ban waters down reporting requirements",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4263,
+    "fecha": "2026-12-03T15:02:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "NSA insta a migrar urgentemente a criptografía post-cuántica para proteger sistemas críticos",
+    "resumen": "La NSA emitió una alerta que obliga a registrar y reemplazar algoritmos vulnerables (P-256, Ed25519, curvas ECC de 256 bits) por soluciones PQC certificadas, advirtiendo que adversarios ya recopilan datos cifrados para descifrarlos cuando la computación cuántica o IA avanzada lo permitan. La recomendación incluye usar intercambios híbridos X25519-MLKEM768 mientras se acelera la adopción de los estándares NIST PQC.",
+    "url_imagen": "https://images.unsplash.com/photo-1623018035782-b269248df916?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMTAxNTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "fuente": "Schneier on Security",
+    "dedup_key": "txt:nsa urging transition to post quantum cryptography",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4262,
+    "fecha": "2026-12-03T15:02:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Lunex Stealer usa extensión falsa de Google Translate para comprometer hoteles europeos",
+    "resumen": "Investigadores de ciberseguridad identificaron una cadena de entrega que distribuye el infostealer Lunex mediante un script JScript ofuscado que despliega un stager PowerShell y un cargador, apuntando a la cadena hotelera europea. La técnica de suplantación de extensiones de navegador facilita la instalación silenciosa del malware-as-a-service.",
+    "url_imagen": "https://images.unsplash.com/photo-1733590626196-c0935181a07a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMTAxNTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:lunex stealer targets european hospitality firms with fake google translate extension",
+    "ttps": [
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      },
+      {
+        "id": "T1027",
+        "name": "Obfuscated Files or Information"
+      },
+      {
+        "id": "T1129",
+        "name": "Shared Modules"
+      },
+      {
+        "id": "T1055",
+        "name": "Process Injection"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4261,
+    "fecha": "2026-12-03T15:02:28Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Campaña de phishing de códigos de dispositivo registra 400 dispositivos falsos en 305 inquilinos de Microsoft Entra ID",
+    "resumen": "Un actor amenazante ha explotado técnicas de phishing de códigos de dispositivo para registrar más de 400 máquinas Windows no autorizadas en entornos Microsoft Entra ID, comprometiendo la confianza de identidad y facilitando movimientos laterales dentro de 305 organizaciones. La táctica permite al atacante obtener tokens de acceso y evadir controles de EDR al presentarse como dispositivos legítimos.",
+    "url_imagen": "https://images.unsplash.com/photo-1719253481072-5579e62d0a3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMTAxNDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:device code phishing campaign plants rogue devices in 305 entra tenants",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4259,
     "fecha": "2026-12-03T12:01:49Z",
     "categoria": "Ciberseguridad",
