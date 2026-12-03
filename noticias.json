@@ -1,5 +1,92 @@
 [
   {
+    "id": 4269,
+    "fecha": "2026-12-03T18:01:56Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Reino Unido reconoce haber emitido una orden secreta de descifrado a Apple bajo la IPA 2016",
+    "resumen": "El Tribunal de Poderes de Investigación obligó al gobierno británico a admitir que utilizó un Technical Capability Notice para obligar a Apple a habilitar acceso a datos cifrados, lo que provocó la retirada de la función Advanced Data Protection en el país.",
+    "url_imagen": "https://images.unsplash.com/photo-1768839722988-91767bb82b10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMjA5MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
+    "fuente": "Schneier on Security",
+    "dedup_key": "txt:uk forced to admit it served apple with a secret decryption order",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4268,
+    "fecha": "2026-12-03T18:01:53Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica en CODESYS Control permite tomar control de PLCs sin autenticación",
+    "resumen": "Un flaw en el runtime de CODESYS Control permite a un atacante con acceso a la red ejecutar código arbitrario en PLCs sin requerir credenciales ni interacción del usuario, afectando a 26 productos y con 13 versiones ya parcheadas.",
+    "url_imagen": "https://images.unsplash.com/photo-1580492516497-3c86977a6137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMjA5MTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:critical codesys flaw lets hackers take over industrial controllers without a password",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1021",
+        "name": "Remote Services"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4267,
+    "fecha": "2026-12-03T18:01:51Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Attackers amplían ClickFix a cadenas de ataque prolongadas con malvertising y movimiento lateral",
+    "resumen": "ClickFix ha evolucionado de simple descarga de script a vector de malvertising que facilita la instalación de RATS y permite movimiento lateral dentro de redes comprometidas, incrementando la superficie de ataque. Se describen tácticas de cadena de compromiso y contramedidas para interrumpir la propagación.",
+    "url_imagen": "https://images.unsplash.com/photo-1618060931775-18ed14951776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMjA5MTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:how attackers are adapting clickfix into longer attack chains",
+    "ttps": [
+      {
+        "id": "T1189",
+        "name": "Drive-by Compromise"
+      },
+      {
+        "id": "T1021",
+        "name": "Remote Services"
+      },
+      {
+        "id": "T1219",
+        "name": "Remote Access Tools"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4266,
+    "fecha": "2026-12-03T18:01:49Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "XSS almacenado crítico (CVE-2026-18543) afecta GoAnywhere MFT antes de 7.10.3",
+    "resumen": "Un atacante remoto no autenticado puede inyectar JavaScript en el widget “Recent Web User Logins” y ejecutar código en el navegador del administrador, comprometiendo la confidencialidad e integridad de la sesión. La vulnerabilidad se corrige actualizando a GoAnywhere MFT 7.10.3 o versiones posteriores.",
+    "url_imagen": "https://images.unsplash.com/photo-1624916145576-5b5772d9bccb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMjA5MDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/cross-site-scripting-xss-almacenado-en-goanywhere-mft-de-fortra",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-18543",
+    "ttps": [
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-18543"
+      ]
+    }
+  },
+  {
     "id": 4265,
     "fecha": "2026-12-03T15:02:35Z",
     "categoria": "Ciberseguridad",
