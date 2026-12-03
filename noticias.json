@@ -1,5 +1,83 @@
 [
   {
+    "id": 4273,
+    "fecha": "2026-12-03T21:01:39Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Respuesta a incidentes en crisis: los ataques agenticos impulsados por IA exigen decisiones inmediatas",
+    "resumen": "Unit 42 advierte que la automatización de IA acelera la frecuencia y velocidad de los ataques, obligando a las organizaciones a implementar defensas basadas en IA y contención autónoma para reducir el tiempo de respuesta. El informe destaca la necesidad de integrar sistemas de detección y mitigación automatizados para contrarrestar vectores de ataque dinámicos.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644808226-a5b2e691fc51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMzE2OTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:incident response at a tipping point why agentic attacks demand faster decisions",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4272,
+    "fecha": "2026-12-03T21:01:38Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CISA incorpora CVE-2026-87887 de Acronis Backup al catálogo KEV y exige remediación prioritaria",
+    "resumen": "La vulnerabilidad de autorización incorrecta en Acronis Backup (CVE-2026-87887) ha sido confirmada como explotada activamente y añadida al KEV Catalog, obligando a las agencias federales a aplicar parches de forma inmediata bajo la BOD 26-04. El vector de ataque permite a actores maliciosos obtener control total del sistema afectado, incrementando el riesgo de compromisos en entornos críticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1630332458162-acc073374da7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMzE2OTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-87887",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1548",
+        "name": "Abuse Elevation Control Mechanism"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-87887"
+      ]
+    }
+  },
+  {
+    "id": 4271,
+    "fecha": "2026-12-03T21:01:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Campaña de paquetes PyPI maliciosos usa dependencias como llave para activar malware",
+    "resumen": "Investigadores de Island detectaron ocho paquetes en PyPI que emplean la técnica “DevGating”, donde las dependencias instaladas por la víctima actúan como clave para descifrar y ejecutar código malicioso, evidenciando una campaña activa desde septiembre de 2026 con múltiples oleadas de evasión. La amenaza afecta a entornos de desarrollo Python y puede comprometer la cadena de suministro de software.",
+    "url_imagen": "https://images.unsplash.com/photo-1740560051546-bdcc3ee72def?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMzE2OTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:8 malicious pypi packages use python dependencies as keys to unlock hidden malware",
+    "ttps": [
+      {
+        "id": "T1195.001",
+        "name": "Compromise Software Dependencies and Development Tools"
+      },
+      {
+        "id": "T1027.001",
+        "name": "Binary Padding"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4270,
+    "fecha": "2026-12-03T21:01:31Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica de 21 años en el kernel Linux permite evadir reglas de firewall con paquetes IPv6 manipulados",
+    "resumen": "Un CVE de larga data en el kernel Linux (explotable mediante paquetes IPv6 especialmente diseñados) permite a atacantes remotos eludir firewalls basados en iptables/nftables, comprometiendo la segmentación de red. El vector de ataque se basa en la manipulación de la pila IPv6 y afecta a todas las distribuciones que no apliquen el parche.",
+    "url_imagen": "https://images.unsplash.com/photo-1719255417989-b6858e87359e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzMzE2OTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:critical 21 year old linux flaw lets hackers bypass firewall rules",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4269,
     "fecha": "2026-12-03T18:01:56Z",
     "categoria": "Ciberseguridad",
