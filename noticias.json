@@ -1,5 +1,58 @@
 [
   {
+    "id": 4284,
+    "fecha": "2026-12-04T12:01:47Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hackers explotan vulnerabilidades críticas de Veeam parcheadas en agosto",
+    "resumen": "El Canadian Centre for Cyber Security confirma que actores de amenaza están aprovechando dos CVE de severidad crítica en Veeam Backup & Replication, corregidos en el parche de agosto, para ejecutar ransomware y exfiltrar datos. La explotación se realiza mediante payloads entregados vía phishing y acceso remoto no autenticado, incrementando el riesgo para entornos de backup corporativos.",
+    "url_imagen": "https://images.unsplash.com/photo-1583695477819-357b45d15825?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzODU3MDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:hackers now exploiting critical veeam flaws patched in august",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      },
+      {
+        "id": "T1021",
+        "name": "Remote Services"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4283,
+    "fecha": "2026-12-04T12:01:44Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Hyprland (hyprwm) vulnerabilidad de escritura fuera de límites CVE-2026-129782 permite ejecución local de código",
+    "resumen": "La falla en el protocolo zwlr_virtual_pointer_v1 afecta a Hyprland 0.56.0-0.56.2, permitiendo a un proceso local con acceso al socket Wayland provocar caída del compositor o ejecución de código arbitrario. Se recomienda actualizar a la versión 0.57.0 o superior.",
+    "url_imagen": "https://images.unsplash.com/photo-1666875758412-5957b60d7969?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzODU3MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/escritura-fuera-de-limites-en-hyprland-de-hyprwm",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-129782",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-129782"
+      ]
+    }
+  },
+  {
     "id": 4282,
     "fecha": "2026-12-04T09:01:41Z",
     "categoria": "Ciberseguridad",
