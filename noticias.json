@@ -1,5 +1,141 @@
 [
   {
+    "id": 4299,
+    "fecha": "2026-12-04T21:02:08Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CISA incorpora CVE-2026-80325, CVE-2026-80326 y CVE-2026-139934 al catálogo KEV",
+    "resumen": "CISA añadió tres vulnerabilidades activamente explotadas — dos en Ping Identity PingIDM y una en Microsoft Azure API Management — al Known Exploited Vulnerabilities Catalog, obligando a las agencias federales a priorizar su remediación bajo la BOD 26-04. La falta de parcheo expone a los entornos críticos a escalada de privilegios y acceso no autorizado a recursos críticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1650303923845-fea02ee7a52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MTgxMjl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-139934,cve-2026-80325,cve-2026-80326",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1548",
+        "name": "Abuse Elevation Control Mechanism"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1547",
+        "name": "Boot or Logon Autostart Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-139934",
+        "CVE-2026-80325",
+        "CVE-2026-80326"
+      ]
+    }
+  },
+  {
+    "id": 4298,
+    "fecha": "2026-12-04T21:02:06Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "40 nuevas vulnerabilidades en CODESYS ponen en riesgo millones de PLCs críticos",
+    "resumen": "Se identificaron 40 CVE en el entorno de desarrollo CODESYS que permiten ejecución remota y manipulación de lógica de control en PLCs, exponiendo infraestructura industrial a posibles ataques de sabotaje o ransomware. La mitigación requiere parches coordinados y revisión de configuraciones de red.",
+    "url_imagen": "https://images.unsplash.com/photo-1793623794326-655498bacbdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MTgxMjZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:millions of plcs at risk from 40 new codesys bugs",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4297,
+    "fecha": "2026-12-04T21:02:03Z",
+    "categoria": "IA",
+    "severidad": "MEDIA",
+    "titulo": "ARTEX, framework LLM de pruebas de penetración, removido de GitHub pero aparecen 7.596 consolas activas",
+    "resumen": "Tras el retiro del código fuente de ARTEX el 8 octubre 2026, investigadores detectaron más de 7 500 consolas expuestas, evidenciando su uso en intrusiones alineadas con actores estatales y elevando el riesgo de explotación automatizada.",
+    "url_imagen": "https://images.unsplash.com/photo-1786539861527-9741097fdfff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MTgxMjN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:artex was taken down but 7 596 new consoles showed up anyway",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4296,
+    "fecha": "2026-12-04T21:02:02Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-136858 en JetBrains TeamCity permite secuestro de agentes de compilación",
+    "resumen": "Hackers explotan la falla en TeamCity On-Premises para tomar control de los build agents y ejecutar código arbitrario, comprometiendo pipelines CI/CD. El vector de ataque se basa en la inyección de comandos a través de la API de agente sin autenticación adecuada.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064548016-0b5c13ca2c85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MTgxMjJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "cve:cve-2026-136858",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-136858"
+      ]
+    }
+  },
+  {
+    "id": 4295,
+    "fecha": "2026-12-04T21:01:58Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Synology Central Management System expone ocho CVE críticos, incluido CVE-2026-18919, con acceso remoto",
+    "resumen": "El paquete Central Management System de DSM (versiones <3.2.1-1259) contiene cinco vulnerabilidades críticas de inyección SQL y una de autorización que permiten a usuarios autenticados o sin autenticar escribir, leer archivos arbitrarios y provocar DoS. Se recomienda actualizar inmediatamente a las versiones parcheadas según la rama DSM.",
+    "url_imagen": "https://images.unsplash.com/photo-1633948760408-acbd63da255b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MTgxMTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-central-management-system-de-synology",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:multiples vulnerabilidades en central management system de synology",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1083",
+        "name": "File and Directory Discovery"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-13660",
+        "CVE-2026-18919",
+        "CVE-2026-19214",
+        "CVE-2026-19215",
+        "CVE-2026-19216"
+      ]
+    }
+  },
+  {
     "id": 4294,
     "fecha": "2026-12-04T18:02:08Z",
     "categoria": "Ciberseguridad",
