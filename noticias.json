@@ -1,5 +1,56 @@
 [
   {
+    "id": 4280,
+    "fecha": "2026-12-04T04:36:38Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Decenas de miles de consolas y smartwatches detectados en redes OT y de salud aumentan superficie de ataque",
+    "resumen": "Un estudio revela que dispositivos de consumo, incluidos videojuegos y relojes inteligentes, están conectados a infraestructuras críticas de OT y hospitales, creando vectores de acceso para actores maliciosos y potenciales brechas de datos. Se recomienda reforzar la segmentación de red y aplicar políticas de control de dispositivos no autorizados.",
+    "url_imagen": "https://images.unsplash.com/photo-1637249796683-463fcf0bc9f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzNTg5OTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:game consoles smartwatches lurk on critical networks",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4279,
+    "fecha": "2026-12-04T04:36:36Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-139281 permite evadir firewalls Linux mediante paquetes IPv6 fragmentados",
+    "resumen": "Un fallo en Netfilter connection tracking del kernel Linux permite a un atacante remoto enviar tráfico IPv6 fragmentado que elude reglas de firewall stateful, sin necesidad de credenciales ni interacción del usuario. El CVE-2026-139281 tiene una puntuación de 9.1/10 y afecta a cualquier despliegue que procese IPv6 fragmentado en kernels vulnerables.",
+    "url_imagen": "https://images.unsplash.com/photo-1654375408506-382720d3e05f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzNTg5OTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-139281",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-139281"
+      ]
+    }
+  },
+  {
+    "id": 4278,
+    "fecha": "2026-12-04T04:36:33Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "La ABA desconecta su sitio web tras sufrir ataque cibernético impulsado por IA",
+    "resumen": "La American Bar Association (ABA) ha puesto fuera de línea su portal web tras detectar actividad maliciosa automatizada basada en modelos de lenguaje, provocando una interrupción que supera la semana. El incidente sugiere uso de agentes autónomos para explotación de vulnerabilidades y requiere análisis forense para identificar vectores y posibles compromisos de datos.",
+    "url_imagen": "https://images.unsplash.com/photo-1790172068601-c192a0c1c0b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzNTg5OTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:american bar association battles ai powered cyberattack",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4277,
     "fecha": "2026-12-04T03:01:34Z",
     "categoria": "Ciberseguridad",
