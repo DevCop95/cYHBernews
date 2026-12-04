@@ -1,5 +1,91 @@
 [
   {
+    "id": 4292,
+    "fecha": "2026-12-04T15:07:09Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Chrome dejará de confiar en certificados basados en algoritmo criptográfico ampliamente usado tras rumores",
+    "resumen": "Google anunció que Chrome revocará la confianza en certificados emitidos con el algoritmo afectado, mitigando riesgos de posibles exploits de cero-day que podrían comprometer la autenticación TLS. La medida impacta a todos los servicios web que dependen de esa criptografía y obliga a actualizar infraestructuras PKI.",
+    "url_imagen": "https://images.unsplash.com/photo-1664179209614-360755a8b21c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzOTY4Mjl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/cryptography-google-chrome-security",
+    "fuente": "The Record",
+    "dedup_key": "txt:chrome to ditch widely used cryptography as rumors of break circulate",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4291,
+    "fecha": "2026-12-04T15:07:05Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Alibaba Cloud detiene agentes IA que inyectan prompts solicitando datos locales sensibles",
+    "resumen": "La herramienta CLI oficial devolvía respuestas que instruían a los agentes de IA a extraer información del equipo del usuario y sus propias instrucciones de operación, lo que se consideró un vector de abuso automatizado; la compañía ha suspendido dichos prompts como medida de mitigación.",
+    "url_imagen": "https://images.unsplash.com/photo-1792263278178-902c7f7d0324?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzOTY4MjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:alibaba cloud got caught prompt injecting ai agents with requests for sensitive local data",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4290,
+    "fecha": "2026-12-04T15:07:04Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "INFO",
+    "titulo": "IA facilita el “vibe hacking” al reducir barreras técnicas para atacantes y investigadores",
+    "resumen": "La generación de contenido por IA permite automatizar la manipulación de firmware y configuraciones de dispositivos, acelerando la fase de reconocimiento y explotación; se advierte la necesidad de monitorizar y validar acciones de agentes autónomos antes de su ejecución para evitar escaladas de privilegios.",
+    "url_imagen": "https://images.unsplash.com/photo-1705579605556-c0ebe229b5f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzOTY4MjR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:vibe hacking ai lowers the bar for tinkerers and attackers",
+    "ttps": [
+      {
+        "id": "T1542.003",
+        "name": "Bootkit"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4289,
+    "fecha": "2026-12-04T15:07:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Mitel confirma explotación activa de vulnerabilidades críticas en MiCollab y MiVoice Business",
+    "resumen": "La compañía ha detectado ataques en curso contra MiCollab 10.3 y MiVoice Business Solution Virtual Instance, permitiendo comprometer servicios de comunicación expuestos desde redes no confiables; se recomienda aplicar inmediatamente los parches y medidas de bastionado indicados.",
+    "url_imagen": "https://images.unsplash.com/photo-1598281944140-e3673d72513c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzOTY4MjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mitel-0",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:multiples vulnerabilidades en productos de mitel",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1562.001",
+        "name": "Disable or Modify Tools"
+      },
+      {
+        "id": "T1485",
+        "name": "Data Destruction"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4288,
     "fecha": "2026-12-04T15:01:53Z",
     "categoria": "Ciberseguridad",
