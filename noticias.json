@@ -1,5 +1,36 @@
 [
   {
+    "id": 4281,
+    "fecha": "2026-12-04T06:02:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-138718 permite ejecución arbitraria en kernel vía POP3 TOP en WatchGuard Endpoint",
+    "resumen": "Vulnerabilidad de desbordamiento de búfer basado en pila en el controlador de inspección POP3 de WatchGuard Endpoint Security permite a un atacante remoto manipular la sesión POP3 y sobrescribir la pila del hilo de trabajo del kernel. La explotación puede provocar caída del sistema o ejecución de código arbitrario con privilegios de kernel.",
+    "url_imagen": "https://images.unsplash.com/photo-1494778752932-64ee27ba2a37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzNjQxNTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-138718",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-138718",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-138718"
+      ]
+    }
+  },
+  {
     "id": 4280,
     "fecha": "2026-12-04T04:36:38Z",
     "categoria": "Ciberseguridad",
