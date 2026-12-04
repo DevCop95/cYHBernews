@@ -1,5 +1,53 @@
 [
   {
+    "id": 4294,
+    "fecha": "2026-12-04T18:02:08Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-130609 permite deserialización no confiable y Cross Frame Scripting en DİA ERP",
+    "resumen": "La vulnerabilidad de deserialización en DİA ERP (antes del commit e300928f) permite la ejecución de código arbitrario mediante XFS, exponiendo a ataques de inyección y toma de control del servidor. Impacta la integridad de datos y la disponibilidad del sistema ERP, requiriendo parche inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1768839722988-91767bb82b10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MDczMjh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-130609",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-130609",
+    "ttps": [],
+    "iocs": {
+      "sha1": [
+        "e300928f495bdcd09298d641f008d713584a024a"
+      ],
+      "cve": [
+        "CVE-2026-130609"
+      ]
+    }
+  },
+  {
+    "id": 4293,
+    "fecha": "2026-12-04T18:02:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Hackers despliegan backdoor EAGERBEE con plugin HiveMind de 52 comandos contra objetivos en Rusia y Bielorrusia",
+    "resumen": "Investigadores de Kaspersky detectaron el backdoor EAGERBEE, que incorpora el plugin HiveMind con más de 50 comandos para espionaje y control remoto, usado en campañas dirigidas a entidades rusas y bielorrusas desde 2024; el vector de infección inicial aún no se ha identificado.",
+    "url_imagen": "https://images.unsplash.com/photo-1534665482403-a909d0d97c67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MDczMjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:hackers target russia and belarus with eagerbee backdoor featuring 52 command spy plugin",
+    "ttps": [
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1105",
+        "name": "Ingress Tool Transfer"
+      },
+      {
+        "id": "T1071",
+        "name": "Application Layer Protocol"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4292,
     "fecha": "2026-12-04T15:07:09Z",
     "categoria": "Ciberseguridad",
