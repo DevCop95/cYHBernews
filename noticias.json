@@ -1,5 +1,58 @@
 [
   {
+    "id": 4277,
+    "fecha": "2026-12-04T03:01:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-133300 permite ejecución remota de código en Azure Center for SAP Solutions",
+    "resumen": "La vulnerabilidad de autorización incorrecta (CVSS 10.0) permite a un atacante no autenticado ejecutar código arbitrario a través de la red en Azure Center for SAP Solutions. El vector de ataque es remoto y sin interacción, lo que expone a clientes de Azure que gestionan entornos SAP a compromisos totales del sistema.",
+    "url_imagen": "https://images.unsplash.com/photo-1768839721176-2fa91fdce725?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzNTMyOTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-133300",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-133300"
+      ]
+    }
+  },
+  {
+    "id": 4276,
+    "fecha": "2026-12-04T03:01:27Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "DoorDash revela brecha de datos tras ataque cibernético automatizado con herramientas de IA",
+    "resumen": "Amenaza persistente utilizó modelos de lenguaje generativos para automatizar la extracción de credenciales y acceder a bases de clientes, comprometiendo información personal y de pago. El incidente destaca la vulnerabilidad de los pipelines de autenticación frente a scripts de IA que explotan configuraciones débiles.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644807802-497b674c6ac2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzNTMyODd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:doordash discloses data breach caused by ai powered cyberattack",
+    "ttps": [
+      {
+        "id": "T1110",
+        "name": "Brute Force"
+      },
+      {
+        "id": "T1110.001",
+        "name": "Password Guessing"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1003",
+        "name": "OS Credential Dumping"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4275,
     "fecha": "2026-12-04T00:01:42Z",
     "categoria": "Ciberseguridad",
