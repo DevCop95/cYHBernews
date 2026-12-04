@@ -1,5 +1,60 @@
 [
   {
+    "id": 4302,
+    "fecha": "2026-12-04T22:39:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-141353 permite ejecución remota de Python en NASA Trick Simulation Environment sin autenticación",
+    "resumen": "La vulnerabilidad crítica (CVSS 10.0) en versiones anteriores a 25.1.0 habilita por defecto la función “variable server” sin control de acceso, permitiendo a un atacante remoto ejecutar código Python arbitrario con los privilegios del usuario que inició la simulación.",
+    "url_imagen": "https://images.unsplash.com/photo-1580492516497-3c86977a6137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MjM5ODB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-141353",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-141353",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059.006",
+        "name": "Python"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-141353"
+      ]
+    }
+  },
+  {
+    "id": 4301,
+    "fecha": "2026-12-04T22:39:35Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Google Chrome dejará de confiar en certificados con claves CA ECDSA P-256 a partir de marzo 2027",
+    "resumen": "A partir del 15 marzo 2027 Chrome mostrará una advertencia completa cuando la cadena de confianza dependa de una autoridad certificadora que use una clave ECDSA P-256, forzando la migración a algoritmos más robustos. La medida impacta a todos los sitios web que aún utilicen este algoritmo y podría generar interrupciones masivas si no se actualizan los certificados.",
+    "url_imagen": "https://images.unsplash.com/photo-1605360846282-023d330bad8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MjM5NzZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:google chrome to distrust p 256 ca keys in march 2027 amid growing cryptography concerns",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4300,
+    "fecha": "2026-12-04T22:39:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Sitio web de G.SKILL comprometido para distribuir backdoor en descargas de software Windows",
+    "resumen": "Un actor malicioso alteró los enlaces de descarga en la página oficial de G.SKILL, insertando un payload que instala un backdoor en sistemas Windows, lo que permite acceso remoto no autorizado y posible exfiltración de datos. La campaña apunta a usuarios que confían en los controladores y utilidades oficiales del fabricante.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644807804-ffacfd7a4137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MjM5NzR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:g skill website hacked to distribute malware in software downloads",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4299,
     "fecha": "2026-12-04T21:02:08Z",
     "categoria": "Ciberseguridad",
