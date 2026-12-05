@@ -1,5 +1,65 @@
 [
   {
+    "id": 4318,
+    "fecha": "2026-12-05T18:14:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-19216 permite ejecución remota de lectura/escritura de archivos y DoS en DSM antes de 2.1.5-0744",
+    "resumen": "La vulnerabilidad de neutralización inadecuada de elementos especiales en comandos SQL del paquete Central Management System de DSM permite a usuarios autenticados ejecutar operaciones de lectura/escritura arbitrarias y provocar denegación de servicio. Afecta versiones anteriores a 2.1.5-0744, 3.1.2-1025 y 3.2.1-1259, con CVSS 9.9 (crítica).",
+    "url_imagen": "https://images.unsplash.com/photo-1614064642578-7faacdc6336e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0OTQ0ODB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-19216",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-19216",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-19216"
+      ]
+    }
+  },
+  {
+    "id": 4317,
+    "fecha": "2026-12-05T18:14:33Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "FBI advierte que hackers emplean IA autónoma para atacar gobiernos e infraestructuras críticas",
+    "resumen": "Según el FBI, grupos de amenaza utilizan frameworks de IA autónoma que automatizan fases de intrusión, desde reconocimiento hasta exfiltración de datos, manteniendo control humano para dirigir los ataques contra entidades gubernamentales y de infraestructura esencial.",
+    "url_imagen": "https://images.unsplash.com/photo-1608452964553-9b4d97b2752f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0OTQ0NzN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:fbi warns hackers are using autonomous ai to attack government and critical infrastructure",
+    "ttps": [
+      {
+        "id": "T1595",
+        "name": "Active Scanning"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4316,
+    "fecha": "2026-12-05T18:14:31Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "GL.iNet admite uso de reverse shells en routers durante respuesta a brecha de seguridad",
+    "resumen": "La empresa confirmó que, al contener un incidente de noviembre, estableció conexiones reverse-shell a los dispositivos de clientes mediante una IP previamente señalada como sospechosa, exponiendo potenciales vectores de acceso remoto no autorizados. SECTOR: Tecnología",
+    "url_imagen": "https://images.unsplash.com/photo-1753545975907-dcb51efdd0d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0OTQ0NzF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:gl inet admits using reverse shells on routers during breach response",
+    "ttps": [
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4315,
     "fecha": "2026-12-05T18:01:48Z",
     "categoria": "Ciberseguridad",
