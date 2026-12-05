@@ -1,5 +1,85 @@
 [
   {
+    "id": 4308,
+    "fecha": "2026-12-05T06:01:56Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-115555 permite ejecución remota de código en IBM Langflow OSS 1.0-13 con CVSS 9.9",
+    "resumen": "Vulnerabilidad crítica en el módulo de importación de Python de IBM Langflow OSS permite a un atacante autenticado generar código arbitrario y ejecutar comandos en el servidor. Afecta versiones 1.0.0 a 1.13.0, exponiendo entornos de desarrollo de IA a compromisos de integridad y confidencialidad.",
+    "url_imagen": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0NTA1MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-115555",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-115555",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1059.006",
+        "name": "Python"
+      },
+      {
+        "id": "T1547.001",
+        "name": "Registry Run Keys / Startup Folder"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-115555"
+      ]
+    }
+  },
+  {
+    "id": 4307,
+    "fecha": "2026-12-05T06:01:49Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "WatchGuard Endpoint Security expone 7 vulnerabilidades críticas CVE-2026-138715 y otras",
+    "resumen": "Se reportan siete CVE críticos en WatchGuard Endpoint Security para Windows (< 8.00.26.00013) que permiten ejecución remota de código, denegación de servicio y manipulación de políticas de seguridad mediante ataques sin autenticación contra el analizador POP3 y componentes de traducción de reglas. La mitigación requiere actualizar inmediatamente a la versión 8.00.26.00013 o superior.",
+    "url_imagen": "https://images.unsplash.com/photo-1794908471673-651c8f9048ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0NTA1MDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-endpoint-security-de-watchguard",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:multiples vulnerabilidades en endpoint security de watchguard",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      },
+      {
+        "id": "T1562.001",
+        "name": "Disable or Modify Tools"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-138697",
+        "CVE-2026-138715",
+        "CVE-2026-138716",
+        "CVE-2026-138721",
+        "CVE-2026-138722",
+        "CVE-2026-138723",
+        "CVE-2026-142041"
+      ]
+    }
+  },
+  {
     "id": 4306,
     "fecha": "2026-12-05T03:02:10Z",
     "categoria": "Ciberseguridad",
