@@ -1,5 +1,75 @@
 [
   {
+    "id": 4315,
+    "fecha": "2026-12-05T18:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad CVE-2026-144993 permite ejecución remota de comandos en TOTOLINK CA1200-PoE",
+    "resumen": "La falla en la función setUpgradeFW del módulo upgrade.so del interfaz web permite inyección de comandos OS mediante manipulación del parámetro FileName, explotable de forma remota con código ya disponible.",
+    "url_imagen": "https://images.unsplash.com/photo-1619168145709-66767177bbab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0OTM3MDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/499231",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-144993",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1059.003",
+        "name": "Windows Command Shell"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1568.001",
+        "name": "Fast Flux DNS"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-144993"
+      ]
+    }
+  },
+  {
+    "id": 4314,
+    "fecha": "2026-12-05T18:01:45Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-19215 permite a usuarios autenticados leer/escribir archivos y provocar DoS en DSM",
+    "resumen": "Vulnerabilidad de neutralización incorrecta de elementos especiales en comandos SQL del paquete Central Management System de DSM permite a usuarios remotos autenticados leer o sobrescribir archivos arbitrarios y lanzar ataques de denegación de servicio. Afecta versiones anteriores a 2.1.5-0744, 3.1.2-1025 y 3.2.1-1259.",
+    "url_imagen": "https://images.unsplash.com/photo-1585745074026-a798b375ac0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0OTM3MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-19215",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-19215",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1083",
+        "name": "File and Directory Discovery"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-19215"
+      ]
+    }
+  },
+  {
     "id": 4313,
     "fecha": "2026-12-05T15:02:09Z",
     "categoria": "Ciberseguridad",
