@@ -1,5 +1,36 @@
 [
   {
+    "id": 4324,
+    "fecha": "2026-12-06T06:01:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad de bypass de autenticación en LiteLLM <1.83.0 permite escalada de privilegios mediante hashes",
+    "resumen": "LiteLLM versiones anteriores a 1.83.0 permite a usuarios autenticados obtener hashes SHA-256 sin sal desde los endpoints /user/info, /user/update o /spend/users y reutilizarlos en /v2/login para suplantar a cualquier cuenta. La exposición de hashes facilita una elevación de privilegios sin necesidad de cracking.",
+    "url_imagen": "https://images.unsplash.com/photo-1616329967295-4adbd4660c45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY1MzY4OTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/499868",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-145676",
+    "ttps": [
+      {
+        "id": "T1552.004",
+        "name": "Private Keys"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-145676"
+      ]
+    }
+  },
+  {
     "id": 4323,
     "fecha": "2026-12-06T03:01:46Z",
     "categoria": "Ciberseguridad",
