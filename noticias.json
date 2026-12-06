@@ -1,5 +1,71 @@
 [
   {
+    "id": 4333,
+    "fecha": "2026-12-06T18:03:21Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-108183 permite ejecución remota de comandos en IBM i Advanced Job Scheduler",
+    "resumen": "Vulnerabilidad crítica (CVSS 9.8) en IBM i 7.3-7.6 permite a un atacante no autenticado ejecutar comandos del SO mediante peticiones de red manipuladas. Afecta al componente Advanced Job Scheduler, exponiendo entornos de producción a compromisos totales.",
+    "url_imagen": "https://images.unsplash.com/photo-1669279857939-1f7762f85c64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY1ODAyMDF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-108183",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-108183",
+    "ttps": [
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-108183"
+      ]
+    }
+  },
+  {
+    "id": 4332,
+    "fecha": "2026-12-06T18:03:14Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "FBI advierte sobre ataques cibernéticos automatizados con IA y recomienda defensa automatizada",
+    "resumen": "El FBI alerta que grupos de amenaza están empleando modelos de IA para generar exploits, phishing y malware a velocidad automatizada, impactando agencias gubernamentales y empresas privadas; insta a adoptar SOAR y EDR con capacidades de respuesta automática para mitigar la rapidez del ataque.",
+    "url_imagen": "https://images.unsplash.com/photo-1583743493454-f122b10f8920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY1ODAxOTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:fbi urges automated defenses against ai powered cyberattacks",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4331,
     "fecha": "2026-12-06T18:01:49Z",
     "categoria": "Ciberseguridad",
