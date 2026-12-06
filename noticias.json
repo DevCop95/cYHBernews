@@ -1,5 +1,23 @@
 [
   {
+    "id": 4325,
+    "fecha": "2026-12-06T07:52:47Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-145672 permite lectura de archivos sin autenticación en BerriAI LiteLLM y exposición de claves críticas",
+    "resumen": "La vulnerabilidad en BerriAI LiteLLM (versiones <1.103.10, <1.104.8, <1.105.6 y <1.106.5) permite a atacantes remotos manipular parámetros de callback para leer archivos locales como /proc/self/environ y extraer LITELLM_MASTER_KEY y claves de proveedores, comprometiendo totalmente el proxy. El vector de ataque es una petición HTTP a rutas LLM que controla la ruta del archivo y envía el contenido a una URL controlada por el atacante.",
+    "url_imagen": "https://images.unsplash.com/photo-1596397125864-8d99cd4af8fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY1NDM1Njd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-145672",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-145672"
+      ]
+    }
+  },
+  {
     "id": 4324,
     "fecha": "2026-12-06T06:01:30Z",
     "categoria": "Ciberseguridad",
