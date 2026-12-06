@@ -1,5 +1,55 @@
 [
   {
+    "id": 4331,
+    "fecha": "2026-12-06T18:01:49Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CSRF CVE-2026-144026 en WP Travel Engine permite ejecución no autorizada en sitios WordPress",
+    "resumen": "La falla CSRF en el plugin WP Travel Engine (versión < 6.9.2) permite a un atacante forjar solicitudes en nombre de usuarios autenticados, comprometiendo la integridad de datos y potencialmente inyectando código malicioso. Afecta a miles de sitios WordPress que utilizan el plugin para gestionar reservas de viajes.",
+    "url_imagen": "https://images.unsplash.com/photo-1561328275-2cfb67933607?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY1ODAxMDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/499973",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-144026",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-144026"
+      ]
+    }
+  },
+  {
+    "id": 4330,
+    "fecha": "2026-12-06T18:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-77526 permite escritura arbitraria y ejecución remota en FacturaScripts 2025-2026.2",
+    "resumen": "Vulnerabilidad de path traversal en FacturaScripts permite a usuarios autenticados subir archivos con rutas ../ para sobrescribir cualquier archivo del servidor web, lo que, combinada con la configuración Apache predeterminada, conduce a ejecución remota de código. El parche se incluye en la versión 2026.3.",
+    "url_imagen": "https://images.unsplash.com/photo-1592609930961-219235eded71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY1ODAxMDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-77526",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-77526",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1105",
+        "name": "Ingress Tool Transfer"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-77526"
+      ]
+    }
+  },
+  {
     "id": 4329,
     "fecha": "2026-12-06T15:01:38Z",
     "categoria": "Ciberseguridad",
