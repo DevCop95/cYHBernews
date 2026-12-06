@@ -1,5 +1,81 @@
 [
   {
+    "id": 4328,
+    "fecha": "2026-12-06T09:01:45Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-13141 en plugin Hostinger Tools permite divulgación de credenciales de nube",
+    "resumen": "El plugin Hostinger Tools para WordPress < 3.0.70 incluye un archivo de configuración de autenticación en la distribución, exponiendo identificadores internos de infraestructura cloud a usuarios no autenticados. La exposición facilita reconocimiento de activos y posibles ataques dirigidos contra la infraestructura del proveedor.",
+    "url_imagen": "https://images.unsplash.com/photo-1654588836225-f6953d1b697d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY1NDc3MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/499876",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-13141",
+    "ttps": [
+      {
+        "id": "T1087.004",
+        "name": "Cloud Account"
+      },
+      {
+        "id": "T1518.001",
+        "name": "Security Software Discovery"
+      },
+      {
+        "id": "T1552.006",
+        "name": "Group Policy Preferences"
+      },
+      {
+        "id": "T1020",
+        "name": "Automated Exfiltration"
+      },
+      {
+        "id": "T1033",
+        "name": "System Owner/User Discovery"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-13141"
+      ]
+    }
+  },
+  {
+    "id": 4327,
+    "fecha": "2026-12-06T09:01:43Z",
+    "categoria": "IA",
+    "severidad": "INFO",
+    "titulo": "OpenAI y Anthropic advierten sobre debilidades en criptografía actual sin amenaza inmediata",
+    "resumen": "Los laboratorios de IA detectaron vulnerabilidades en algoritmos de cifrado tradicionales mientras probaban modelos internos, alertando a la NSA y acelerando la migración a criptografía poscuántica; aunque los hallazgos no comprometen los estándares NIST, indican que la IA puede acelerar la identificación de fallos criptográficos.",
+    "url_imagen": "https://images.unsplash.com/photo-1677442135136-760c813028c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY1NDc3MDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:openai y anthropic se ponen cripticas con las debilidades del cifrado de internet no son una amenaza inmediata",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4326,
+    "fecha": "2026-12-06T09:01:38Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Mixpanel revela brecha de seguridad tras explotación de vulnerabilidad en software de terceros",
+    "resumen": "Analistas confirman que actores maliciosos aprovecharon una vulnerabilidad no divulgada en un componente externo para acceder sin autorización a datos de clientes de Mixpanel, comprometiendo información de analítica. El incidente exige revisión de la cadena de suministro y refuerzo de controles de acceso.",
+    "url_imagen": "https://images.unsplash.com/photo-1583695477819-357b45d15825?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY1NDc2OTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:mixpanel discloses new security breach impacting customers",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4325,
     "fecha": "2026-12-06T07:52:47Z",
     "categoria": "Ciberseguridad",
