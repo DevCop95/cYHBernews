@@ -1,5 +1,69 @@
 [
   {
+    "id": 4341,
+    "fecha": "2026-12-07T09:02:02Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad XSS en Edimax BR-6288ACL 1.12 expone CVE-2026-145862",
+    "resumen": "La falla permite inyección de scripts mediante manipulación del parámetro Comment en /goform/formFilter, ejecutable de forma remota y con exploit ya disponible públicamente. Afecta a dispositivos de red de la serie BR-6288ACL, incrementando el riesgo de compromisos de confidencialidad y control.",
+    "url_imagen": "https://images.unsplash.com/photo-1605360846282-023d330bad8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2MzQxMjJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/500503",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-145862",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-145862"
+      ]
+    }
+  },
+  {
+    "id": 4340,
+    "fecha": "2026-12-07T09:02:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-136071 permite escalada de privilegios en Tim’s Nextcloud SSO OAuth2 antes de la versión 2.1.0",
+    "resumen": "Vulnerabilidad de asignación incorrecta de privilegios (CVSS 9.8) en el módulo tims-nextcloud-sso-oauth2 permite a un atacante elevar sus derechos y comprometer la integridad del SSO de Nextcloud. Afecta a todas las instalaciones que ejecuten versiones anteriores a 2.1.0.",
+    "url_imagen": "https://images.unsplash.com/photo-1633948760408-acbd63da255b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2MzQxMjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-136071",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-136071",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-136071"
+      ]
+    }
+  },
+  {
+    "id": 4339,
+    "fecha": "2026-12-07T09:01:54Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Microsoft alerta sobre zero-day crítico en Exchange Server explotado en ataques XSS contra OWA",
+    "resumen": "Microsoft ha publicado mitigaciones para una vulnerabilidad de severidad crítica (CVE-2026-xxxx) en Exchange Server que permite ejecución de scripts maliciosos vía Outlook Web Access, comprometiendo la confidencialidad de correos corporativos. Se recomienda aplicar los parches de inmediato y reforzar filtros de contenido.",
+    "url_imagen": "https://images.unsplash.com/photo-1606606767399-01e271823a2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2MzQxMTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:microsoft warns of exchange server zero day exploited in attacks",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4338,
     "fecha": "2026-12-07T03:02:06Z",
     "categoria": "Ciberseguridad",
