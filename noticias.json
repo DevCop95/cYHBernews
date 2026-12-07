@@ -1,5 +1,81 @@
 [
   {
+    "id": 4354,
+    "fecha": "2026-12-07T21:01:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "GitLab EE corrige CVE-2026-125920 que permitía DoS en analítica Duo por validación deficiente",
+    "resumen": "La vulnerabilidad, presente en versiones 17.4-19.5.6, permitía a un usuario autenticado provocar denegación de servicio en los módulos de analítica Duo mediante entrada malformada. GitLab ha lanzado parches para todas las versiones afectadas.",
+    "url_imagen": "https://images.unsplash.com/photo-1609602420235-b1be6de11059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2NzcyOTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/501870",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-125920",
+    "ttps": [
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-125920"
+      ]
+    }
+  },
+  {
+    "id": 4353,
+    "fecha": "2026-12-07T21:01:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-97388 permite SSRF y robo de token PayPal en plugin Sylius",
+    "resumen": "La vulnerabilidad SSRF en el webhook de reembolso del plugin Sylius PayPal (antes de 1.7.9 y 2.0.11) permite a un atacante no autenticado suministrar una URL controlada y capturar el OAuth token de PayPal, habilitando acciones API maliciosas y reembolsos falsos. La explotación impacta directamente en la integridad financiera de los comercios que usan la integración PayPal Commerce Platform.",
+    "url_imagen": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2NzcyOTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-97388",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-97388",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-97388"
+      ]
+    }
+  },
+  {
+    "id": 4352,
+    "fecha": "2026-12-07T21:01:24Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Hacker usa LLM para comprometer servidores Apereo CAS y robar 9 000 secretos MFA",
+    "resumen": "Un actor desconocido empleó un flujo de trabajo asistido por un modelo de lenguaje grande para vulnerar tres entornos Apereo CAS entre el 4 y 9 de octubre de 2026, extrayendo aproximadamente 9 000 tokens de autenticación multifactor. La técnica combina ingeniería social automatizada y explotación de vulnerabilidades en la integración de SSO, elevando la velocidad y complejidad de los ataques.",
+    "url_imagen": "https://images.unsplash.com/photo-1573166717911-d3625658b6f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2NzcyODV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:ai assisted hacker breaches apereo cas servers steals about 9 000 mfa secrets",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1110",
+        "name": "Brute Force"
+      },
+      {
+        "id": "T1556.006",
+        "name": "Multi-Factor Authentication"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4351,
     "fecha": "2026-12-07T18:01:56Z",
     "categoria": "Ciberseguridad",
