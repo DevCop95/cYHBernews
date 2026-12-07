@@ -1,5 +1,55 @@
 [
   {
+    "id": 4343,
+    "fecha": "2026-12-07T12:01:56Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-125690 permite ejecución remota de código en clientes TeamViewer Remote, Tensor y ONE",
+    "resumen": "La cadena de vulnerabilidades CVE-2026-125690, con CVSS 10.0, permite a un atacante no autenticado ejecutar código arbitrario en los clientes afectados de TeamViewer. Se recomienda aplicar de inmediato las versiones corregidas publicadas por el fabricante.",
+    "url_imagen": "https://images.unsplash.com/photo-1754039984985-ef607d80113a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2NDQ5MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-125690",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-125690",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-125690"
+      ]
+    }
+  },
+  {
+    "id": 4342,
+    "fecha": "2026-12-07T12:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Legisladores investigan la seguridad de datos en empresas de verificación de identidad tras fuga masiva de licencias",
+    "resumen": "Se abre una investigación en Cámara y Senado sobre prácticas de privacidad y protección de datos de proveedores de verificación de identidad, tras la filtración de más de 153 millones de escaneos de licencias de EE. UU. y Canadá; el estudio revela falta de políticas públicas de retención y manejo de imágenes, delegadas a clientes y integradores.",
+    "url_imagen": "https://images.unsplash.com/photo-1637249796683-463fcf0bc9f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2NDQ5MDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "fuente": "Krebs on Security",
+    "dedup_key": "txt:lawmakers probe data security at id verification firms",
+    "ttps": [
+      {
+        "id": "T1213",
+        "name": "Data from Information Repositories"
+      },
+      {
+        "id": "T1048.003",
+        "name": "Exfiltration Over Unencrypted Non-C2 Protocol"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "idscan.net"
+      ]
+    }
+  },
+  {
     "id": 4341,
     "fecha": "2026-12-07T09:02:02Z",
     "categoria": "Ciberseguridad",
