@@ -1,5 +1,98 @@
 [
   {
+    "id": 4377,
+    "fecha": "2026-12-08T12:02:13Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-129559 permite desbordamiento de búfer en JP1/IT Desktop Management 2 con CVSS 10.0",
+    "resumen": "La vulnerabilidad de desbordamiento de búfer basada en pila afecta a versiones específicas de JP1/IT Desktop Management 2, permitiendo ejecución remota de código bajo privilegios de administrador. Los sistemas afectados incluyen los módulos Manager y Operations Director entre versiones 10-50 y 13-50-07.",
+    "url_imagen": "https://images.unsplash.com/photo-1558346547-4439467bd1d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MzEzMzR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-129559",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-129559",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-129559"
+      ]
+    }
+  },
+  {
+    "id": 4376,
+    "fecha": "2026-12-08T12:02:11Z",
+    "categoria": "IA",
+    "severidad": "MEDIA",
+    "titulo": "Implementación de SSH post-cuántico en GitHub eleva la resistencia criptográfica",
+    "resumen": "GitHub ha desplegado una versión de SSH basada en algoritmos post-cuánticos, mitigando riesgos de futuros ataques con computación cuántica y reforzando la protección de claves de acceso a repositorios. La actualización afecta a todos los usuarios del servicio y requiere compatibilidad con clientes que soporten los nuevos algoritmos.",
+    "url_imagen": "https://images.unsplash.com/photo-1678957949479-b1e876bee3f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MzEzMzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://huggingface.co/blog/ssh-post-quantum",
+    "fuente": "Hugging Face",
+    "dedup_key": "txt:post quantum ssh on the hub",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4375,
+    "fecha": "2026-12-08T12:02:08Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "El Departamento de Estado confirma ataque cibernético al sistema de pagos SHIFTS usado por embajadas estadounidenses",
+    "resumen": "Se detectó una intrusión en SHIFTS, la plataforma que gestiona fondos de vivienda, transporte y salarios de diplomáticos, lo que podría comprometer la integridad financiera y la confidencialidad de datos sensibles. El vector de ataque aún no se ha revelado, pero se investiga posible acceso no autorizado a credenciales internas.",
+    "url_imagen": "https://images.unsplash.com/photo-1624378515195-6bbdb73dff1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MzEzMjh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
+    "fuente": "The Record",
+    "dedup_key": "txt:state department confirms cyberattack on diplomat payment system",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4374,
+    "fecha": "2026-12-08T12:02:06Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "FBI advierte que la revocación automática de credenciales es esencial contra ataques de velocidad máquina",
+    "resumen": "El FBI alerta que los ataques impulsados por IA, como el abuso de la herramienta Artex, superan la capacidad humana de respuesta, recomendando la automatización de la revocación de credenciales y el aislamiento de sistemas críticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1611418636162-eb07ae0aa4a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MzEzMjd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:fbi artex won t wait for human speed containment measures",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4373,
+    "fecha": "2026-12-08T12:02:04Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "HashiCorp recomienda suspender actualizaciones automáticas de Terraform y Vault tras ataque a cuentas CI",
+    "resumen": "La compañía ha detenido nuevos lanzamientos y aconseja a los clientes pausar los upgrades automáticos de Terraform, Vault y demás productos, después de que atacantes comprometieran cuentas de automatización para ejecutar código de robo de credenciales en sus repositorios. No se ha detectado evidencia de exfiltración de datos de clientes.",
+    "url_imagen": "https://images.unsplash.com/photo-1618060931775-18ed14951776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MzEzMjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:hashicorp urges users to pause automated terraform and vault upgrades after ci attack",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4372,
     "fecha": "2026-12-08T09:01:42Z",
     "categoria": "Ciberseguridad",
