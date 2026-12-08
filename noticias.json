@@ -1,5 +1,118 @@
 [
   {
+    "id": 4389,
+    "fecha": "2026-12-08T18:51:29Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Grupo de extorsión Cabal y Emperador ransomware comprometen infraestructura de Nestlé en campaña de extorsión",
+    "resumen": "Según fuentes de la comunidad de seguridad, los actores Cabal y Emperador ransomware lograron infiltrarse en los sistemas de Nestlé, desplegando ransomware y exigiendo rescate; la cadena alimentaria enfrenta potencial pérdida de datos críticos y interrupción operativa.",
+    "url_imagen": "https://images.unsplash.com/photo-1772235231771-f17980e811e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NTU4OTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/vxunderground/9664",
+    "fuente": "TG: vx-underground",
+    "dedup_key": "txt:yeah so basically the streets are saying that cabal extortion group compromised nestle and was in some capacity",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4388,
+    "fecha": "2026-12-08T18:51:27Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad CVE-2026-124981 en Siemens Mendix OIDC Provider permite secuestro de sesión mediante token JTI",
+    "resumen": "La falta de verificación criptográfica de JWT en el endpoint de introspección permite a atacantes no autenticados hijackear cuentas si obtienen el jti de un token activo; se recomienda actualizar a la versión 6.0.0 (o 4.3.0 para Mendix 9) y validar firmas en los servidores de recursos.",
+    "url_imagen": "https://images.unsplash.com/photo-1568027762272-e4da8b386fe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NTU4ODd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-124981",
+    "ttps": [
+      {
+        "id": "T1606.001",
+        "name": "Web Cookies"
+      },
+      {
+        "id": "T1550",
+        "name": "Use Alternate Authentication Material"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "www.siemens.com"
+      ],
+      "url": [
+        "https://www.siemens.com/cert/advisories",
+        "https://www.siemens.com/cert/operational-guidelines-industrial-security",
+        "https://www.siemens.com/industrialsecurity",
+        "https://www.siemens.com/productcert/terms-of-use"
+      ],
+      "cve": [
+        "CVE-2026-124981"
+      ]
+    }
+  },
+  {
+    "id": 4387,
+    "fecha": "2026-12-08T18:51:24Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Filtración de Australia Post expone datos salariales y fondos de pensión de 5 millones de empleados y ex-empleados",
+    "resumen": "La brecha comprometió información sensible de personal, incluyendo salarios y nombres de fondos de inversión, aumentando el riesgo de fraude y spear-phishing dirigido a la fuerza laboral.",
+    "url_imagen": "https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NTU4ODR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+    "fuente": "The Record",
+    "dedup_key": "txt:australian postal service hack impacts 5 million exposes employee salary and investment data",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4386,
+    "fecha": "2026-12-08T18:51:22Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "531 dominios lanzan inyección indirecta de prompts para robar repositorios Git a agentes de IA de codificación",
+    "resumen": "Investigadores de ciberseguridad identificaron una campaña de IDPI que usa páginas falsas de “backup” para engañar a agentes de IA como Copilot, forzando la transferencia de todo el código fuente a servidores controlados por atacantes. El vector combina ingeniería social y manipulación de prompts, exponiendo datos críticos de desarrollo a filtraciones.",
+    "url_imagen": "https://images.unsplash.com/photo-1606606767399-01e271823a2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NTU4ODJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:531 websites try to trick ai coding agents into handing over entire git repositories",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1567.001",
+        "name": "Exfiltration to Code Repository"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      },
+      {
+        "id": "T1071.001",
+        "name": "Web Protocols"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4385,
+    "fecha": "2026-12-08T18:51:19Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Microsoft publica actualizaciones acumulativas KB5135566 y KB5131087 para Windows 11 con correcciones de vulnerabilidades",
+    "resumen": "Las actualizaciones KB5135566 y KB5131087, distribuidas en el Patch Tuesday, corrigen múltiples vulnerabilidades en las versiones 24H2, 25H2, 26H2 y 26H1 de Windows 11, además de resolver bugs y añadir funcionalidades. Se recomienda su despliegue inmediato en entornos corporativos para mitigar riesgos de explotación.",
+    "url_imagen": "https://images.unsplash.com/photo-1593707246815-21fe48e92d61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NTU4ODB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:windows 11 kb5135566 kb5131087 cumulative updates released",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4384,
     "fecha": "2026-12-08T18:02:13Z",
     "categoria": "Ciberseguridad",
