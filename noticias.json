@@ -1,5 +1,78 @@
 [
   {
+    "id": 4363,
+    "fecha": "2026-12-08T03:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Mixpanel obliga a restablecer credenciales tras ataque que explotó endpoint de carga de medios",
+    "resumen": "Un actor malicioso aprovechó una vulnerabilidad en el endpoint de carga de medios de Mixpanel desde el 26 de noviembre, forzando a la empresa a invalidar todas las credenciales de acceso para contener la intrusión. El incidente evidencia la necesidad de controles de validación de archivos y monitoreo de actividades sospechosas en plataformas de analítica.",
+    "url_imagen": "https://images.unsplash.com/photo-1685716851721-7e1419f2db18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2OTg5MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/secharvester/25089",
+    "fuente": "TG: Security Harvester",
+    "dedup_key": "txt:mixpanel resets credentials in response to cyberattack",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4362,
+    "fecha": "2026-12-08T03:01:45Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-94386: Apache Camel OAuth cache expone tokens across profiles",
+    "resumen": "La vulnerabilidad permite que varios perfiles OAuth compartan un caché estático de tokens, lo que puede resultar en la emisión de tokens con scopes o secretos diferentes a los configurados, facilitando accesos no autorizados a servicios. Afecta a Apache Camel 4.19.0-4.22.1; se recomienda actualizar a 4.23.0 o desactivar el caché de tokens.",
+    "url_imagen": "https://images.unsplash.com/photo-1612534526511-dd27833d6e50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2OTg5MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/502275",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-94386",
+    "ttps": [
+      {
+        "id": "T1606.002",
+        "name": "SAML Tokens"
+      },
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      },
+      {
+        "id": "T1552.004",
+        "name": "Private Keys"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-94386"
+      ]
+    }
+  },
+  {
+    "id": 4361,
+    "fecha": "2026-12-08T03:01:39Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CISA incorpora vulnerabilidad crítica de Azure API al catálogo KEV de Microsoft",
+    "resumen": "La agencia de seguridad cibernética de EE. UU. ha añadido al KEV una falla en la API de Azure que ya fue mitigada por Microsoft en noviembre, aunque los detalles técnicos siguen sin publicarse, lo que obliga a los equipos de SOC a validar la aplicación del parche.",
+    "url_imagen": "https://images.unsplash.com/photo-1664179212804-868bef932d5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2OTg4OTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:cisa adds critical azure api flaw to kev catalog",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4360,
+    "fecha": "2026-12-08T03:01:37Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "AARP desconecta sistemas críticos por riesgos emergentes de IA y refuerza controles de seguridad",
+    "resumen": "La organización ha puesto fuera de línea varios servicios en línea para mitigar vulnerabilidades asociadas al rápido despliegue de modelos de IA generativa, afectando temporalmente el acceso de miembros a sus cuentas. La medida busca prevenir posibles exploits de IA que podrían comprometer datos personales y operacionales.",
+    "url_imagen": "https://images.unsplash.com/photo-1669054626218-f0b57b8ec632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2OTg4OTd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:aarp takes systems offline over ai related security concerns",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4359,
     "fecha": "2026-12-08T00:01:24Z",
     "categoria": "Ciberseguridad",
