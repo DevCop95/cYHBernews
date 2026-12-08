@@ -1,5 +1,105 @@
 [
   {
+    "id": 4394,
+    "fecha": "2026-12-08T21:01:56Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-126124 permite ejecución remota de código en Ivanti IT Service Management",
+    "resumen": "La vulnerabilidad de deserialización de datos no confiables (CVE-2026-126124) afecta a Ivanti ITSM versiones anteriores a 2025.3 y 2026.3.1.3, permitiendo a un atacante no autenticado ejecutar código arbitrario de forma remota. Se han publicado parches de seguridad en noviembre de 2026 para todas las versiones afectadas.",
+    "url_imagen": "https://images.unsplash.com/photo-1689608172664-837c6675ceba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NjM3MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-126124",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-126124",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-126124"
+      ]
+    }
+  },
+  {
+    "id": 4393,
+    "fecha": "2026-12-08T21:01:54Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Microsoft insta al Congreso de EE. UU. a prohibir usos de IA que puedan romper cifrado y habilitar automejora recursiva",
+    "resumen": "Microsoft propone legislación bipartidista para vetar legalmente aplicaciones de IA capaces de vulnerar criptografía y de auto-mejorarse sin control humano, citando riesgos para la seguridad digital y la estabilidad societal. La medida busca establecer un marco regulatorio similar al de materiales nucleares, con evaluaciones gubernamentales obligatorias antes del despliegue de modelos avanzados.",
+    "url_imagen": "https://images.unsplash.com/photo-1674027444636-ce7379d51252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NjM3MTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:microsoft pide prohibir por ley los usos mas peligrosos de la ia y alerta del riesgo de esperar a una crisis",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4392,
+    "fecha": "2026-12-08T21:01:52Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Campaña ClickFix usa agente de codificación IA para robar datos a usuarios de criptomonedas",
+    "resumen": "Microsoft Threat Intelligence detectó que la campaña ClickFix distribuye una extensión de navegador maliciosa y explota un agente de codificación basado en IA legítimo para extraer credenciales y claves privadas de usuarios de criptomonedas. El vector combina ingeniería social dirigida y abuso de herramientas de desarrollo IA, incrementando el riesgo de exfiltración de activos digitales.",
+    "url_imagen": "https://images.unsplash.com/photo-1617208203738-f71ee5c873ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NjM3MTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "fuente": "Microsoft Security",
+    "dedup_key": "txt:clickfix campaign targets crypto users with ai coding agent",
+    "ttps": [
+      {
+        "id": "T1129",
+        "name": "Shared Modules"
+      },
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing Link"
+      },
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4391,
+    "fecha": "2026-12-08T21:01:50Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CISA Malcolm vulnerado por múltiples CVE críticos permite SSRF y divulgación de credenciales",
+    "resumen": "Las versiones ≤v26.10.0 de CISA Malcolm presentan al menos diez CVE, entre ellos CVE-2026-129519 que habilita SSRF mediante regex NGINX mal configurado, exponiendo credenciales y permitiendo redirección a hosts controlados. El vendor ha corregido todas las vulnerabilidades en la versión 26.11.0.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064548016-0b5c13ca2c85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NjM3MTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+    "fuente": "CISA Advisories",
+    "dedup_key": "txt:cisa malcolm view csaf summary successful exploitation of this vulnerability could allow an att",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-117672",
+        "CVE-2026-129519",
+        "CVE-2026-130431",
+        "CVE-2026-131908",
+        "CVE-2026-133559",
+        "CVE-2026-133567",
+        "CVE-2026-134586",
+        "CVE-2026-134901",
+        "CVE-2026-140180",
+        "CVE-2026-140264"
+      ]
+    }
+  },
+  {
+    "id": 4390,
+    "fecha": "2026-12-08T21:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Ataque a la cadena de suministro de ExtendThemes compromete ocho plugins de WordPress y crea cuentas",
+    "resumen": "Un actor malicioso inyectó JavaScript malicioso en los feeds de notificación de ocho plugins de ExtendThemes, permitiendo la creación de cuentas de administrador no autorizadas y potencial acceso total al sitio. El vector de ataque se basa en la manipulación de la cadena de suministro de plugins, elevando el riesgo de compromiso de cientos de sitios WordPress.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NjM3MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:extendthemes supply chain attack creates rogue wordpress admins",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4389,
     "fecha": "2026-12-08T18:51:29Z",
     "categoria": "Ciberseguridad",
