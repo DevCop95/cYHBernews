@@ -1,5 +1,79 @@
 [
   {
+    "id": 4367,
+    "fecha": "2026-12-08T04:30:50Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Las revisiones de acceso son teatro de cumplimiento y no reducen el riesgo real",
+    "resumen": "Los procesos actuales de revisión de accesos se centran en cumplir auditorías y no en detectar privilegios excesivos, lo que deja expuestas a las organizaciones a escaladas de privilegio y movimientos laterales. Se recomienda implementar análisis basados en comportamiento y automatización de políticas de least-privilege para mitigar amenazas internas.",
+    "url_imagen": "https://images.unsplash.com/photo-1719253481072-5579e62d0a3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MDQyNTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:access reviews are compliance theater here s what actually reduces risk",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4366,
+    "fecha": "2026-12-08T04:30:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-120171 permite acceso no autenticado a SAP Commerce Cloud y compromete CIA",
+    "resumen": "Una mala configuración en SAP Commerce Cloud expone un componente interno a internet, permitiendo a un atacante sin credenciales modificar contenido y alterar la confidencialidad, integridad y disponibilidad del sistema. El vector de ataque es acceso directo vía HTTP sin autenticación, con CVSS 10.0 que indica riesgo crítico.",
+    "url_imagen": "https://images.unsplash.com/photo-1592609930961-219235eded71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MDQyNDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-120171",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-120171"
+      ]
+    }
+  },
+  {
+    "id": 4365,
+    "fecha": "2026-12-08T04:30:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hackers comprometen NHN Cloud explotando vulnerabilidades en controladores NVIDIA GPU",
+    "resumen": "Los atacantes aprovecharon fallas críticas en los drivers de GPUs NVIDIA para infiltrarse en el hipervisor de NHN Cloud, obteniendo acceso a máquinas virtuales y potencialmente a datos de clientes. La brecha evidencia la necesidad de parchear rápidamente los controladores de hardware AI en entornos de nube.",
+    "url_imagen": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MDQyNDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:hackers exploit nvidia driver flaws in nhn cloud hypervisor breach",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4364,
+    "fecha": "2026-12-08T04:30:40Z",
+    "categoria": "IA",
+    "severidad": "ALTA",
+    "titulo": "Fragmented Attacks aumentan el riesgo en agentes IA multi-superficie mediante prompts distribuidos",
+    "resumen": "Un nuevo pre-print muestra que dividir un prompt malicioso entre varias superficies de exposición (system prompt, RAG, memoria, herramientas, etc.) permite evadir detecciones tradicionales y comprometer agentes IA complejos. La técnica eleva el Attack Surface Rate y requiere monitoreo semántico global para mitigación.",
+    "url_imagen": "https://images.unsplash.com/photo-1782330389895-e9c5c7101f60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MDQyNDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "http://www.elladodelmal.com/2026/12/multi-surface-fragmented-attacks-contra.html",
+    "fuente": "El Lado Del Mal",
+    "dedup_key": "txt:multi surface fragmented attacks contra agentes ia",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4363,
     "fecha": "2026-12-08T03:01:46Z",
     "categoria": "Ciberseguridad",
