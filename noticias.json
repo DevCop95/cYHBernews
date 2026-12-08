@@ -1,5 +1,55 @@
 [
   {
+    "id": 4369,
+    "fecha": "2026-12-08T06:01:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad de condición de carrera CVE-2026-129593 en JP1/IT Desktop Management 2",
+    "resumen": "La falla permite a un atacante local ejecutar código arbitrario al explotar la condición de carrera en los módulos Manager y Operations Director de JP1/IT Desktop Management 2 versiones 12-00 a 13-50-07. El vector de ataque es local, pero la explotación puede escalar privilegios y comprometer la gestión de endpoints.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064643087-96ce7f0737c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MDk2OTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/502431",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-129593",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-129593"
+      ]
+    }
+  },
+  {
+    "id": 4368,
+    "fecha": "2026-12-08T06:01:28Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-129558 permite desbordamiento de búfer crítico en JP1/IT Desktop Management 2 versiones 10-50 a 13-50-07",
+    "resumen": "La vulnerabilidad de tipo stack-based buffer overflow (CVSS 10.0) afecta a los componentes Manager, Operations Director y Job Management Partner de JP1/IT Desktop Management 2, permitiendo ejecución remota de código bajo privilegios de sistema. Los atacantes pueden explotarla mediante paquetes especialmente formateados dirigidos a los puertos de gestión, comprometiendo entornos de administración de endpoints.",
+    "url_imagen": "https://images.unsplash.com/photo-1624916145576-5b5772d9bccb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MDk2ODh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-129558",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-129558",
+    "ttps": [
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-129558"
+      ]
+    }
+  },
+  {
     "id": 4367,
     "fecha": "2026-12-08T04:30:50Z",
     "categoria": "Ciberseguridad",
