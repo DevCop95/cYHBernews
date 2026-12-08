@@ -1,5 +1,104 @@
 [
   {
+    "id": 4384,
+    "fecha": "2026-12-08T18:02:13Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-103934 permite escape de sandbox JavaScript en Enclave y ejecución arbitraria de código",
+    "resumen": "La vulnerabilidad crítica (CVSS 10.0) combina dos fallos en Enclave 2.15.0 que permiten a código de agente IA evadir el sandbox y ejecutar funciones host, comprometiendo la integridad del proceso. Afecta a entornos que ejecutan agentes autónomos en JavaScript y se corrige en la versión 2.15.1.",
+    "url_imagen": "https://images.unsplash.com/photo-1666875758381-9e627d24133e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NTI5MzN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-103934",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-103934",
+    "ttps": [
+      {
+        "id": "T1497",
+        "name": "Virtualization/Sandbox Evasion"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      },
+      {
+        "id": "T1547.001",
+        "name": "Registry Run Keys / Startup Folder"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-103934"
+      ]
+    }
+  },
+  {
+    "id": 4383,
+    "fecha": "2026-12-08T18:02:08Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "AGCO confirma interrupción de su sistema inteligente PTx tras ciberataque que afecta producción agrícola",
+    "resumen": "El ataque ha dejado inoperativo el sistema PTx, plataforma de agricultura de precisión y autonomía, provocando paralización de la fabricación y operaciones desde noviembre; se investiga posible acceso no autorizado a la red de control industrial.",
+    "url_imagen": "https://images.unsplash.com/photo-1583743493454-f122b10f8920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NTI5Mjh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+    "fuente": "The Record",
+    "dedup_key": "txt:farm equipment giant agco reports business and manufacturing disruption after cyberattack",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4382,
+    "fecha": "2026-12-08T18:02:05Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Mirai domina amenazas IoT/OT y revela brechas de seguridad persistentes en dispositivos de borde",
+    "resumen": "El botnet Mirai, con más de una década de operación, generó el 92,9 % de las cargas útiles únicas dirigidas a dispositivos edge en los últimos 12 meses, evidenciando vulnerabilidades críticas en la cadena de suministro de IoT/OT. La persistencia del malware subraya la necesidad de reforzar la segmentación de red, la gestión de parches y la monitorización continua en entornos industriales.",
+    "url_imagen": "https://images.unsplash.com/photo-1596457233038-45a990575b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NTI5MjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:mirai s iot ot threat dominance exposes persistent security gaps",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4381,
+    "fecha": "2026-12-08T18:02:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Nestlé investiga ciberataque de dos grupos de hackers que alegan haber robado datos corporativos",
+    "resumen": "La compañía suiza confirmó la investigación de una intrusión que, según los atacantes, comprometió sistemas internos y extrajo información confidencial; se están analizando vectores de acceso y posibles impactos en la cadena de suministro.",
+    "url_imagen": "https://images.unsplash.com/photo-1630332458162-acc073374da7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NTI5MjJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:nestle investigates cyberattack claimed by two hacking groups",
+    "ttps": [
+      {
+        "id": "T1567",
+        "name": "Exfiltration Over Web Service"
+      },
+      {
+        "id": "T1567.001",
+        "name": "Exfiltration to Code Repository"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4380,
     "fecha": "2026-12-08T15:02:05Z",
     "categoria": "Ciberseguridad",
