@@ -1,5 +1,60 @@
 [
   {
+    "id": 4372,
+    "fecha": "2026-12-08T09:01:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Fortra desactiva servidor de Cobalt Strike y revoca todas sus licencias tras incidente de ciberseguridad impulsado por IA",
+    "resumen": "La empresa ha puesto offline el servidor de descargas de Cobalt Strike y anulado cada clave de licencia, citando un ataque que explotó vulnerabilidades en la cadena de suministro y utilizó técnicas de IA para evadir detección. La medida busca contener la exposición de clientes y prevenir la reutilización del toolkit en campañas de post-explotación.",
+    "url_imagen": "https://images.unsplash.com/photo-1654588836225-f6953d1b697d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MjA1MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:fortra revokes all cobalt strike license keys after cyberattack",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4371,
+    "fecha": "2026-12-08T09:01:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-120164 permite acceso no autenticado a SAP Kyma API Gateway y fuga de datos",
+    "resumen": "La vulnerabilidad en SAP Kyma API Gateway omite la aplicación correcta de reglas de autorización cuando se solapan configuraciones de enrutamiento, permitiendo a un atacante no autenticado ejecutar solicitudes manipuladas para leer y modificar datos críticos del backend. El vector de ataque es remoto y no requiere credenciales, impactando gravemente la confidencialidad e integridad de la información.",
+    "url_imagen": "https://images.unsplash.com/photo-1659274270360-eaa4475d5557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MjA1MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-120164",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1565.001",
+        "name": "Stored Data Manipulation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-120164"
+      ]
+    }
+  },
+  {
+    "id": 4370,
+    "fecha": "2026-12-08T09:01:33Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "WhatsApp despliega detección de estafas en dispositivo preservando cifrado de extremo a extremo",
+    "resumen": "La nueva función opcional Scam Alert analiza mensajes entrantes mediante IA local para identificar posibles fraudes, pausa la conversación y muestra la ubicación del remitente y grupos comunes, sin comprometer el cifrado end-to-end. Su despliegue gradual afecta a usuarios de mensajería instantánea y refuerza la defensa contra phishing en tiempo real.",
+    "url_imagen": "https://images.unsplash.com/photo-1618060932014-4deda4932554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MjA0OTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:whatsapp rolls out on device scam detection with end to end encryption preserved",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4369,
     "fecha": "2026-12-08T06:01:30Z",
     "categoria": "Ciberseguridad",
