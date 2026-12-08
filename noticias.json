@@ -1,5 +1,100 @@
 [
   {
+    "id": 4359,
+    "fecha": "2026-12-08T00:01:24Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-96783 permite suplantación de identidad en MaxKey mediante clave RSA privada expuesta",
+    "resumen": "La vulnerabilidad crítica (CVSS 10.0) en MaxKey 4.1.12 y versiones anteriores incluye la clave RSA privada por defecto en el keystore loginjwkkeystore.jwks, lo que permite a un atacante no autenticado firmar JWTs y obtener sesiones de cualquier usuario, incluido admin. La explotación brinda control total sobre usuarios, aplicaciones y configuraciones IAM, sin parche disponible actualmente.",
+    "url_imagen": "https://images.unsplash.com/photo-1623479322729-28b25c16b011?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2ODgwODR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-96783",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-96783",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-96783"
+      ]
+    }
+  },
+  {
+    "id": 4358,
+    "fecha": "2026-12-08T00:01:20Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "INFO",
+    "titulo": "Palo Alto Networks presenta dos papers de seguridad IA en NeurIPS 2026 para validar alineación y proteger",
+    "resumen": "Unit 42 expone metodologías novedosas para probar la alineación de LLMs y reforzar la integridad de los sistemas de evaluación de IA, mitigando riesgos de manipulación y evasión de detección. La investigación se incorpora al programa principal de NeurIPS 2026, reforzando la colaboración entre ciberseguridad e IA.",
+    "url_imagen": "https://images.unsplash.com/photo-1562813733-b31f71025d54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2ODgwODB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:palo alto networks ai security research accepted to the neurips 2026 main conference",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4357,
+    "fecha": "2026-12-08T00:01:17Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Brecha de detección permite a atacantes impulsados por IA evadir SOC de una sola fase",
+    "resumen": "Los adversarios aprovechan la dependencia de los SOC en indicadores aislados, cambiando tácticas en tiempo real para operar low-and-slow y dispersar actividades entre alertas no revisadas, lo que neutraliza la eficacia de los modelos de detección basados en IA. Se requiere correlación contextual y análisis multivector para cerrar el hueco.",
+    "url_imagen": "https://images.unsplash.com/photo-1731781916225-03a9107a0cbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2ODgwNzd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:the detection gap ai driven attackers are exploiting and how to close it",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4356,
+    "fecha": "2026-12-08T00:01:14Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Hackers inundan GitHub con repositorios falsos de apps Windows para distribuir infostealers",
+    "resumen": "Se detectaron cientos de repositorios fraudulentos que imitan aplicaciones populares de Windows y entregan malware tipo infostealer mediante campañas ClickFix, aprovechando la confianza de la plataforma para la distribución masiva. La técnica aumenta la superficie de ataque y requiere vigilancia reforzada de repositorios de código abierto.",
+    "url_imagen": "https://images.unsplash.com/photo-1563206767-5b18f218e8de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2ODgwNzV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:hackers flood github with fake windows apps to spread infostealers",
+    "ttps": [
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      },
+      {
+        "id": "T1036",
+        "name": "Masquerading"
+      },
+      {
+        "id": "T1204.001",
+        "name": "Malicious Link"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4355,
+    "fecha": "2026-12-08T00:01:11Z",
+    "categoria": "IA",
+    "severidad": "CRITICA",
+    "titulo": "Agentes de IA gestionarán permisos de otros agentes, según Snowflake, para 2027",
+    "resumen": "Mayank Upadhyay de Snowflake prevé que los agentes autónomos de IA asignarán y revocarán permisos entre sí, eliminando la aprobación manual y reduciendo la exposición a vulnerabilidades críticas. Esta automatización requerirá plataformas de observabilidad que monitoricen razonamiento, límites financieros y sesiones de agentes.",
+    "url_imagen": "https://images.unsplash.com/photo-1675557570482-df9926f61d86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2ODgwNzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/ia-y-ciberseguridad-los-agentes-empezaran-a-configurar-los-permisos-de-otros-agentes/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:ia y ciberseguridad los agentes empezaran a configurar los permisos de otros agentes",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4354,
     "fecha": "2026-12-07T21:01:32Z",
     "categoria": "Ciberseguridad",
