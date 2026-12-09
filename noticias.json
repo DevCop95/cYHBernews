@@ -1,5 +1,72 @@
 [
   {
+    "id": 4406,
+    "fecha": "2026-12-09T09:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Siemens Mendix Runtime vulnerado por CVE-2026-135278 permite sesiones persistentes tras desactivación de usuarios",
+    "resumen": "La vulnerabilidad CVE-2026-135278 en Mendix Runtime omite la revocación de sesiones cuando una cuenta se marca como inactiva, permitiendo a un atacante autenticado mantener la sesión y modificar datos bajo los permisos previos. Siemens ha publicado parches para versiones específicas y recomienda actualizar y aplicar mitigaciones de red.",
+    "url_imagen": "https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4MDY5MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-135278",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1539",
+        "name": "Steal Web Session Cookie"
+      },
+      {
+        "id": "T1550.004",
+        "name": "Web Session Cookie"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "www.siemens.com"
+      ],
+      "url": [
+        "https://www.siemens.com/cert/advisories",
+        "https://www.siemens.com/cert/operational-guidelines-industrial-security",
+        "https://www.siemens.com/industrialsecurity",
+        "https://www.siemens.com/productcert/terms-of-use"
+      ],
+      "cve": [
+        "CVE-2026-135278"
+      ]
+    }
+  },
+  {
+    "id": 4405,
+    "fecha": "2026-12-09T09:01:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "IIS2Bleed permite ejecución remota no autenticada al exfiltrar memoria de HTTP.sys en servidores IIS",
+    "resumen": "La vulnerabilidad en el driver HTTP.sys de Windows expone claves criptográficas de aplicaciones ASP.NET y habilita RCE sin autenticación, afectando a todos los entornos que ejecutan IIS. Microsoft ha publicado un parche para mitigar el riesgo.",
+    "url_imagen": "https://images.unsplash.com/photo-1594398985750-3b54ec074a0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4MDY5MDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:iis2bleed researchers turn 7 5 rated windows flaw into unauthenticated rce on iis servers",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1005",
+        "name": "Data from Local System"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "asp.net"
+      ]
+    }
+  },
+  {
     "id": 4404,
     "fecha": "2026-12-09T06:02:05Z",
     "categoria": "Ciberseguridad",
