@@ -1,5 +1,73 @@
 [
   {
+    "id": 4409,
+    "fecha": "2026-12-09T12:02:07Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad remota sin autenticación en PHPGurukul OLMS 1.0 permite manipular categorías (CVE-2026-147378)",
+    "resumen": "La falla en la función UPDATE_CATEGORY_DETAILS del módulo adminviews.py permite a un atacante remoto ejecutar operaciones sin autenticación, exponiendo la gestión de categorías del sistema de biblioteca. El exploit ya está disponible públicamente, incrementando el riesgo de compromisos en entornos educativos y de gestión documental.",
+    "url_imagen": "https://images.unsplash.com/photo-1619168145709-66767177bbab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4MTc3Mjd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/507679",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-147378",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-147378"
+      ]
+    }
+  },
+  {
+    "id": 4408,
+    "fecha": "2026-12-09T12:01:58Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Emperador ransomware despliega SystemKiller para neutralizar 30 soluciones de seguridad antes del cifrado",
+    "resumen": "El grupo Emperador utiliza la herramienta firmada por Microsoft, SystemKiller, que desactiva productos de seguridad de 30 proveedores, facilitando la fase de encryptado y ampliando su superficie de ataque. La técnica indica una mayor sofisticación en la cadena de suministro de malware y requiere revisión de políticas de confianza de código.",
+    "url_imagen": "https://images.unsplash.com/photo-1654588836225-f6953d1b697d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4MTc3MTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:emperador ransomware uses new systemkiller tool to disable security",
+    "ttps": [
+      {
+        "id": "T1562.001",
+        "name": "Disable or Modify Tools"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4407,
+    "fecha": "2026-12-09T12:01:56Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Progress revela 15 vulnerabilidades críticas en WhatsUp Gold, incluido CVE-2026-124048",
+    "resumen": "Se identifican 15 fallas en versiones 24.0.3-<26.1.0, una crítica y 12 de alta severidad que permiten ejecución remota de código, secuestro de sesiones y XSS; la mitigación requiere actualizar a 26.1.0 o superior.",
+    "url_imagen": "https://images.unsplash.com/photo-1646215957764-f7bfe45d0c67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4MTc3MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-whatsup-gold-de-progress",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-124048",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1539",
+        "name": "Steal Web Session Cookie"
+      },
+      {
+        "id": "T1189",
+        "name": "Drive-by Compromise"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-124048"
+      ]
+    }
+  },
+  {
     "id": 4406,
     "fecha": "2026-12-09T09:01:46Z",
     "categoria": "Ciberseguridad",
