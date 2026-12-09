@@ -1,5 +1,82 @@
 [
   {
+    "id": 4397,
+    "fecha": "2026-12-09T00:02:31Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hitachi Energy RTU500 series CMU firmware vulnerado por múltiples CVE críticos que permiten DoS y ejecución remota",
+    "resumen": "Se identifican 17 CVE (p. ej. CVE-2026-10765, CVE-2026-13137) que afectan versiones 12.7-13.9 del firmware RTU500, explotables vía IEC 61850 MMS y parsers REST para provocar denegación de servicio, corrupción de memoria y posible ejecución de código. Hitachi recomienda actualizar a la versión 13.9.2 para mitigar los riesgos en infraestructuras energéticas.",
+    "url_imagen": "https://images.unsplash.com/photo-1590865948290-0b718c33d28e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NzQ1NTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+    "fuente": "CISA Advisories",
+    "dedup_key": "txt:hitachi energy rtu500 series cmu",
+    "ttps": [
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "www.hitachienergy.com"
+      ],
+      "url": [
+        "https://www.hitachienergy.com/contact-us/"
+      ],
+      "cve": [
+        "CVE-2026-102633",
+        "CVE-2026-10765",
+        "CVE-2026-113351",
+        "CVE-2026-115506",
+        "CVE-2026-117610",
+        "CVE-2026-118370",
+        "CVE-2026-124754",
+        "CVE-2026-13137",
+        "CVE-2026-14569",
+        "CVE-2026-41080",
+        "CVE-2026-45186",
+        "CVE-2026-66046",
+        "CVE-2026-72522",
+        "CVE-2026-77214",
+        "CVE-2026-86138",
+        "CVE-2026-86139",
+        "CVE-2026-86143"
+      ]
+    }
+  },
+  {
+    "id": 4396,
+    "fecha": "2026-12-09T00:02:28Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Microsoft publica 1.329 parches, 107 críticos, con exploits activos en dos vulnerabilidades",
+    "resumen": "El Patch Tuesday de diciembre 2026 incluye 1.329 vulnerabilidades corregidas, de las cuales 107 son críticas y dos ya están siendo explotadas en activo, lo que eleva el riesgo de compromisos en entornos Windows sin aplicar los parches.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064643392-8dd713152ae9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NzQ1NDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://isc.sans.edu/diary/rss/33588",
+    "fuente": "SANS ISC",
+    "dedup_key": "txt:microsoft patch tuesday december 2026 tue dec 8th",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4395,
+    "fecha": "2026-12-09T00:02:25Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Anthropic refuerza políticas para bloquear criptoanálisis asistido por IA ante vulnerabilidad en ECC",
+    "resumen": "La empresa ha actualizado la política de uso y añadido salvaguardas a los modelos Claude para impedir que se generen técnicas de ruptura de criptografía basada en curvas elípticas, mitigando riesgos de explotación de la debilidad reportada en ECC.",
+    "url_imagen": "https://images.unsplash.com/photo-1511376777868-611b54f68947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3NzQ1NDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:anthropic blocks ai assisted cryptanalysis amid fears of ecc weakness",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4394,
     "fecha": "2026-12-08T21:01:56Z",
     "categoria": "Ciberseguridad",
