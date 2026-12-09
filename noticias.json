@@ -1,5 +1,84 @@
 [
   {
+    "id": 4404,
+    "fecha": "2026-12-09T06:02:05Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-48400 expone información en Adobe Experience Manager Forms JEE y permite escalada de privilegios",
+    "resumen": "La vulnerabilidad de exposición de información (CVE-2026-48400) permite a un atacante leer datos sensibles sin interacción del usuario y potencialmente escalar privilegios dentro de AEM Forms JEE. El vector de ataque es remoto y no requiere credenciales previas.",
+    "url_imagen": "https://images.unsplash.com/photo-1612534526511-dd27833d6e50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3OTYxMjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/507680",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-48400",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1039",
+        "name": "Data from Network Shared Drive"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-48400"
+      ]
+    }
+  },
+  {
+    "id": 4403,
+    "fecha": "2026-12-09T06:02:00Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad CVE-2026-3414 en CEFALY Connected permite control remoto y suplantación",
+    "resumen": "La falla de credenciales hard-coded y PIN Bluetooth de 6 dígitos permite a un atacante cercano tomar el control de la conexión activa o impersonar el dispositivo médico. Afecta a todos los modelos de CEFALY Connected instalados en entornos de salud pública en Norteamérica, Europa y Australia, con CVSS 8.1 (alto).",
+    "url_imagen": "https://images.unsplash.com/photo-1583695477819-357b45d15825?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3OTYxMjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-3414",
+    "ttps": [
+      {
+        "id": "T1552.006",
+        "name": "Group Policy Preferences"
+      },
+      {
+        "id": "T1110.001",
+        "name": "Password Guessing"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "www.cefaly.com"
+      ],
+      "cve": [
+        "CVE-2026-3414"
+      ]
+    }
+  },
+  {
+    "id": 4402,
+    "fecha": "2026-12-09T06:01:56Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Filtraciones financieras en Corea del Sur, Singapur y Hong Kong obligan a reforzar seguridad bancaria",
+    "resumen": "Grupos de amenaza comprometieron datos sensibles en tres centros financieros asiáticos en menos de una semana, exponiendo información de clientes y vulnerando controles de acceso. Los reguladores emitieron alertas urgentes para que bancos y usuarios implementen MFA, monitoreo de anomalías y refuercen la segmentación de redes.",
+    "url_imagen": "https://images.unsplash.com/photo-1607428899307-ccc89f148912?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3OTYxMTd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:south korea singapore hong kong scramble following financial breaches",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4401,
     "fecha": "2026-12-09T05:57:47Z",
     "categoria": "IA",
