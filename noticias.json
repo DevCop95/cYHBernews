@@ -1,5 +1,154 @@
 [
   {
+    "id": 4416,
+    "fecha": "2026-12-09T18:02:15Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "IA agente acelera ataques cibernéticos contra sistemas de salud, ampliando la ventana de exposición",
+    "resumen": "Los adversarios emplean modelos de IA agente para automatizar vulnerabilidades en infraestructuras clínicas, comprometiendo datos de pacientes y manipulando algoritmos de diagnóstico en tiempo real. La defensa requiere segmentación estricta, monitoreo de comportamiento de IA y actualización continua de EDR y SIEM.",
+    "url_imagen": "https://images.unsplash.com/photo-1598281944140-e3673d72513c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4MzkzMzZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:how agentic ai is changing the healthcare cyberthreat landscape",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4415,
+    "fecha": "2026-12-09T18:02:14Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad RCE en Microsoft IIS permite ataque wormable, alerta Infocon en nivel amarillo",
+    "resumen": "Se ha divulgado un exploit completo para la vulnerabilidad RCE en IIS, facilitando la propagación automática tipo worm; se recomienda parchear de inmediato para evitar compromisos masivos.",
+    "url_imagen": "https://images.unsplash.com/photo-1567641091594-71640a68f847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4MzkzMzR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://isc.sans.edu/diary/rss/33592",
+    "fuente": "SANS ISC",
+    "dedup_key": "txt:nemesiis patch your microsoft iis servers immediately wed dec 9th",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4414,
+    "fecha": "2026-12-09T18:02:11Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Dolos emplea esteganografía para ocultar instrucciones maliciosas en imágenes y comprometer agentes de IA",
+    "resumen": "La técnica de inyección de prompts mediante imágenes esteganográficas permite evadir filtros de contenido y ejecutar código malicioso en modelos de lenguaje como GPT y Claude, ampliando la superficie de ataque de agentes autónomos.",
+    "url_imagen": "https://images.unsplash.com/photo-1585835301403-3046a2509a12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4MzkzMzF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:dolos ai attack hides malicious instructions inside images",
+    "ttps": [
+      {
+        "id": "T1027",
+        "name": "Obfuscated Files or Information"
+      },
+      {
+        "id": "T1027.003",
+        "name": "Steganography"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4413,
+    "fecha": "2026-12-09T18:02:08Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-136270 en glibc permite escalada de privilegios en Ubuntu y Debian",
+    "resumen": "Un fallo en la biblioteca GNU C Library (glibc) presente desde 2000 permite a atacantes locales explotar programas setuid para obtener privilegios de root; los parches ya están disponibles para Ubuntu y Debian.",
+    "url_imagen": "https://images.unsplash.com/photo-1563206767-5b18f218e8de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4MzkzMjh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-136270",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1548.001",
+        "name": "Setuid and Setgid"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-136270"
+      ]
+    }
+  },
+  {
+    "id": 4412,
+    "fecha": "2026-12-09T18:02:04Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Siemens publica 13 avisos de seguridad con 32 vulnerabilidades críticas y altas en su portafolio industrial",
+    "resumen": "La explotación de las vulnerabilidades identificadas permite ejecución de código arbitrario, elevación de privilegios y denegación de servicio en controladores y software de automatización; Siemens recomienda actualizar firmware y aplicar mitigaciones específicas por producto.",
+    "url_imagen": "https://images.unsplash.com/photo-1630332458162-acc073374da7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4MzkzMjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-siemens",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:multiples vulnerabilidades en productos de siemens",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1610",
+        "name": "Deploy Container"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "private-cloud.registry.mendix.com",
+        "registry.mendix.com"
+      ],
+      "cve": [
+        "CVE-2026-101194",
+        "CVE-2026-103861",
+        "CVE-2026-103862",
+        "CVE-2026-114938",
+        "CVE-2026-121004",
+        "CVE-2026-121005",
+        "CVE-2026-121879",
+        "CVE-2026-133110",
+        "CVE-2026-135681",
+        "CVE-2026-136161",
+        "CVE-2026-136162",
+        "CVE-2026-2648",
+        "CVE-2026-33859",
+        "CVE-2026-33860",
+        "CVE-2026-4455",
+        "CVE-2026-6305",
+        "CVE-2026-6306",
+        "CVE-2026-6361",
+        "CVE-2026-81572",
+        "CVE-2026-81573",
+        "CVE-2026-81574",
+        "CVE-2026-81575",
+        "CVE-2026-81576",
+        "CVE-2026-98432"
+      ]
+    }
+  },
+  {
     "id": 4411,
     "fecha": "2026-12-09T15:02:04Z",
     "categoria": "Ciberseguridad",
