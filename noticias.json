@@ -1,5 +1,105 @@
 [
   {
+    "id": 4421,
+    "fecha": "2026-12-09T21:02:24Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-118044 permite a atacantes no autenticados eliminar columnas y renombrar tablas en WordPress",
+    "resumen": "La vulnerabilidad crítica (CVSS 10.0) en el plugin Black-Desk carece de verificaciones de capacidad, nonce y validación de identificadores de base de datos, lo que permite inyección SQL para alterar el esquema y provocar pérdida de datos y caída del sitio.",
+    "url_imagen": "https://images.unsplash.com/photo-1742522197047-0fbf649b17bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4NTAxNDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-118044",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-118044",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-118044"
+      ]
+    }
+  },
+  {
+    "id": 4420,
+    "fecha": "2026-12-09T21:02:20Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Cloudflare habilita API GraphQL para hunting de ataques dirigidos a WAF y detección de NemesIIS",
+    "resumen": "La nueva API GraphQL de Cloudflare permite a los equipos de SOC correlacionar logs de WAF en tiempo real, facilitando la identificación de campañas como NemesIIS y la generación de alertas automáticas. Su integración con plataformas SIEM mejora la visibilidad y reduce el tiempo de respuesta ante amenazas web.",
+    "url_imagen": "https://images.unsplash.com/photo-1607971584791-aca00eb17fd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4NTAxNDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://isc.sans.edu/diary/rss/33594",
+    "fuente": "SANS ISC",
+    "dedup_key": "txt:threat hunting with cloudflare s graphql analytics api wed dec 9th",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4419,
+    "fecha": "2026-12-09T21:02:18Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "IA acelera la criptoanálisis y obliga a renovar algoritmos de cifrado antes de 2027",
+    "resumen": "Modelos de lenguaje avanzados, como los de Anthropic, han demostrado capacidad para atacar algoritmos de lattice y curvas elípticas, aunque los ataques siguen siendo teóricos y requieren recursos imposibles de construir. El hallazgo obliga a los equipos de seguridad a acelerar la adopción de esquemas post-cuánticos y a revisar los tamaños de clave en infraestructuras críticas.",
+    "url_imagen": "https://images.unsplash.com/photo-1756908992154-c8a89f5e517f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4NTAxMzh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+    "fuente": "Schneier on Security",
+    "dedup_key": "txt:ai s cryptography breakthroughs present a danger and an opportunity",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4418,
+    "fecha": "2026-12-09T21:02:14Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Caspian Raven, grupo ruso, compromete 36 entidades de energía, defensa y gobierno en Asia Central",
+    "resumen": "La campaña de espionaje cibernético, atribuida a Caspian Raven y vinculada al Estado ruso, ha infiltrado redes de sectores críticos en Kazajistán, Uzbekistán, Armenia, Azerbaiyán, Georgia y Turquía, usando spear-phishing y malware modular para exfiltrar datos estratégicos.",
+    "url_imagen": "https://images.unsplash.com/photo-1596457233038-45a990575b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4NTAxMzR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:russia linked caspian raven hackers target 36 entities in cyber espionage campaign",
+    "ttps": [
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1027",
+        "name": "Obfuscated Files or Information"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1105",
+        "name": "Ingress Tool Transfer"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4417,
+    "fecha": "2026-12-09T21:02:12Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Brecha en Latitude.sh permite acceso a servidores de clientes y afecta plataforma de gestión",
+    "resumen": "Un atacante comprometió el host bare metal de Latitude.sh, obteniendo acceso a máquinas virtuales y provocando interrupción del servicio; la vulnerabilidad expone datos críticos y evidencia falta de segmentación de red.",
+    "url_imagen": "https://images.unsplash.com/photo-1608742213509-815b97c30b36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4NTAxMzN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:bare metal host latitude sh breach led to customer server hacks",
+    "ttps": [
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4416,
     "fecha": "2026-12-09T18:02:15Z",
     "categoria": "Ciberseguridad",
