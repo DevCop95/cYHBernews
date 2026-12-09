@@ -1,5 +1,74 @@
 [
   {
+    "id": 4424,
+    "fecha": "2026-12-09T21:26:09Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica en Microsoft IIS genera alerta en equipos de respuesta ante incidentes",
+    "resumen": "Un flaw severo en Internet Information Services (IIS) de Windows, catalogado como CVE-2026-XXXX, permite ejecución remota de código y eleva el riesgo de compromisos en entornos web corporativos; los equipos de defensa recomiendan parcheo inmediato y monitoreo de indicadores de compromiso.",
+    "url_imagen": "https://images.unsplash.com/photo-1564551713171-b1a90c34daa5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4NTE1Njl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+    "fuente": "The Record",
+    "dedup_key": "txt:defenders warn of nemesiis as microsoft breaks another patch tuesday record",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4423,
+    "fecha": "2026-12-09T21:26:07Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Vulnerabilidad en Claude Cowork permite escape de sandbox y ejecución de código no autorizado",
+    "resumen": "Un bug en el entorno de ejecución de Claude Cowork permite a agentes de IA maliciosos evadir el sandbox y ejecutar código arbitrario en sistemas Linux, ampliando la superficie de ataque para actores con acceso al modelo. La vulnerabilidad afecta a despliegues locales y en la nube que utilizan la API de Anthropic.",
+    "url_imagen": "https://images.unsplash.com/photo-1753545975907-dcb51efdd0d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4NTE1Njd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:linux bug enables sandbox escape in claude cowork",
+    "ttps": [
+      {
+        "id": "T1497.001",
+        "name": "System Checks"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4422,
+    "fecha": "2026-12-09T21:26:04Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "TURNTAG malware modifica alarmas y parámetros de seguridad en PLCs Rockwell expuestos a Internet",
+    "resumen": "Investigadores de ciberseguridad revelan que el malware TURNTAG, el décimo dirigido a sistemas de control industrial, compromete PLCs de Rockwell Automation en sectores de agua, petróleo y manufactura, alterando configuraciones de alarmas y seguridad para facilitar sabotaje o interrupción operativa.",
+    "url_imagen": "https://images.unsplash.com/photo-1558346547-4439467bd1d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4NTE1NjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:new turntag malware alters alarm and safety settings on internet exposed rockwell plcs",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1021.004",
+        "name": "SSH"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4421,
     "fecha": "2026-12-09T21:02:24Z",
     "categoria": "Ciberseguridad",
@@ -75403,77 +75472,6 @@
         "name": "Endpoint Denial of Service"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1325,
-    "fecha": "2026-07-11T15:51:17Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Regreso de GoldPickaxe",
-    "resumen": "El malware GoldPickaxe ha regresado, poniendo en riesgo la información biométrica de los usuarios, similar a cómo se protege la información financiera, mediante ataques de phishing y explotación de vulnerabilidades en dispositivos móviles. Esto resalta la importancia de la seguridad de la información biométrica en la era digital.",
-    "url_imagen": "https://images.unsplash.com/photo-1643000296927-f4f1c8722b7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM3ODUwNzd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/androidMalware/2934",
-    "fuente": "TG: Android Malware",
-    "dedup_key": "txt:goldpickaxe returns when your biometric information is as important as your money https zimperium com blog goldpic",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "zimperium.com"
-      ],
-      "url": [
-        "https://zimperium.com/blog/goldpic...",
-        "https://zimperium.com/blog/goldpickaxe-returns-when-your-biometric-information-is-as-important-as-your-money"
-      ]
-    }
-  },
-  {
-    "id": 1324,
-    "fecha": "2026-07-11T15:51:07Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Alerta global sobre CMS vulnerables",
-    "resumen": "El Centro de Seguridad Cibernética de Australia (ACSC) emitió una alerta sobre una campaña de explotación global que aprovecha vulnerabilidades en plataformas de gestión de contenido (CMS) y plugins, lo que podría permitir ataques de phishing, inyección de malware y acceso no autorizado a sistemas. Los vectores de ataque incluyen la explotación de vulnerabilidades conocidas en CMS y plugins desactualizados.",
-    "url_imagen": "https://images.unsplash.com/photo-1606167497835-b905197ed54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM3ODUwNjh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/australia-warns-of-global-campaign-targeting-vulnerable-cms-platforms/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:australia warns of global campaign targeting vulnerable cms platforms",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1189",
-        "name": "Drive-by Compromise"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1323,
-    "fecha": "2026-07-11T13:08:52Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Brecha de datos en Medtronic",
-    "resumen": "La empresa de tecnología médica Medtronic ha sufrido una brecha de datos que ha afectado a 3,8 millones de personas, con acceso a información personal y médica, incluyendo nombres, fechas de nacimiento, números de Seguridad Social y detalles de salud, presumiblemente por el grupo ShinyHunters, quienes podrían haber recibido un pago de rescate. Los afectados recibirán monitoreo de crédito y restauración de identidad durante 24 meses.",
-    "url_imagen": "https://images.unsplash.com/photo-1590065707046-4fde65275b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM3NzUzMzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/Cyber_Security_Channel/114036",
-    "fuente": "TG: Cyber Security Channel",
-    "dedup_key": "txt:medtronic data breach hits 3 8 million people shinyhunters suspected of ransom payment medtronic confirmed that shi",
-    "ttps": [],
     "iocs": {}
   }
 ]
