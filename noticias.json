@@ -1,5 +1,110 @@
 [
   {
+    "id": 4427,
+    "fecha": "2026-12-10T00:02:05Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad CVE-2026-95858 en CircleCI MCP Server permite ejecución remota de código en pipelines CI",
+    "resumen": "La falla (CVE-2026-95858) permite a un atacante sin autenticación en la red invocar /mcp usando el token API de la organización y ejecutar código arbitrario, comprometiendo secretos CI y la identidad OIDC. Afecta versiones 0.16.1-0.19.1 y se corrige en 0.19.2.",
+    "url_imagen": "https://images.unsplash.com/photo-1759662011366-8a743eae9649?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4NjA5MjZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/508918",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-95858",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-95858"
+      ]
+    }
+  },
+  {
+    "id": 4426,
+    "fecha": "2026-12-10T00:02:02Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Siemens advierte vulnerabilidades críticas NGINX2Root (CVE-2026-113425, CVE-2026-121810) en Industrial Edge",
+    "resumen": "Siemens está evaluando el impacto de varias vulnerabilidades de uso después de liberación y desbordamiento entero en NGINX que afectan a todos los componentes de Industrial Edge, con potencial de ejecución remota de código y denegación de servicio; aún no dispone de parches y recomienda mitigaciones temporales.",
+    "url_imagen": "https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4NjA5MjJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+    "fuente": "CISA Advisories",
+    "dedup_key": "txt:siemens industrial edge",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "www.siemens.com"
+      ],
+      "url": [
+        "https://www.siemens.com/cert/advisories",
+        "https://www.siemens.com/cert/operational-guidelines-industrial-security",
+        "https://www.siemens.com/industrialsecurity",
+        "https://www.siemens.com/productcert/terms-of-use"
+      ],
+      "cve": [
+        "CVE-2026-113425",
+        "CVE-2026-121810",
+        "CVE-2026-123007",
+        "CVE-2026-123633",
+        "CVE-2026-123634"
+      ]
+    }
+  },
+  {
+    "id": 4425,
+    "fecha": "2026-12-10T00:01:57Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "HashiCorp suspende HCP Terraform tras brecha que permitió acceso no autorizado a la nube",
+    "resumen": "La filial de IBM, HashiCorp, confirmó que atacantes comprometieron su entorno HCP Terraform, forzando la suspensión del servicio mientras se investiga la magnitud del incidente y se mitigan posibles exfiltraciones de infraestructura como código.",
+    "url_imagen": "https://images.unsplash.com/photo-1669279857939-1f7762f85c64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4NjA5MTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:hashicorp confirms terraform cloud breach suspends services",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1087.004",
+        "name": "Cloud Account"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      },
+      {
+        "id": "T1562.001",
+        "name": "Disable or Modify Tools"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4424,
     "fecha": "2026-12-09T21:26:09Z",
     "categoria": "Ciberseguridad",
@@ -75382,94 +75487,6 @@
       {
         "id": "T1068",
         "name": "Exploitation for Privilege Escalation"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1328,
-    "fecha": "2026-07-11T18:55:30Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en EspoCRM",
-    "resumen": "La versión 5.8.5 de EspoCRM contiene una vulnerabilidad de autenticación (CVE-2020-37094) con un CVSS Score de 8.1, que permite a los atacantes acceder a cuentas de usuario manipulando encabezados de autorización, lo que puede llevar a acceso no autorizado a información y privilegios de usuarios administrativos. Los atacantes pueden decodificar y modificar tokens de autorización para explotar esta vulnerabilidad.",
-    "url_imagen": "https://images.unsplash.com/photo-1669052700037-db884b37b2d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM3OTYxMzB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2020-37094",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2020-37094",
-    "ttps": [
-      {
-        "id": "T1550",
-        "name": "Use of Alternate Authentication Material"
-      },
-      {
-        "id": "T1550.002",
-        "name": "Forge Authentication Tokens"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2020-37094"
-      ]
-    }
-  },
-  {
-    "id": 1327,
-    "fecha": "2026-07-11T18:55:25Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidad en Linux descubierta por IA",
-    "resumen": "Un modelo de inteligencia artificial (IA) ha detectado una vulnerabilidad de tipo \"root bug\" en el código de Linux que había pasado desapercibida durante 15 años, lo que podría permitir a un atacante obtener acceso de superusuario en sistemas afectados. La detección de esta vulnerabilidad subraya el potencial de la IA en la identificación de fallos de seguridad complejos que podrían ser difíciles de detectar para los humanos.",
-    "url_imagen": "https://images.unsplash.com/photo-1675557009875-436f71457475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM3OTYxMjV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.wired.com/story/security-news-this-week-ai-found-a-root-bug-in-linux-that-everyone-missed-for-15-years/",
-    "fuente": "Wired Security",
-    "dedup_key": "txt:ai found a root bug in linux that everyone missed for 15 years",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1326,
-    "fecha": "2026-07-11T18:55:18Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Jscrambler 8.14.0 infectado",
-    "resumen": "La versión 8.14.0 del paquete npm jscrambler contiene un hook de preinstalación malicioso que descarga y ejecuta un infostealer nativo durante la instalación, afectando a sistemas Windows, macOS y Linux. La simple instalación de esta versión es suficiente para ejecutar el malware.",
-    "url_imagen": "https://images.unsplash.com/photo-1595928796398-1d0ac507eed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM3OTYxMTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/compromised-jscrambler-8140-npm-release.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:compromised jscrambler 8 14 0 npm release drops rust infostealer during install",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204.002",
-        "name": "Malicious File"
-      },
-      {
-        "id": "T1059",
-        "name": "Command and Scripting Interpreter"
-      },
-      {
-        "id": "T1218",
-        "name": "Signed Binary Proxy Execution"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
       }
     ],
     "iocs": {}
