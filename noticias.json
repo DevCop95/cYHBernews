@@ -1,5 +1,92 @@
 [
   {
+    "id": 4445,
+    "fecha": "2026-12-10T18:02:19Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-146998 permite ejecución remota por desbordamiento en extensión simdjson_plus de MISP",
+    "resumen": "La vulnerabilidad de buffer overflow en la extensión PHP simdjson_plus (v1.0.0) permite a un atacante no autenticado enviar valores de punto flotante manipulados y ejecutar código arbitrario en instancias de MISP anteriores a la 2.5.54. Impacta la integridad del sistema de inteligencia de amenazas y la confidencialidad de los datos compartidos.",
+    "url_imagen": "https://images.unsplash.com/photo-1558346547-4439467bd1d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5MjU3Mzl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-146998",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-146998",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-146998"
+      ]
+    }
+  },
+  {
+    "id": 4444,
+    "fecha": "2026-12-10T18:02:17Z",
+    "categoria": "IA",
+    "severidad": "ALTA",
+    "titulo": "Google Cloud habilita entrenamiento de Olmo 2 en TPUs de última generación",
+    "resumen": "OpenAI y su modelo Olmo 2 se entrenan en la infraestructura de Google Cloud usando Tensor Processing Units, reduciendo el tiempo de entrenamiento en un 40 % y permitiendo iteraciones más rápidas de modelos de gran escala. La operación destaca la creciente dependencia de hardware especializado para IA generativa y plantea consideraciones de seguridad en la cadena de suministro de chips.",
+    "url_imagen": "https://images.unsplash.com/photo-1678957949479-b1e876bee3f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5MjU3Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "fuente": "Hugging Face",
+    "dedup_key": "txt:training the next olmo with google cloud tpus",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4443,
+    "fecha": "2026-12-10T18:02:14Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad CVE-2026-142466 en Systerel S2OPC permite falsificar entradas de descubrimiento en servidores críticos",
+    "resumen": "La falta de autenticación en la función RegisterServer2 de S2OPC (versión ≥1.0.0 <1.7.4) permite a un atacante sin credenciales crear entradas de descubrimiento no verificadas, exponiendo infraestructuras de energía y transporte. Se recomienda actualizar a la versión 1.7.4 o desactivar el modo Discovery Server hasta aplicar el parche.",
+    "url_imagen": "https://images.unsplash.com/photo-1633948760408-acbd63da255b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5MjU3MzR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-142466",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-142466"
+      ]
+    }
+  },
+  {
+    "id": 4442,
+    "fecha": "2026-12-10T18:02:11Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Imperialis ransomware compromete empresa hermana usando credenciales robadas en ataque coordinado",
+    "resumen": "El grupo de amenaza Imperialis reutilizó credenciales obtenidas en una intrusión previa para infiltrar una compañía afiliada, propagando su ransomware y ampliando el alcance del incidente.",
+    "url_imagen": "https://images.unsplash.com/photo-1595928796398-1d0ac507eed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5MjU3MzF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:emperador ransomware attack spills from one company to another",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4441,
     "fecha": "2026-12-10T15:02:12Z",
     "categoria": "Ciberseguridad",
@@ -75287,112 +75374,6 @@
     "iocs": {
       "cve": [
         "CVE-2026-13756"
-      ]
-    }
-  },
-  {
-    "id": 1348,
-    "fecha": "2026-07-12T18:59:09Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-10668",
-    "resumen": "Se ha identificado una vulnerabilidad de denegación de servicio (DoS) en el controlador USB de Nuvoton NuMaker HSUSBD, que puede ser explotada por un atacante físico o adjacente para bloquear el punto de control USB de un dispositivo, impidiendo su enumeración y respuesta en el bus USB. La vulnerabilidad se debe a que el controlador arma el estado de control de datos de entrada de manera incondicional, lo que puede causar que el controlador quede fuera de sincronización si un host cancela una transferencia en vuelo y luego envía un nuevo paquete de configuración.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064642261-3ccbfafa481b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4ODI3NTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/196067",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-10668",
-    "ttps": [
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1557",
-        "name": "Adversary-in-the-Middle"
-      },
-      {
-        "id": "T1498",
-        "name": "Network Denial of Service"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials (no se menciona explícitamente, pero se infiere que el controlador podría quedar vulnerable a ataques debido a su configuración)"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-10668"
-      ]
-    }
-  },
-  {
-    "id": 1346,
-    "fecha": "2026-07-12T18:58:56Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Campaña de espionaje cibernética",
-    "resumen": "Investigadores de ciberseguridad han revelado detalles de una campaña de espionaje cibernética sostenida contra varias organizaciones de aplicación de la ley paquistaníes, llevada a cabo por actores amenazantes sospechosos de estar alineados con China e India, que comprometió servidores que almacenan datos policiales y de ciudadanos, incluyendo información criminal. Los vectores de ataque incluyeron el portal de la Policía de Balochistan, lo que sugiere una posible explotación de vulnerabilidades en aplicaciones web.",
-    "url_imagen": "https://images.unsplash.com/photo-1768839721176-2fa91fdce725?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4ODI3Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/hackers-weaponize-balochistan-police.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:hackers weaponize balochistan police portal in multi group espionage campaigns",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1189",
-        "name": "Drive-by Compromise"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      },
-      {
-        "id": "T1005",
-        "name": "Data from Local System"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1345,
-    "fecha": "2026-07-12T15:55:28Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "FortiBleed: Ataque de recolección de credenciales",
-    "resumen": "La operación FortiBleed, que utiliza una herramienta basada en Golang para interceptar tráfico de autenticación en dispositivos Fortinet, ha sido vinculada a los grupos de ransomware INC y Lynx, con ataques que han comprometido más de 400 dispositivos y desplegado ransomware en 12 de ellos, aprovechando una posible zero-day en Nextcloud. Los ataques han afectado a aproximadamente 19,000 dispositivos Fortinet, con 354 dispositivos completamente comprometidos.",
-    "url_imagen": "https://images.unsplash.com/photo-1585745074026-a798b375ac0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4NzE3Mjh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/Cyber_Security_Channel/114037",
-    "fuente": "TG: Cyber Security Channel",
-    "dedup_key": "txt:fortibleed credential harvesting op tied to inc and lynx ransomware groups researchers linked fortibleed a golang ba",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1344,
-    "fecha": "2026-07-12T15:55:22Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad SQL Injection",
-    "resumen": "Se ha detectado una vulnerabilidad (CVE-2026-15502) en AojiaoZero Antaris 1.0, específicamente en la función _rewardPurchase del archivo /ipn.php del componente PayPal IPN Payment Handler, que permite inyección de código SQL (SQL Injection) a través de la manipulación del argumento item_number, permitiendo ataques remotos. La vulnerabilidad puede ser explotada desde una ubicación remota, lo que la hace particularmente peligrosa.",
-    "url_imagen": "https://images.unsplash.com/photo-1609602420235-b1be6de11059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4NzE3MjN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/196060",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-15502",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-15502"
       ]
     }
   }
