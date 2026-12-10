@@ -1,5 +1,74 @@
 [
   {
+    "id": 4447,
+    "fecha": "2026-12-10T21:01:53Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidades críticas CVE-2026-125935 a CVE-2026-125938 en Sungrow Logger1000A",
+    "resumen": "Cinco CVE afectan al Logger1000A de Sungrow, exponiendo credenciales hard-coded, generación predecible de contraseñas y firma criptográfica defectuosa, lo que permite a atacantes autenticados ejecutar firmware malicioso y escalar privilegios. Se recomienda actualizar a la versión LOGGER-SV300.001.00.P065B002 o posterior para mitigar el riesgo.",
+    "url_imagen": "https://images.unsplash.com/photo-1537202756582-8d9fc0953564?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5MzY1MTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+    "fuente": "CISA Advisories",
+    "dedup_key": "txt:sungrow logger1000a view csaf summary successful exploitation of these vulnerabilities could al",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1552.001",
+        "name": "Credentials In Files"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1601.001",
+        "name": "Patch System Image"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-125935",
+        "CVE-2026-125936",
+        "CVE-2026-125937",
+        "CVE-2026-125938"
+      ]
+    }
+  },
+  {
+    "id": 4446,
+    "fecha": "2026-12-10T21:01:47Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Palo Alto Networks alerta sobre explotación activa de CVE-2026-0342 en SAML de PAN-OS que puede inutilizar firewalls",
+    "resumen": "La vulnerabilidad de validación de firmas en el módulo SAML de PAN-OS, con CVSS 8.3, está siendo explotada en producción para evadir la autenticación y potencialmente desactivar dispositivos de perímetro. Se recomienda aplicar los parches de emergencia y reforzar la monitorización de logs de SAML.",
+    "url_imagen": "https://images.unsplash.com/photo-1602529710584-458a995c8785?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5MzY1MDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-0342",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-0342"
+      ]
+    }
+  },
+  {
     "id": 4445,
     "fecha": "2026-12-10T18:02:19Z",
     "categoria": "Ciberseguridad",
@@ -75296,84 +75365,6 @@
         "https://www.elladodelmal.com/2026/03/como-comprobar-si-un-web-site-is.html",
         "https://www.elladodelmal.com/2026/03/quantum-y-post-quantum-computing-para.html",
         "https://www.elladodelmal.com/2026/05/los-papers-academicos-de-los-algoritmos.html"
-      ]
-    }
-  },
-  {
-    "id": 1350,
-    "fecha": "2026-07-13T02:22:31Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Bypass mTLS en Android",
-    "resumen": "Se ha descubierto una técnica para bypassar la autenticación mutua de transporte (mTLS) en dispositivos Android utilizando la herramienta de inyección de código Frida, lo que permite a los atacantes interceptar y modificar el tráfico de red cifrado, potencialmente exponiendo datos sensibles a través de ataques de intermediario (Man-in-the-Middle, MitM). Esta vulnerabilidad puede ser explotada a través de la inyección de código en aplicaciones que utilizan mTLS para la autenticación y el cifrado de datos.",
-    "url_imagen": "https://images.unsplash.com/photo-1624953587687-daf255b6b80a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5MDkzNTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/androidMalware/2935",
-    "fuente": "TG: Android Malware",
-    "dedup_key": "txt:how to bypass mtls on android with frida https kiratliygt medium com how to bypass mtls on android with frida 45c5e",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1557",
-        "name": "Adversary-in-the-Middle"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1046",
-        "name": "Network Service Discovery"
-      },
-      {
-        "id": "T1552.001",
-        "name": "Valid Accounts: Local Accounts"
-      }
-    ],
-    "iocs": {
-      "domain": [
-        "kiratliygt.medium.com"
-      ]
-    }
-  },
-  {
-    "id": 1349,
-    "fecha": "2026-07-12T21:43:37Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en WP Grid Builder",
-    "resumen": "La vulnerabilidad CVE-2026-13756 (CVSS 8.8) en el plugin WP Grid Builder para WordPress permite la escalada de privilegios debido a la falta de autorización y validación de metadatos en el endpoint REST `/wp-json/wpgb/v2/metadata`, permitiendo a atacantes autenticados con acceso de Suscriptor o superior elevar sus privilegios a Administrador. El vector de ataque implica el envío de una carga útil de matriz anidada para actualizar los metadatos de usuario `wp_capabilities`.",
-    "url_imagen": "https://images.unsplash.com/photo-1669977731132-80652bf93050?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4OTI2MTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-13756",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-13756",
-    "ttps": [
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1555",
-        "name": "Credentials from Password Stores"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-13756"
       ]
     }
   }
