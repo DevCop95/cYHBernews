@@ -1,5 +1,96 @@
 [
   {
+    "id": 4437,
+    "fecha": "2026-12-10T12:02:17Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Cisco alerta sobre zero-day en Secure Email Gateway que permite ejecución de comandos como root",
+    "resumen": "Cisco informó que un vulnerabilidad de tipo zero-day en AsyncOS de sus Secure Email Gateways está siendo explotada activamente para obtener privilegios de root y comprometer la infraestructura de correo corporativo; se recomienda aplicar el parche de inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1760199789455-49098afd02f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5MDQxMzd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:cisco warns of new secure email gateway zero day exploited in attacks",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4436,
+    "fecha": "2026-12-10T12:02:13Z",
+    "categoria": "IA",
+    "severidad": "INFO",
+    "titulo": "OpenAI revela consumo de energía y agua por consulta en ChatGPT, con hasta 1 ml en usuarios intensivos",
+    "resumen": "El informe de OpenAI muestra que una petición típica a ChatGPT consume 0,33 Wh y 0,002 ml de agua en el centro de datos, mientras que el percentil 90 alcanza 2,7 Wh y 1 ml, reflejando el impacto de tareas de alta complejidad. Estos datos son críticos para evaluar la huella ambiental de los modelos LLM y orientar políticas de sostenibilidad en infraestructuras de IA.",
+    "url_imagen": "https://images.unsplash.com/photo-1689443111130-6e9c7dfd8f9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5MDQxMzN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/empresas-y-economia/openai-ha-publicado-nuevo-estudio-midiendo-cuanta-energia-agua-consume-cada-consulta-a-chatgpt",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:openai ha publicado un nuevo estudio midiendo cuanta energia y agua consume cada consulta a chatgpt",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4435,
+    "fecha": "2026-12-10T12:02:10Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidades en monitores de glucosa permiten acceso remoto y riesgo de sobredosis fatal",
+    "resumen": "Investigadores descubren fallos críticos en dispositivos IoT de fabricantes chinos que permiten la manipulación de bombas de insulina automáticas, exponiendo a pacientes diabéticos a inyecciones no autorizadas. La falta de parches rápidos incrementa la superficie de ataque en entornos de salud conectada.",
+    "url_imagen": "https://images.unsplash.com/photo-1659274270360-eaa4475d5557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5MDQxMzB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:glucose monitor bugs could open door to fatal overdoses",
+    "ttps": [
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1546.003",
+        "name": "Windows Management Instrumentation Event Subscription"
+      },
+      {
+        "id": "T1547.001",
+        "name": "Registry Run Keys / Startup Folder"
+      },
+      {
+        "id": "T1565.001",
+        "name": "Stored Data Manipulation"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4434,
+    "fecha": "2026-12-10T12:02:07Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Bitdefender revela que el 84 % de los ataques usan binarios LOTL como PowerShell en endpoints",
+    "resumen": "El informe 2025 de Bitdefender, basado en 700 000 incidentes, muestra que los atacantes reutilizan herramientas legítimas de Windows, dificultando la detección de actividades maliciosas en entornos corporativos. La alta prevalencia de LOTL exige reforzar la correlación de eventos y el análisis de comportamiento en EDR.",
+    "url_imagen": "https://images.unsplash.com/photo-1753998941540-081eed4f6397?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5MDQxMjh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:the hacker s toolkit is already on your endpoints this webinar shows how to spot it",
+    "ttps": [
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4433,
     "fecha": "2026-12-10T09:01:48Z",
     "categoria": "Ciberseguridad",
@@ -75346,141 +75437,6 @@
     "iocs": {
       "cve": [
         "CVE-2026-0271"
-      ]
-    }
-  },
-  {
-    "id": 1339,
-    "fecha": "2026-07-12T10:22:53Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad SQL en TOKO-ONLINE-ROTI",
-    "resumen": "Se identificó una vulnerabilidad (CVE-2026-15489) en la aplicación TOKO-ONLINE-ROTI de RafyMrX, que permite la inyección de código SQL a través de la manipulación del argumento \"Username\" en el archivo proses/login.php, lo que puede ser explotada de forma remota. La explotación es pública y puede ser utilizada por atacantes.",
-    "url_imagen": "https://images.unsplash.com/photo-1698086032723-77b19d2ce2f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4NTE3NzR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/196033",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-15489",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1055",
-        "name": "Unconventional Password Authentication"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {
-      "sha1": [
-        "ddfe1cd587be0a0b5135d8b6e85cce2ec3aece99"
-      ],
-      "cve": [
-        "CVE-2026-15489"
-      ]
-    }
-  },
-  {
-    "id": 1338,
-    "fecha": "2026-07-12T08:09:19Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en TRENDnet TEW-821DAP",
-    "resumen": "Se ha detectado una vulnerabilidad (CVE-2026-15484) en el dispositivo TRENDnet TEW-821DAP versión 1.12B01, que afecta la función sub_41EC14 del archivo /goform/tools_nslookup, permitiendo un desbordamiento de buffer a través de una manipulación remota. La vulnerabilidad solo afecta productos que ya no reciben soporte del fabricante.",
-    "url_imagen": "https://images.unsplash.com/photo-1763568258439-de52f4b4e7f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4NDM3NjB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/196028",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-15484",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-15484"
-      ]
-    }
-  },
-  {
-    "id": 1337,
-    "fecha": "2026-07-12T08:09:13Z",
-    "categoria": "IA",
-    "severidad": "ALTA",
-    "titulo": "Apple demanda a OpenAI por robo de secretos",
-    "resumen": "Apple ha presentado una demanda contra OpenAI por el presunto robo de secretos comerciales de hardware y violación de contrato, alegando que antiguos empleados de Apple, como Chang Liu y Tang Tan, accedieron a información confidencial de la empresa después de unirse a OpenAI. La demanda destaca la posible vulnerabilidad en la seguridad de Apple y el uso no autorizado de información confidencial por parte de OpenAI.",
-    "url_imagen": "https://images.unsplash.com/photo-1646583288948-24548aedffd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4NDM3NTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/empresas-y-economia/historica-demanda-apple-a-openai-lol-tengo-acceso-mensaje-ingeniero-que-destapo-escandalo",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:apple demanda a openai por robar secretos comerciales lol tengo acceso el mensaje del ingeniero que destapó el escándalo",
-    "ttps": [
-      {
-        "id": "T1046",
-        "name": "Network Service Discovery"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials (Se menciona el acceso a información confidencial por parte de antiguos empleados)"
-      },
-      {
-        "id": "T1555",
-        "name": "Credentials from Password Stores"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1135",
-        "name": "Network Device Authentication (No se menciona explícitamente, pero se infiere que podría haber habido un acceso no autorizado a la red de Apple)"
-      }
-    ],
-    "iocs": {
-      "domain": [
-        "9to5mac.com",
-        "platform.instagram.com",
-        "storage.courtlistener.com",
-        "techcrunch.com",
-        "www.applesfera.com",
-        "www.axios.com",
-        "www.cnbc.com",
-        "www.linkedin.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://9to5mac.com/2026/07/10/apple-sues-openai-trade-secret-theft/",
-        "https://i.blogs.es/495f8a/chatgpt/375_142.jpeg",
-        "https://i.blogs.es/f0cd18/juicio/1024_2000.jpeg",
-        "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.1.0.pdf",
-        "https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/",
-        "https://www.applesfera.com/apple-1/apple-fuera-serie-este-seria-final-temporada-intenso-adios-a-jefes-ia-diseno-al-padre-iphone-air",
-        "https://www.axios.com/2026/07/10/apple-sues-openai-trade-secret-theft",
-        "https://www.cnbc.com/2026/07/10/apple-openai-lawsuit-trade-secrets.html"
-      ]
-    }
-  },
-  {
-    "id": 1336,
-    "fecha": "2026-07-12T05:53:07Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad SQL en IceHRM",
-    "resumen": "Se ha descubierto una vulnerabilidad de inyección SQL (CVE-2026-15478) en IceHRM versión 35.0.1, que afecta la función de informes de asistencia de empleados, permitiendo ataques remotos mediante la manipulación del parámetro employeeList. La explotación ya ha sido publicada y puede ser utilizada por atacantes.",
-    "url_imagen": "https://images.unsplash.com/photo-1581092336206-b9e5146be6f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4MzU1ODd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/196022",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-15478",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-15478"
       ]
     }
   }
