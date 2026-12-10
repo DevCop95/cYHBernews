@@ -13,7 +13,7 @@ import { getNewsId, getCleanTitle, getCleanSummary, normalizeText } from './js/u
 import { translations, translationCache, getLang, setLang, t, translateNewsItem, updateStaticTranslations } from './js/i18n.js?v=15';
 import { refreshIcons, showToast, shareContent, initTheme, initBackToTop, initLoader, setLoaderProgress, showLoader, hideLoader } from './js/ui.js?v=15';
 import { statsCache, getLikedNews, fetchStatsForNews, incrementView, toggleLike } from './js/stats.js?v=15';
-import { renderHeroCard, renderGridCard } from './js/render.js?v=15';
+import { renderHeroCard, renderGridCard } from './js/render.js?v=16';
 import { initModal, openNewsModal } from './js/modal.js?v=15';
 
 function main() {

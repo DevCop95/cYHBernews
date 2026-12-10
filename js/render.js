@@ -57,7 +57,7 @@ export function renderHeroCard(news, trans) {
 
     return `
         <div class="hero-card" data-id="${id}">
-            ${news.url_imagen ? `<img src="${escapeAttribute(news.url_imagen)}" alt="${escapeAttribute(title)}" loading="lazy" class="card-preview-trigger" data-news-id="${news.id || id}">` : ''}
+            ${news.url_imagen ? `<img src="${escapeAttribute(news.url_imagen)}" alt="${escapeAttribute(title)}" fetchpriority="high" class="card-preview-trigger" data-news-id="${news.id || id}">` : ''}
             <div class="hero-content">
                 <div class="hero-header-row">
                     ${badgeHtml}
