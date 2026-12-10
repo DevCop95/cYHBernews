@@ -1,5 +1,38 @@
 [
   {
+    "id": 4441,
+    "fecha": "2026-12-10T15:02:12Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Atacantes intentan explotar vulnerabilidad RCE de Ivanti ITSM tras parche crítico CVSS 10.0",
+    "resumen": "Se detectaron intentos de ejecución de código arbitrario contra Ivanti IT Service Management mediante peticiones HTTP POST manipuladas, justo un día después de la publicación del parche que corrige la vulnerabilidad de gravedad máxima. El vector de ataque se basa en la inyección de objetos JSON en componentes .NET del servicio, lo que permite comprometer la integridad del entorno de gestión de TI.",
+    "url_imagen": "https://images.unsplash.com/photo-1573166717911-d3625658b6f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5MTQ5MzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:attackers target ivanti itsm just one day after patch released for cvss 10 0 rce flaw",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4440,
+    "fecha": "2026-12-10T15:02:10Z",
+    "categoria": "IA",
+    "severidad": "CRITICA",
+    "titulo": "OpenAI confirma interrupciones en ChatGPT web y Codex y despliega parche de emergencia",
+    "resumen": "Los usuarios experimentan errores al cargar conversaciones, proyectos y GPTs en la interfaz web de ChatGPT, mientras Codex Web también presenta fallos críticos; OpenAI ha emitido un hotfix para restaurar la disponibilidad y mitigar la degradación del servicio.",
+    "url_imagen": "https://images.unsplash.com/photo-1666597107756-ef489e9f1f09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5MTQ5MzF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:chatgpt web and codex are experiencing outages openai is rolling out a fix",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4439,
     "fecha": "2026-12-10T14:38:51Z",
     "categoria": "Ciberseguridad",
@@ -75362,66 +75395,5 @@
         "CVE-2026-15502"
       ]
     }
-  },
-  {
-    "id": 1343,
-    "fecha": "2026-07-12T15:55:16Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Apache Log4j",
-    "resumen": "Se ha identificado una vulnerabilidad en Apache Log4j (CVE-2026-34481) con una puntuación CVSS de 7.5, que puede causar que los sistemas de procesamiento de registros posteriores rechacen o fallen al indexar registros afectados debido a la producción de salida JSON inválida cuando se encuentran valores de punto flotante no finitos. Un atacante puede explotar esta vulnerabilidad si la aplicación utiliza JsonTemplateLayout y registra un mensaje con un valor de punto flotante controlado por el atacante.",
-    "url_imagen": "https://images.unsplash.com/photo-1581080972400-da57f10ea9cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4NzE3MTd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-34481",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-34481,cve-2026-49844",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "logger.info",
-        "logging.apache.org"
-      ],
-      "url": [
-        "https://logging.apache.org/log4j/2.x/manual/json-template-layout.html"
-      ],
-      "cve": [
-        "CVE-2026-34481",
-        "CVE-2026-49844"
-      ]
-    }
-  },
-  {
-    "id": 1342,
-    "fecha": "2026-07-12T15:55:09Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware RedHook explota Wireless ADB",
-    "resumen": "Una nueva versión del malware RedHook para Android utiliza el mecanismo de depuración inalámbrica de Android (Wireless ADB) para obtener acceso de shell sin necesidad de conexión a un ordenador, lo que permite a los atacantes ejecutar comandos con privilegios elevados en el dispositivo infectado. Este vector de ataque aprovecha una característica legítima de Android para facilitar el acceso no autorizado.",
-    "url_imagen": "https://images.unsplash.com/photo-1593407088324-762bb4a610e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4NzE3MTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/redhook-android-malware-now-uses-wireless-adb-for-shell-access/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:redhook android malware now uses wireless adb for shell access",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1219",
-        "name": "Exploitation of Remote Services"
-      },
-      {
-        "id": "T1059",
-        "name": "Command and Scripting Interpreter"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1072",
-        "name": "Software Deployment Tools (Wireless ADB se utiliza como herramienta de depuración y despliegue)"
-      }
-    ],
-    "iocs": {}
   }
 ]
