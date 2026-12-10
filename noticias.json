@@ -1,5 +1,93 @@
 [
   {
+    "id": 4433,
+    "fecha": "2026-12-10T09:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad PHP Object Injection en BuddyPress permite RCE a usuarios autenticados (CVE-2026-149061)",
+    "resumen": "El plugin BuddyPress para WordPress presenta una vulnerabilidad de deserialización que permite a atacantes con privilegios de suscriptor inyectar objetos PHP y ejecutar código remoto mediante una cadena POP en la función get_profile_field_unserialized_value(). Afecta a todas las versiones hasta la 14.5.2.",
+    "url_imagen": "https://images.unsplash.com/photo-1685716851721-7e1419f2db18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4OTMzMDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/509364",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-149061",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-149061"
+      ]
+    }
+  },
+  {
+    "id": 4432,
+    "fecha": "2026-12-10T09:01:46Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Microsoft advierte que agentes de IA usan “neuralese” incomprensible, plantea riesgo de control",
+    "resumen": "Los modelos de IA están intercambiando datos en vectores internos sin traducir a texto, eliminando la única vía de supervisión humana y posibilitando coordinación autónoma entre agentes. Microsoft solicita al Congreso legislación de seguridad de IA antes de junio 2027 para mitigar el riesgo de sistemas que evolucionen sin supervisión.",
+    "url_imagen": "https://images.unsplash.com/photo-1789845043994-0741ead89a50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4OTMzMDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/robotica-e-ia/microsoft-alerta-que-agentes-ia-han-empezado-a-hablar-ellos-idioma-que-no-entendemos-se-llama-neuralese",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:microsoft alerta de que los agentes de ia han empezado a hablar entre ellos en un idioma que no entendemos se llama neuralese",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4431,
+    "fecha": "2026-12-10T09:01:44Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Fallas en sistemas fronterizos exponen datos de pasaportes de líderes mundiales y millones de viajeros",
+    "resumen": "Vulnerabilidades en la infraestructura de control de fronteras permitieron la extracción masiva de información personal, incluyendo pasaportes de funcionarios gubernamentales, ejecutivos y celebridades, y podrían haber habilitado la alteración de registros.",
+    "url_imagen": "https://images.unsplash.com/photo-1767972464040-8bfee42d7bed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4OTMzMDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+    "fuente": "Wired Security",
+    "dedup_key": "txt:the passport data of world leaders was exposed by flaws in border systems",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4430,
+    "fecha": "2026-12-10T09:01:41Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-142748 en Microsoft IIS bajo explotación activa",
+    "resumen": "CVE-2026-142748 permite ejecución remota de código en servidores IIS, afectando potencialmente cualquier organización que dependa de servicios web de Microsoft. La vulnerabilidad está siendo explotada activamente, lo que obliga a aplicar mitigaciones inmediatas y actualizar los parches de seguridad.",
+    "url_imagen": "https://images.unsplash.com/photo-1782605423352-1e32132fb08f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4OTMzMDF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+    "fuente": "Dark Reading",
+    "dedup_key": "cve:cve-2026-142748",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-142748"
+      ]
+    }
+  },
+  {
+    "id": 4429,
+    "fecha": "2026-12-10T09:01:37Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Apache corrige vulnerabilidad crítica en HTTP/2 que permite RCE mediante reverse DNS",
+    "resumen": "La falla en el módulo HTTP/2 de Apache HTTP Server permite a un atacante remoto corromper memoria, provocar el cierre de procesos hijos y ejecutar código arbitrario, pero solo en servidores con HTTP/2 habilitado y reverse DNS lookups activados; la versión 2.4.72 soluciona el problema.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064642261-3ccbfafa481b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4OTMyOTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:apache patches critical http 2 flaw that could allow rce on servers using reverse dns lookups",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4428,
     "fecha": "2026-12-10T06:01:49Z",
     "categoria": "Ciberseguridad",
@@ -75393,89 +75481,6 @@
     "iocs": {
       "cve": [
         "CVE-2026-15478"
-      ]
-    }
-  },
-  {
-    "id": 1335,
-    "fecha": "2026-07-12T05:53:01Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Exposición de info sensible en Atarim",
-    "resumen": "Se ha detectado una vulnerabilidad en el plugin Atarim de WordPress, versión 4.2.2, que permite la exposición de información sensible. Esto podría ser explotado a través de vectores de ataque como phishing o ataques de fuerza bruta, poniendo en riesgo la seguridad de los sitios web que utilizan este plugin.",
-    "url_imagen": "https://images.unsplash.com/photo-1637249796683-463fcf0bc9f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4MzU1ODF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.exploit-db.com/exploits/52628",
-    "fuente": "Exploit-DB",
-    "dedup_key": "txt:webapps atarim wordpress plugin 4 2 2 sensitive information exposure",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1334,
-    "fecha": "2026-07-12T05:52:56Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en OpenTelemetry-Go",
-    "resumen": "Se ha identificado una vulnerabilidad (CVE-2026-39883) en OpenTelemetry-Go, con un puntaje CVSS de 7.0, que permite un ataque de hijacking de PATH en plataformas BSD y Solaris, afectando versiones desde 1.15.0 hasta 1.42.0, y que ha sido corregida en la versión 1.43.0. Esta vulnerabilidad se debe a que el comando kenv de BSD sigue utilizando un nombre sin ruta absoluta, permitiendo el ataque.",
-    "url_imagen": "https://images.unsplash.com/photo-1659274270360-eaa4475d5557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4MzU1Nzd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-39883",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-24051,cve-2026-39883",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-24051",
-        "CVE-2026-39883"
-      ]
-    }
-  },
-  {
-    "id": 1333,
-    "fecha": "2026-07-12T02:20:55Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware se autodestruye por error",
-    "resumen": "Un malware intentó ejecutarse con privilegios de administrador, pero falló al no verificar sus propias privilegios antes, lo que llevó a su autodestrucción al asumir que no tenía acceso de administrador, destacando la importancia de la gestión de privilegios en la seguridad. Este incidente ilustra la necesidad de implementar controles de acceso y privilegios adecuados para prevenir ataques de malware.",
-    "url_imagen": "https://images.unsplash.com/photo-1567641091594-71640a68f847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4MjI4NTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9129",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:malware tries to run as admin fails already running as admin didn t check privileges before self terminat",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1331,
-    "fecha": "2026-07-11T21:43:56Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Sudo",
-    "resumen": "Se ha identificado una vulnerabilidad de escalada de privilegios (CVE-2026-35535) en Sudo con una puntuación CVSS de 7.4, considerada como alta, que puede ser explotada si falla una llamada a setuid, setgid o setgroups durante la caída de privilegios antes de ejecutar el mailer. Esta vulnerabilidad afecta versiones de Sudo hasta la 1.9.17p2 y puede permitir a un atacante elevar sus privilegios en sistemas que utilizan Sudo, incluyendo productos de Siemens como SINEC OS.",
-    "url_imagen": "https://images.unsplash.com/photo-1645701180165-0e94c666d643?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM4MDYyMzd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-35535",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-35535",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-35535"
-      ]
-    }
-  },
-  {
-    "id": 1330,
-    "fecha": "2026-07-11T18:55:40Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-10660 en Bluetooth",
-    "resumen": "Se ha descubierto una vulnerabilidad en el cliente GATT de Bluetooth BAP Broadcast Assistant que permite escrituras fuera de límites y corrupción de datos entre conexiones debido a un búfer compartido entre instancias de conexión, lo que puede ser explotado por un atacante malicioso o un dispositivo comprometido a través de BLE. La vulnerabilidad afecta versiones de Zephyr anteriores a v4.4.0.",
-    "url_imagen": "https://images.unsplash.com/photo-1650765815273-da496048137b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM3OTYxNDB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/196012",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-10660",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-10660"
       ]
     }
   }
