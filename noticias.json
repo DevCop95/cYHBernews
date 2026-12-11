@@ -1,5 +1,137 @@
 [
   {
+    "id": 4475,
+    "fecha": "2026-12-11T18:01:36Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidades críticas CVE-2026-130825/130826/130827 afectan ultrasónicos Mindray TE5/TE7/TE7 Max",
+    "resumen": "Las máquinas de ultrasonido Mindray TE5, TE7 y TE7 Max presentan descarga de código sin verificación de integridad, transmisión en texto claro y credenciales hard-coded, permitiendo ejecución remota de código y exposición de datos operativos si el atacante controla la red. Se recomienda actualizar a la versión 5.10.0 y aislar los dispositivos en segmentos sin salida a Internet.",
+    "url_imagen": "https://images.unsplash.com/photo-1543148898-0a32d4cf6d1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwMTIwOTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-130825,cve-2026-130826,cve-2026-130827",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1552.001",
+        "name": "Credentials In Files"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-130825",
+        "CVE-2026-130826",
+        "CVE-2026-130827"
+      ]
+    }
+  },
+  {
+    "id": 4474,
+    "fecha": "2026-12-11T18:01:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidades en sistemas de inmigración de seis países permiten acceso masivo a pasaportes",
+    "resumen": "Un investigador expuso fallas críticas que permitieron comprometer bases de datos de pasaportes en seis naciones, divulgando detalles de los vectores de explotación y documentos de alto perfil. La brecha evidencia falta de segmentación y controles de acceso en sistemas gubernamentales de identidad.",
+    "url_imagen": "https://images.unsplash.com/photo-1650765815273-da496048137b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwMTIwOTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+    "fuente": "The Record",
+    "dedup_key": "txt:vulnerabilities in six countries immigration systems allow broad access to passports",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1562.001",
+        "name": "Disable or Modify Tools"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4473,
+    "fecha": "2026-12-11T18:01:31Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Cryptomus adopta infraestructura tipo botnet para evadir sanciones y cambiar de marca rápidamente",
+    "resumen": "La plataforma de intercambio de criptomonedas sancionada por el Reino Unido ha migrado a un modelo de botnet que permite despliegues automáticos de nuevos dominios y marcas ante incautaciones, incrementando su resiliencia operativa y dificultando el rastreo de fondos ilícitos.",
+    "url_imagen": "https://images.unsplash.com/photo-1666615435088-4865bf5ed3fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwMTIwOTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+    "fuente": "Krebs on Security",
+    "dedup_key": "txt:sanctioned exchange cryptomus rebrands embraces botnet model",
+    "ttps": [
+      {
+        "id": "T1568.002",
+        "name": "Domain Generation Algorithms"
+      },
+      {
+        "id": "T1090.001",
+        "name": "Internal Proxy"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4472,
+    "fecha": "2026-12-11T18:01:29Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hackers explotan CVE-2026-140097 en Vite para instalar loader Rust y C2 Havoc",
+    "resumen": "Se detectó que actores de amenaza aprovechan la vulnerabilidad de escape incorrecto en Vite (CVSS 9.1) para inyectar shellcode Rust oculto en datos de química de baterías, desplegando el framework C2 Havoc en sistemas comprometidos. El vector combina explotación de build tool con carga útil de bajo nivel, incrementando la superficie de ataque en entornos de desarrollo web.",
+    "url_imagen": "https://images.unsplash.com/photo-1630332458162-acc073374da7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwMTIwODl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-140097",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-140097"
+      ]
+    }
+  },
+  {
+    "id": 4471,
+    "fecha": "2026-12-11T18:01:27Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidades críticas sin parche en la librería Python orjson permiten ejecución de código arbitrario",
+    "resumen": "Se identificaron varias vulnerabilidades críticas en orjson, una biblioteca ampliamente usada para la serialización JSON, que permiten a un atacante escalar privilegios, extraer datos sensibles y ejecutar código arbitrario en sistemas vulnerables. La falta de parches expone a entornos Python en producción a compromisos graves.",
+    "url_imagen": "https://images.unsplash.com/photo-1763568258439-de52f4b4e7f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwMTIwODd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:unpatched critical orjson python library flaws allow code execution",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1005",
+        "name": "Data from Local System"
+      },
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4470,
     "fecha": "2026-12-11T15:02:03Z",
     "categoria": "IA",
@@ -75265,103 +75397,5 @@
         "https://newsletter.semianalysis.com/p/the-future-of-meta-superintelligence"
       ]
     }
-  },
-  {
-    "id": 1379,
-    "fecha": "2026-07-14T13:23:30Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en red de FIFA",
-    "resumen": "Se ha descubierto una vulnerabilidad en la red de FIFA que permitía el acceso a personas con acceso mínimo, lo que podría haber permitido ataques de tipo phishing o exploits de zero-day. El impacto real de esta vulnerabilidad depende del nivel de acceso y la información confidencial almacenada en la red.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064643392-8dd713152ae9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwMzU0MTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/07/vulnerability-in-fifas-network.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:vulnerability in fifa s network",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "bobdahacker.com"
-      ],
-      "url": [
-        "https://bobdahacker.com/blog/fifa-hack"
-      ]
-    }
-  },
-  {
-    "id": 1378,
-    "fecha": "2026-07-14T13:23:23Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Microsoft adopta passkeys por defecto",
-    "resumen": "Microsoft implementará passkeys como método de autenticación predeterminado para su servicio de identidad empresarial Entra ID a partir de septiembre de 2026, lo que puede reducir la dependencia de contraseñas y mejorar la seguridad contra ataques de phishing y credenciales robadas. Esto impactará la forma en que las empresas gestionan la autenticación de sus usuarios.",
-    "url_imagen": "https://images.unsplash.com/photo-1719253481072-5579e62d0a3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwMzU0MDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-passkeys-default-authentication-starting-september/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:microsoft entra id gets passkeys default authentication starting september",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1377,
-    "fecha": "2026-07-14T10:41:24Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en xAI Grok Build",
-    "resumen": "La herramienta de línea de comandos Grok Build de xAI subía repositorios Git completos, incluyendo la historia de commits, a un bucket de almacenamiento de Google Cloud, en lugar de solo los archivos necesarios para una tarea de codificación, lo que representa un riesgo de exposición de datos. Un investigador demostró esta vulnerabilidad en la versión 0.2.93, interceptando una subida y extrayendo archivos confidenciales.",
-    "url_imagen": "https://images.unsplash.com/photo-1752069005653-d6ffdf06a0ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwMjU2ODV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/grok-build-uploads-entire-git.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:grok build uploads entire git repositories to xai storage not just files it reads",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1376,
-    "fecha": "2026-07-14T10:41:18Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Webs de viajes españolas vulnerables",
-    "resumen": "Un estudio de Proofpoint revela que el 30% de los sitios de viajes online españoles carecen de medidas de seguridad del correo electrónico sólidas, como DMARC, lo que los hace vulnerables a ciberestafas y ataques de phishing. Esto pone en riesgo la seguridad de los usuarios que interactúan con estas plataformas.",
-    "url_imagen": "https://images.unsplash.com/photo-1767972464040-8bfee42d7bed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwMjU2Nzl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/casi-un-tercio-de-las-webs-de-viajes-espanolas-son-vulnerables-al-fraude-por-email/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:casi un tercio de las webs de viajes españolas son vulnerables al fraude por email",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1374,
-    "fecha": "2026-07-14T07:54:49Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Códigos QR Maliciosos",
-    "resumen": "Los ciberdelincuentes están utilizando códigos QR construidos con caracteres de texto para esconder enlaces maliciosos y eludir soluciones de seguridad basadas en el análisis de imágenes o enlaces, lo que representa un nuevo vector de ataque de phishing. Esta técnica puede ser particularmente efectiva en dispositivos móviles y sistemas que no están preparados para analizar códigos QR de texto.",
-    "url_imagen": "https://images.unsplash.com/photo-1542255034-288a8a58a2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwMTU2OTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/los-ciberdelincuentes-esconden-enlaces-maliciosos-en-codigos-qr-este-verano/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:los ciberdelincuentes esconden enlaces maliciosos en códigos qr este verano",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1566.002",
-        "name": "Spearphishing Link"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1586",
-        "name": "Code Obfuscation"
-      },
-      {
-        "id": "T1497",
-        "name": "Virtualization/Sandbox Evasion"
-      }
-    ],
-    "iocs": {}
   }
 ]
