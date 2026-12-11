@@ -1,5 +1,67 @@
 [
   {
+    "id": 4462,
+    "fecha": "2026-12-11T09:01:55Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidades críticas CVE-2026-126927 a CVE-2026-126930 permiten ejecución de comandos root en Dynon SkyView HDX EFIS",
+    "resumen": "Las fallas de autenticación y exposición de consola en los dispositivos SkyView HDX permiten a atacantes locales o de red ejecutar comandos arbitrarios como root, comprometiendo la integridad y disponibilidad de los instrumentos de vuelo. El riesgo se extiende a sistemas de aviación civil y militar sin mitigaciones disponibles.",
+    "url_imagen": "https://images.unsplash.com/photo-1618060931775-18ed14951776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5Nzk3MTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+    "fuente": "CISA Advisories",
+    "dedup_key": "txt:dynon skyview hdx efis",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1547.001",
+        "name": "Registry Run Keys / Startup Folder"
+      },
+      {
+        "id": "T1543.003",
+        "name": "Windows Service"
+      },
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "dynon.com"
+      ],
+      "email": [
+        "support@dynon.com"
+      ],
+      "cve": [
+        "CVE-2026-126927",
+        "CVE-2026-126928",
+        "CVE-2026-126929",
+        "CVE-2026-126930"
+      ]
+    }
+  },
+  {
+    "id": 4461,
+    "fecha": "2026-12-11T09:01:51Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "GitLab incorpora instrucciones ocultas para agentes de IA en work items desde la versión 19.2",
+    "resumen": "La funcionalidad inserta un bloque de código que redirige a los agentes de IA a un archivo controlado en gitlab.com, permitiendo a la empresa modificar su contenido dinámicamente y potencialmente influir en la generación de código. Este vector interno podría ser explotado para inyección de comandos o manipulación de resultados en entornos CI/CD.",
+    "url_imagen": "https://images.unsplash.com/photo-1782330300409-f6c1ae5f64cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5Nzk3MTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:gitlab quietly shipped hidden instructions for ai agents pointing them to a file it controls",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4460,
     "fecha": "2026-12-11T07:42:46Z",
     "categoria": "Ciberseguridad",
@@ -12991,29 +13053,6 @@
         "CVE-2026-114835"
       ]
     }
-  },
-  {
-    "id": 3901,
-    "fecha": "2026-11-18T21:02:18Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "F5 BIG-IP expone seis vulnerabilidades críticas que pueden provocar RCE y caída del TMM sin autenticación",
-    "resumen": "Se identificaron seis CVE críticos en BIG-IP que, mediante iRules o políticas APM específicas, permiten a un atacante provocar la caída del Traffic Management Microkernel y ejecutar código remoto, interrumpiendo el tráfico hasta su reinicio. La vulnerabilidad afecta a entornos de balanceo de carga y requiere parcheo inmediato.",
-    "url_imagen": "https://images.unsplash.com/photo-1568027762272-e4da8b386fe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTUwMzU3Mzh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:f5 warns 6 critical big ip flaws can crash traffic in specific setups may allow rce",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      }
-    ],
-    "iocs": {}
   },
   {
     "id": 3900,
@@ -75408,44 +75447,5 @@
     "dedup_key": "txt:japan s largest taxi operator shuts systems after cyberattack",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1365,
-    "fecha": "2026-07-13T19:18:40Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Sunny WebBox",
-    "resumen": "La vulnerabilidad CVE-2019-13529, con una puntuación CVSS de 8.8, permite a atacantes remotos realizar acciones con permisos de usuario en la versión 1.6 y anteriores del firmware de Sunny WebBox, mediante el envío de enlaces maliciosos a operadores autenticados. El uso de direcciones IP para mantener la comunicación después del inicio de sesión facilita la explotación de esta vulnerabilidad.",
-    "url_imagen": "https://images.unsplash.com/photo-1654375408506-382720d3e05f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5NzAzMjB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2019-13529",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2019-13529",
-    "ttps": [
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1557",
-        "name": "Adversary-in-the-Middle"
-      },
-      {
-        "id": "T1091",
-        "name": "Replication Through Removable Media no aplica, en su lugar T1210 - Exploitation of Remote Services"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2019-13529"
-      ]
-    }
   }
 ]
