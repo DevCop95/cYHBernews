@@ -1,5 +1,94 @@
 [
   {
+    "id": 4460,
+    "fecha": "2026-12-11T07:42:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-129561 permite SQL Injection crítica en JP1/IT Desktop Management 2 versiones 10-50 a 13-50-07",
+    "resumen": "La vulnerabilidad CVE-2026-129561, con CVSS 10.0, permite inyección SQL en los módulos Manager, Operations Director y Job Management Partner de JP1/IT Desktop Management 2, exponiendo bases de datos a ejecución remota de código. Afecta versiones desde 10-50 hasta 13-50-07, requiriendo parcheo inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1680008863630-42f34973707b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5NzQ5NjZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-129561",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-129561",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-129561"
+      ]
+    }
+  },
+  {
+    "id": 4459,
+    "fecha": "2026-12-11T07:42:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Hackers penetran USCYBERCOM y comprometen redes del Pentágono en ataque a infraestructura militar",
+    "resumen": "Un grupo no identificado logró infiltrarse en USCYBERCOM, accediendo a sistemas críticos de defensa y potencialmente exfiltrando información sensible; el vector parece haber sido una cadena de suministro comprometida con credenciales robadas.",
+    "url_imagen": "https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5NzQ5NjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:hackers reportedly breach us cyber command target pentagon",
+    "ttps": [
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1110",
+        "name": "Brute Force"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4458,
+    "fecha": "2026-12-11T07:42:38Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "F5 BIG-IP APM vulnerable to remote code execution (CVE-2026-145717)",
+    "resumen": "Un atacante remoto no autenticado puede ejecutar código arbitrario en el módulo APM de BIG-IP cuando está habilitado con un perfil VDI, explotando una falla en el Traffic Management Microkernel. La vulnerabilidad es crítica y ya se confirma explotación activa; se requiere aplicar los hotfixes correspondientes según la rama de versión.",
+    "url_imagen": "https://images.unsplash.com/photo-1768839721176-2fa91fdce725?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5NzQ5NTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-big-ip-apm-de-f5",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-145717",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      }
+    ],
+    "iocs": {
+      "ipv4": [
+        "17.1.3.7",
+        "17.5.1.11"
+      ],
+      "cve": [
+        "CVE-2026-145717"
+      ]
+    }
+  },
+  {
     "id": 4457,
     "fecha": "2026-12-11T06:01:44Z",
     "categoria": "Ciberseguridad",
@@ -75358,68 +75447,5 @@
         "CVE-2019-13529"
       ]
     }
-  },
-  {
-    "id": 1364,
-    "fecha": "2026-07-13T19:18:34Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Sanciones a VPN utilizada por grupos de ransomware",
-    "resumen": "El Departamento del Tesoro de EE. UU. ha impuesto sanciones a First VPN Service (1VPNS) y su administrador ucraniano por facilitar actividades de grupos de ransomware, mientras que un hombre bielorruso también fue sancionado por desarrollar \"cryptors\" de malware. Esto puede afectar la infraestructura de apoyo a operaciones de ransomware y otros ataques cibernéticos.",
-    "url_imagen": "https://images.unsplash.com/photo-1666875758381-9e627d24133e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5NzAzMTR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/first-vpn-administrator-us-sanctions-ransomware-groups",
-    "fuente": "The Record",
-    "dedup_key": "txt:vpn service favored by ransomware groups is sanctioned by us",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1363,
-    "fecha": "2026-07-13T19:18:29Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Equipos \"Yellow\" definen futuro de seguridad AI",
-    "resumen": "Los \"Yellow Teams\" están desarrollando herramientas de defensa y ataque para probar el potencial de la inteligencia artificial (IA) en ciberseguridad, evaluando tanto sus capacidades de protección como sus vulnerabilidades potenciales. Esto implica simular ataques y defensas para entender mejor cómo la IA puede ser utilizada y protegida en el contexto de la ciberseguridad.",
-    "url_imagen": "https://images.unsplash.com/photo-1675557570482-df9926f61d86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5NzAzMDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cybersecurity-operations/yellow-teams-defining-future-ai-security",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:yellow teams are defining the future of ai security",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1362,
-    "fecha": "2026-07-13T19:18:23Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware CrashStealer ataca macOS",
-    "resumen": "Se ha detectado un nuevo malware llamado CrashStealer que se disfraza como la herramienta de informes de errores de Apple para robar credenciales, datos de keychain y carteras de criptomonedas en sistemas macOS. El malware utiliza un vector de ataque de ingeniería social para engañar a los usuarios y obtener acceso no autorizado a información sensible.",
-    "url_imagen": "https://images.unsplash.com/photo-1761497039673-83fea602ae8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5NzAzMDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/new-crashstealer-malware-poses-as-apple-crash-reporting-tool/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:new crashstealer malware poses as apple crash reporting tool",
-    "ttps": [
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1057",
-        "name": "Input Capture (robar credenciales y datos de keychain)"
-      },
-      {
-        "id": "T1552.001",
-        "name": "Data from Local System (acceso a carteras de criptomonedas en el sistema local)"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1110",
-        "name": "Brute Force"
-      }
-    ],
-    "iocs": {}
   }
 ]
