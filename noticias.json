@@ -1,5 +1,102 @@
 [
   {
+    "id": 4466,
+    "fecha": "2026-12-11T12:01:29Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Ciberataque al Ministerio del Interior de República Checa paraliza emisión de pasaportes y licencias",
+    "resumen": "Un ataque dirigido contra los sistemas del Ministerio del Interior provocó la suspensión nacional de servicios de identificación, afectando la emisión de pasaportes, DNI y licencias de conducir. El incidente sugiere compromiso de infraestructura crítica y plantea riesgos de exposición de datos personales.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644807804-ffacfd7a4137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5OTA0ODl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+    "fuente": "The Record",
+    "dedup_key": "txt:cyberattack on czech interior ministry disrupts public services nationwide",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4465,
+    "fecha": "2026-12-11T12:01:26Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Zero-day en SharePoint explotado por Plume Castle y bootkit resistente en NetScaler",
+    "resumen": "Un zero-day en Microsoft SharePoint Server fue utilizado por el grupo de espionaje chino Plume Castle dos meses antes del parche oficial, mientras que NetScaler sufrió un bootkit que persiste pese a actualizaciones de firmware. Ambos incidentes amplían la superficie de ataque en entornos corporativos críticos y requieren revisión inmediata de mitigaciones y detección.",
+    "url_imagen": "https://images.unsplash.com/photo-1618060932014-4deda4932554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5OTA0ODZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:sharepoint 0 day exploited 2 months pre patch netscaler hit with firmware resistant bootkit",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1542.003",
+        "name": "Bootkit"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4464,
+    "fecha": "2026-12-11T12:01:24Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "GitHub confirma brecha de 4.300 repos internos en incidente de mayo 2026",
+    "resumen": "Los atacantes accedieron a aproximadamente 4.300 repositorios internos, exponiendo potencialmente credenciales, tokens y código fuente de herramientas de IA propietarias; la intrusión se produjo mediante credenciales comprometidas y permite movimientos laterales en la cadena de suministro.",
+    "url_imagen": "https://images.unsplash.com/flagged/photo-1550949078-fbd850f36ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5OTA0ODR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:github says hackers breached 4 300 internal repos in may incident",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4463,
+    "fecha": "2026-12-11T12:01:20Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "SolarWinds Web Help Desk expone tres CVE críticos que permiten escalada y RCE",
+    "resumen": "Tres vulnerabilidades (CVE-2026-127238, CVE-2026-28334 y CVE-2026-28333) afectan a todas las versiones hasta 2026.2.1, permitiendo a usuarios autenticados, incluso sin privilegios, elevar privilegios a administrador o ejecutar código remoto; la mitigación requiere actualizar a la versión 2026.4.",
+    "url_imagen": "https://images.unsplash.com/photo-1619168145709-66767177bbab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5OTA0ODF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-web-help-desk-de-solarwinds-0",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-127238,cve-2026-28333,cve-2026-28334",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1548",
+        "name": "Abuse Elevation Control Mechanism"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-127238",
+        "CVE-2026-28333",
+        "CVE-2026-28334"
+      ]
+    }
+  },
+  {
     "id": 4462,
     "fecha": "2026-12-11T09:01:55Z",
     "categoria": "Ciberseguridad",
@@ -75340,112 +75437,5 @@
         "CVE-2014-5287"
       ]
     }
-  },
-  {
-    "id": 1369,
-    "fecha": "2026-07-14T02:02:17Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "GigaWiper: Ataque modular",
-    "resumen": "GigaWiper es un implant modular que combina funcionalidades de backdoor y wiper, permitiendo a los actores de amenaza elegir su propio ataque destructivo, lo que maximiza el impacto y minimiza la carga operativa. Esto sugiere un vector de ataque flexible y potencialmente peligroso, capaz de adaptarse a diferentes objetivos y entornos.",
-    "url_imagen": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5OTQ1Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/gigawiper-threat-actors-choose-their-own-destructive-attack",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:gigawiper lets threat actors choose their own destructive attack",
-    "ttps": [
-      {
-        "id": "T1215",
-        "name": "Credential Dumping no se menciona, pero se habla de funcionalidades de backdoor, lo que implica acceso no autorizado."
-      },
-      {
-        "id": "T1219",
-        "name": "Remote Access Tools no se menciona explícitamente, pero se habla de funcionalidades de backdoor."
-      },
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      },
-      {
-        "id": "T1562",
-        "name": "Impair Defenses"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1368,
-    "fecha": "2026-07-14T02:02:11Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Malware en paquete npm Jscrambler",
-    "resumen": "Un actor malicioso publicó una versión modificada del paquete npm de Jscrambler, que incluye un malware de robo de información (infostealer), y que ha sido descargado casi 1.500 veces, lo que podría permitir ataques de phishing o robo de datos sensibles a través de la explotación de esta vulnerabilidad. El vector de ataque se centra en la cadena de suministro de software, aprovechando la confianza en paquetes de npm.",
-    "url_imagen": "https://images.unsplash.com/photo-1782605423352-1e32132fb08f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5OTQ1MzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/hackers-backdoor-jscrambler-npm-package-with-infostealer-malware/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:hackers backdoor jscrambler npm package with infostealer malware",
-    "ttps": [
-      {
-        "id": "T1195",
-        "name": "Supply Chain Compromise"
-      },
-      {
-        "id": "T1204.001",
-        "name": "Malicious Link"
-      },
-      {
-        "id": "T1189",
-        "name": "Drive-by Compromise"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1027",
-        "name": "Obfuscated Files or Information"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1367,
-    "fecha": "2026-07-13T21:52:09Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Sanciones a Rusia por ciberataques",
-    "resumen": "El Reino Unido y la Unión Europea han impuesto sanciones conjuntas a individuos y entidades rusas por ciberataques y campañas de desinformación en la región, lo que destaca la continuación de la amenaza cibernética rusa debido a la debilidad en la seguridad. Los vectores de ataque incluyen probablemente técnicas de phishing y exploits de vulnerabilidades conocidas.",
-    "url_imagen": "https://images.unsplash.com/photo-1583743493454-f122b10f8920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5Nzk1Mjl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/endpoint-security/weak-security-fuel-russian-cyberattacks",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:weak security continues to fuel russian cyberattacks",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1366,
-    "fecha": "2026-07-13T21:52:03Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Ataque cibernético a Nihon Kotsu",
-    "resumen": "Nihon Kotsu, el mayor operador de taxis de Japón, sufrió un ataque cibernético que comprometió sus sistemas, lo que llevó a la empresa a desactivar parte de su infraestructura para contener el daño. El incidente puede tener un impacto significativo en la operación diaria de la empresa y potencialmente afectar la privacidad de los clientes.",
-    "url_imagen": "https://images.unsplash.com/photo-1680008863630-42f34973707b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5Nzk1MjR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/japans-largest-taxi-operator-shuts-systems-after-cyberattack/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:japan s largest taxi operator shuts systems after cyberattack",
-    "ttps": [],
-    "iocs": {}
   }
 ]
