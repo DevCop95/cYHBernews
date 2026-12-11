@@ -1,5 +1,132 @@
 [
   {
+    "id": 4457,
+    "fecha": "2026-12-11T06:01:44Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidades críticas CVE-2026-129747 y CVE-2026-134908 en módulo MQTT Engine de Cirrus Link",
+    "resumen": "Los CVE afectan versiones 4.x y 5.x del módulo MQTT Engine de Inductive Automation Ignition, habilitando acceso sin credenciales a bases de datos y ejecución arbitraria de código Java, con riesgo de denegación de servicio en infraestructuras críticas. Se recomienda actualizar a 4.0.37 o 5.0.5 según la versión de Ignition.",
+    "url_imagen": "https://images.unsplash.com/photo-1698086032723-77b19d2ce2f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5Njg5MDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-129747,cve-2026-134908",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      },
+      {
+        "id": "T1546.003",
+        "name": "Windows Management Instrumentation Event Subscription"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "docs.cirrus-link.com",
+        "inductiveautomation.com"
+      ],
+      "url": [
+        "https://docs.cirrus-link.com/security/CLS-SA-2026-002",
+        "https://inductiveautomation.com/downloads/third-party-modules/8.1.55",
+        "https://inductiveautomation.com/downloads/third-party-modules/8.3.10"
+      ],
+      "cve": [
+        "CVE-2026-129747",
+        "CVE-2026-134908"
+      ]
+    }
+  },
+  {
+    "id": 4456,
+    "fecha": "2026-12-11T06:01:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Microsoft publica parche de emergencia para la vulnerabilidad IIS RCE CVE-2026-105519 explotada en producción",
+    "resumen": "Microsoft lanzó una actualización out-of-band que corrige la falla crítica en IIS que permite ejecución remota de código mediante resolución incorrecta de rutas, ya explotada por actores en la wild. Se recomienda aplicar el parche inmediatamente para mitigar la amenaza.",
+    "url_imagen": "https://images.unsplash.com/photo-1542255034-288a8a58a2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5Njg5MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-105519",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "asp.net"
+      ],
+      "cve": [
+        "CVE-2026-105519"
+      ]
+    }
+  },
+  {
+    "id": 4455,
+    "fecha": "2026-12-11T06:01:37Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Atlassian publica boletín de diciembre 2026 con 27 vulnerabilidades críticas y 14 CVE, entre ellos",
+    "resumen": "El advisory incluye 181 vulnerabilidades, 27 de severidad crítica que permiten ejecución de código, bypass de autenticación y DoS en Bamboo, Bitbucket, Confluence, Jira y Crowd; la explotación depende de configuraciones específicas y se recomienda actualizar a versiones corregidas.",
+    "url_imagen": "https://images.unsplash.com/photo-1753998941540-081eed4f6397?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5Njg4OTd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/boletin-de-seguridad-de-atlassian-diciembre-de-2026",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:boletin de seguridad de atlassian diciembre de 2026",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1547.001",
+        "name": "Registry Run Keys / Startup Folder"
+      },
+      {
+        "id": "T1556.001",
+        "name": "Domain Controller Authentication"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-101296",
+        "CVE-2026-101356",
+        "CVE-2026-110879",
+        "CVE-2026-47884",
+        "CVE-2026-47890",
+        "CVE-2026-59283",
+        "CVE-2026-59313",
+        "CVE-2026-65637",
+        "CVE-2026-71290",
+        "CVE-2026-75595",
+        "CVE-2026-76183",
+        "CVE-2026-78847",
+        "CVE-2026-86246",
+        "CVE-2026-92414"
+      ]
+    }
+  },
+  {
     "id": 4454,
     "fecha": "2026-12-11T03:01:59Z",
     "categoria": "Ciberseguridad",
@@ -75291,69 +75418,6 @@
       {
         "id": "T1110",
         "name": "Brute Force"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1361,
-    "fecha": "2026-07-13T17:10:25Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Amenazas de Seguridad",
-    "resumen": "Se han detectado vulnerabilidades en herramientas de seguridad y código confiable que pueden ser explotadas por atacantes, incluyendo el uso de herramientas de codificación de IA para lanzar ataques, como el ransomware Citrix Bleed 2. Los vectores de ataque incluyen la explotación de bugs antiguos y la utilización de herramientas de seguridad para identificar vulnerabilidades.",
-    "url_imagen": "https://images.unsplash.com/photo-1666615435088-4865bf5ed3fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5NjI2MjV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/weekly-recap-sharefile-threat-citrix.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:weekly recap sharefile threat citrix bleed 2 ransomware ai coding attacks and more",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1360,
-    "fecha": "2026-07-13T17:10:17Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Breach at the Beach: CTF Entra ID",
-    "resumen": "Varonis ha creado un Capture the Flag (CTF) llamado \"Breach at the Beach\" para enseñar a los defensores cómo investigar técnicas de ataque de Entra ID mediante escenarios realistas, permitiéndoles aprender cómo los atacantes abusan de esta tecnología. El CTF ofrece una oportunidad práctica y gratuita para mejorar las habilidades de defensa contra ataques de Entra ID.",
-    "url_imagen": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5NjI2MTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/breach-at-the-beach-play-the-ultimate-entra-id-ctf/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:breach at the beach play the ultimate entra id ctf",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1359,
-    "fecha": "2026-07-13T16:09:59Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Fuga de datos en CISA",
-    "resumen": "La Agencia de Seguridad Cibernética y Infraestructura (CISA) ha publicado un informe post-mortem sobre una fuga de datos en la que un contratista publicó decenas de credenciales internas, incluyendo claves de AWS Govcloud, en un repositorio público de GitHub durante casi seis meses antes de ser notificado por KrebsOnSecurity, lo que destaca brechas en la respuesta inicial de la agencia. Esto proporciona lecciones importantes para todos los equipos de seguridad sobre la importancia de la vigilancia y la respuesta oportuna a incidentes de seguridad.",
-    "url_imagen": "https://images.unsplash.com/photo-1608452964553-9b4d97b2752f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5NTg5OTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://krebsonsecurity.com/2026/07/lessons-learned-from-cisas-recent-github-leak/",
-    "fuente": "Krebs on Security",
-    "dedup_key": "txt:lessons learned from cisa s recent github leak",
-    "ttps": [
-      {
-        "id": "T1587",
-        "name": "Develop Capabilities: Code Obfuscation no se aplica en este caso, pero se puede inferir que el contratista utilizó un repositorio público para almacenar credenciales sensibles."
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials: Credenciales no seguras"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      },
-      {
-        "id": "T1556",
-        "name": "Invalidated Credentials: No se aplica directamente, pero se puede inferir que las credenciales expuestas podrían haber sido invalidadas después de la notificación."
-      },
-      {
-        "id": "T1056",
-        "name": "Input Capture: No se aplica directamente, pero se puede inferir que el atacante podría haber capturado las credenciales al publicarlas en un repositorio público."
       }
     ],
     "iocs": {}
