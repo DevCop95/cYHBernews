@@ -1,5 +1,89 @@
 [
   {
+    "id": 4454,
+    "fecha": "2026-12-11T03:01:59Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-129560 permite control externo de nombre de archivo en JP1/IT Desktop Management 2",
+    "resumen": "La vulnerabilidad de External Control of File Name or Path (CVSS 10.0) permite a un atacante remoto sobrescribir rutas arbitrarias y ejecutar código en los componentes Manager, Operations Director y Job Management Partner de JP1/IT Desktop Management 2. Afecta versiones 10-50 a 13-50-07, requiriendo parcheo inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1591910957363-44bd276747cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5NTgxMTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-129560",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-129560",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-129560"
+      ]
+    }
+  },
+  {
+    "id": 4453,
+    "fecha": "2026-12-11T03:01:55Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Sunhillo Sureline <9.1.5 expone múltiples CVE críticos que permiten acceso root vía credenciales hard-coded",
+    "resumen": "Las vulnerabilidades CVE-2026-105819, CVE-2026-112350, CVE-2026-112351 y CVE-2026-112352 permiten a atacantes no autenticados o con cuentas web limitadas ejecutar comandos arbitrarios, escalar a root y extraer datos sensibles mediante hard-coded credentials, path traversal y OS command injection. Sunhillo ha parcheado todas en la versión 9.1.5; se recomienda actualización inmediata.",
+    "url_imagen": "https://images.unsplash.com/photo-1580492516497-3c86977a6137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5NTgxMTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+    "fuente": "CISA Advisories",
+    "dedup_key": "txt:sunhillo sureline view csaf summary successful exploitation of these vulnerabilities could resu",
+    "ttps": [
+      {
+        "id": "T1552.001",
+        "name": "Credentials In Files"
+      },
+      {
+        "id": "T1059.003",
+        "name": "Windows Command Shell"
+      },
+      {
+        "id": "T1568.001",
+        "name": "Fast Flux DNS"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "www.sunhillo.com"
+      ],
+      "url": [
+        "https://www.sunhillo.com/support/"
+      ],
+      "cve": [
+        "CVE-2021-36380",
+        "CVE-2026-105819",
+        "CVE-2026-112350",
+        "CVE-2026-112351",
+        "CVE-2026-112352",
+        "CVE-2026-119676",
+        "CVE-2026-91031"
+      ]
+    }
+  },
+  {
+    "id": 4452,
+    "fecha": "2026-12-11T03:01:52Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Character.ai busca vender millones de transcripciones de chat en proceso de bancarrota",
+    "resumen": "La plataforma de IA conversacional, ahora en quiebra, pretende comercializar sus historiales de conversación, mientras una coalición de fiscales estatales interpone una demanda para impedir la transferencia de datos personales. La operación plantea riesgos de exposición masiva de información sensible y posibles incumplimientos de normativas de privacidad.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644808226-a5b2e691fc51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY5NTgxMTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+    "fuente": "Schneier on Security",
+    "dedup_key": "txt:character ai wants to sell its personal data",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4451,
     "fecha": "2026-12-11T00:02:10Z",
     "categoria": "Ciberseguridad",
@@ -75272,90 +75356,6 @@
         "name": "Input Capture: No se aplica directamente, pero se puede inferir que el atacante podría haber capturado las credenciales al publicarlas en un repositorio público."
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1358,
-    "fecha": "2026-07-13T16:09:51Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidades RCE en Joomla",
-    "resumen": "La Agencia de Seguridad Cibernética y Infraestructura de Estados Unidos (CISA) advierte que atacantes están explotando vulnerabilidades en las extensiones iCagenda y Balbooa Forms para Joomla, permitiendo la ejecución remota de código a través de cargas de archivos arbitrarios. Estas vulnerabilidades pueden ser utilizadas para realizar ataques de ejecución remota de código (RCE) y comprometer sistemas.",
-    "url_imagen": "https://images.unsplash.com/photo-1590065707046-4fde65275b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5NTg5OTJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-rce-flaws-in-joomla-extensions/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:cisa warns of actively exploited rce flaws in joomla extensions",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1357,
-    "fecha": "2026-07-13T14:34:32Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Ataque cibernético a red polaca",
-    "resumen": "Se culpa al Centro 16 del FSB ruso por intentos de sabotaje cibernético contra el sector energético y plantas de tratamiento de agua en Polonia, así como por una amplia gama de actividades cibernéticas maliciosas de creciente gravedad. El ataque afecta la infraestructura crítica y refleja un aumento en las tensiones cibernéticas entre naciones.",
-    "url_imagen": "https://images.unsplash.com/photo-1573166717911-d3625658b6f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5NTMyNzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/russia-blamed-for-poland-grid-cyberattack-in-joint-uk-eu-sanctions-package",
-    "fuente": "The Record",
-    "dedup_key": "txt:russia s fsb blamed for poland grid attack as uk and eu impose first joint cyber sanctions",
-    "ttps": [
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      },
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
-      },
-      {
-        "id": "T1584",
-        "name": "Compromiso de infraestructura crítica"
-      },
-      {
-        "id": "T1595",
-        "name": "Recopilación de información de infraestructura crítica"
-      },
-      {
-        "id": "T1582",
-        "name": "Compromiso de sistemas de control de procesos"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1356,
-    "fecha": "2026-07-13T14:34:25Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "ScamBuster contra estafadores",
-    "resumen": "ScamBuster, un sistema de código abierto impulsado por IA, adopta perfiles de víctimas para interactuar con atacantes de phishing, permitiendo a organizaciones y fuerzas del orden recopilar datos relevantes sobre operaciones cibernéticas criminales. Esto puede ayudar a identificar patrones y vectores de ataque, mejorando la ciberseguridad.",
-    "url_imagen": "https://images.unsplash.com/photo-1733590626196-c0935181a07a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODM5NTMyNjV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/turning-tables-email-scammers-scambuster",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:turning the tables on email scammers with scambuster",
-    "ttps": [],
     "iocs": {}
   }
 ]
