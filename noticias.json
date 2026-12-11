@@ -1,5 +1,70 @@
 [
   {
+    "id": 4478,
+    "fecha": "2026-12-11T21:01:54Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "INFO",
+    "titulo": "Secret Blizzard despliega frameworks .NET personalizados para acceso prolongado y evasión en objetivos críticos",
+    "resumen": "El actor estatal ruso utiliza arsenales .NET con arquitectura modular, comunicaciones en capas y ofuscación avanzada para mantener persistencia y dificultar la detección en entornos corporativos. La investigación revela técnicas de evasión que aumentan el riesgo de compromisos prolongados y requieren ajustes en EDR y análisis de binarios.",
+    "url_imagen": "https://images.unsplash.com/photo-1669054626218-f0b57b8ec632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwMjI5MTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+    "fuente": "Microsoft Security",
+    "dedup_key": "txt:shadowwraith frostymorph reverse engineering secret blizzard s net arsenal",
+    "ttps": [
+      {
+        "id": "T1027",
+        "name": "Obfuscated Files or Information"
+      },
+      {
+        "id": "T1547",
+        "name": "Boot or Logon Autostart Execution"
+      },
+      {
+        "id": "T1071",
+        "name": "Application Layer Protocol"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4477,
+    "fecha": "2026-12-11T21:01:49Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "NemesIIS y IIS2Bleed siguen en estado estable tras alerta de Infocon Green",
+    "resumen": "Los exploits dirigidos a servidores IIS bajo los nombres NemesIIS e IIS2Bleed continúan sin nuevas variantes críticas; se mantiene la monitorización y se reactivará la alerta si aparecen actualizaciones.",
+    "url_imagen": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwMjI5MDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://isc.sans.edu/diary/rss/33616",
+    "fuente": "SANS ISC",
+    "dedup_key": "txt:nemesiis exploits using cmd x headers for command execution moving back to infocon green fri dec 11th",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4476,
+    "fecha": "2026-12-11T21:01:44Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Brecha de datos en el proveedor de pagos de Ryanair expone información de 500 000 pasajeros",
+    "resumen": "El incidente, atribuido a una vulnerabilidad en la infraestructura del tercero APEXX, comprometió datos personales y de pago de medio millón de usuarios, generando riesgos de phishing y fraude financiero. La aerolínea está notificando a los afectados y reforzando controles de terceros.",
+    "url_imagen": "https://images.unsplash.com/photo-1624916145576-5b5772d9bccb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwMjI5MDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:ryanair data breach at payment provider impacts 500 000 passengers",
+    "ttps": [
+      {
+        "id": "T1195.002",
+        "name": "Compromise Software Supply Chain"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4475,
     "fecha": "2026-12-11T18:01:36Z",
     "categoria": "Ciberseguridad",
@@ -75293,109 +75358,5 @@
     "dedup_key": "txt:frontier ai the genie s out of the bottle but where s the rulebook",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1382,
-    "fecha": "2026-07-14T16:10:33Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidades en RabbitMQ",
-    "resumen": "Se han descubierto dos fallos relacionados con el control de acceso en el servicio de mensajería RabbitMQ que podrían permitir a los atacantes filtrar secretos de cliente OAuth y exponer la infraestructura de mensajería empresarial a riesgos de apropiación, así como saltarse los límites entre inquilinos. Los vectores de ataque incluyen la explotación de estas vulnerabilidades para acceder a información confidencial y comprometer la seguridad de la infraestructura de mensajería.",
-    "url_imagen": "https://images.unsplash.com/photo-1593707246815-21fe48e92d61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwNDU0MzN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/rabbitmq-flaws-could-leak-oauth-secrets.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:rabbitmq flaws could leak oauth secrets and expose cross tenant queue metadata",
-    "ttps": [
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      },
-      {
-        "id": "T1555",
-        "name": "Credentials from Password Stores"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1381,
-    "fecha": "2026-07-14T16:10:27Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad UEFI Secure Boot",
-    "resumen": "Se han descubierto 11 cargadores UEFI shim antiguos firmados por Microsoft que permiten eludir UEFI Secure Boot en equipos que confían en Microsoft Corporation UEFI CA 2011, lo que puede permitir ataques de bootkit o malware. Microsoft ha distribuido revocaciones en DBX para mitigar la vulnerabilidad, y se recomienda actualizar los componentes a versiones modernas con SBAT para evitar problemas de arranque.",
-    "url_imagen": "https://images.unsplash.com/photo-1568027762272-e4da8b386fe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwNDU0Mjh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://unaaldia.hispasec.com/once-shims-antiguos-firmados-por-microsoft-abren-la-puerta-a-saltarse-uefi-secure-boot-en-linux/?utm_source=rss&utm_medium=rss&utm_campaign=once-shims-antiguos-firmados-por-microsoft-abren-la-puerta-a-saltarse-uefi-secure-boot-en-linux",
-    "fuente": "Una al Día (Hispasec)",
-    "dedup_key": "txt:once shims antiguos firmados por microsoft abren la puerta a saltarse uefi secure boot en linux",
-    "ttps": [
-      {
-        "id": "T1542.003",
-        "name": "Bypass User Account Control: Bootkit"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      },
-      {
-        "id": "T1562.001",
-        "name": "Disable or Modify Tools"
-      }
-    ],
-    "iocs": {
-      "domain": [
-        "unaaldia.hispasec.com"
-      ],
-      "url": [
-        "https://unaaldia.hispasec.com",
-        "https://unaaldia.hispasec.com/once-shims-antiguos-firmados-por-microsoft-abren-la-puerta-a-saltarse-uefi-secure-boot-en-linux/"
-      ]
-    }
-  },
-  {
-    "id": 1380,
-    "fecha": "2026-07-14T13:23:37Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Meta en la carrera de IA",
-    "resumen": "A pesar de los desafíos actuales, Meta podría recortar posiciones en la carrera de la inteligencia artificial gracias a su combinación de datos, talento y cómputo, lo que le permitiría competir con empresas como OpenAI y Anthropic. Su modelo de lenguaje, Muse Spark, aunque decepcionante, es solo el comienzo de sus esfuerzos en IA.",
-    "url_imagen": "https://images.unsplash.com/photo-1715869428589-366729e7fdcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwMzU0MTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/robotica-e-ia/nadie-apostaria-hoy-meta-carrera-superinteligencia-juega-ventaja-que-pensamos-para-ganarla",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:nadie apostaría hoy por meta en la carrera de la superinteligencia pero juega con más ventaja de la que pensamos para ganarla",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "newsletter.semianalysis.com",
-        "platform.instagram.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://i.blogs.es/c518fb/magnific_pon-el-logo-de-meta-en-la_bmmtf85oqr/1024_2000.jpeg",
-        "https://i.blogs.es/e9c71d/meta/375_142.jpeg",
-        "https://i.blogs.es/edf101/instagram-meta-ai/375_142.jpeg",
-        "https://newsletter.semianalysis.com/p/the-future-of-meta-superintelligence"
-      ]
-    }
   }
 ]
