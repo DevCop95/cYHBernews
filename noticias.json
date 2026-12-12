@@ -1,5 +1,32 @@
 [
   {
+    "id": 4483,
+    "fecha": "2026-12-12T03:01:27Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-92148 permite escalada a root en SkillTree versiones <4.6.1 mediante token JWT arbitrario",
+    "resumen": "Un usuario autenticado puede obtener un token JWT de otro usuario sin validar el userId, lo que otorga ROLE_SUPER_DUPER_USER y permite control total del sistema, incluyendo acceso a todos los proyectos y datos. La vulnerabilidad se corrige en la versión 4.6.1.",
+    "url_imagen": "https://images.unsplash.com/photo-1618335829737-2228915674e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwNDQ0ODd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/513757",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-92148",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1548.001",
+        "name": "Setuid and Setgid"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-92148"
+      ]
+    }
+  },
+  {
     "id": 4482,
     "fecha": "2026-12-12T02:39:51Z",
     "categoria": "Ciberseguridad",
@@ -75333,20 +75360,6 @@
         "name": "System Information Discovery"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1386,
-    "fecha": "2026-07-14T19:11:55Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Actualización de seguridad de Windows 10",
-    "resumen": "Microsoft ha lanzado la actualización de seguridad extendida KB5099539 para Windows 10, que incluye las actualizaciones de seguridad de Patch Tuesday de julio de 2026 para 570 vulnerabilidades, junto con arreglos de seguridad adicionales. Esta actualización aborda múltiples vulnerabilidades, incluyendo posibles vectores de ataque para exploits y malware.",
-    "url_imagen": "https://images.unsplash.com/photo-1619168145709-66767177bbab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwNTYzMTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5099539-extended-security-update/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:microsoft releases windows 10 kb5099539 extended security update",
-    "ttps": [],
     "iocs": {}
   }
 ]
