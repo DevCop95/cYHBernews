@@ -1,5 +1,46 @@
 [
   {
+    "id": 4496,
+    "fecha": "2026-12-12T21:01:49Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-150732 permite a atacantes forzar reembolsos ilimitados vía bot de soporte Postiz",
+    "resumen": "La falla en el bot de Postiz permite que un atacante envíe mensajes que imitan notificaciones internas, induciendo a personal a aprobar reembolsos sin restricciones de monto, antigüedad o límite de plan, comprometiendo fondos y suscripciones. El vector de ataque se basa en la confianza del bot en sus propios mensajes y la falta de validación de comandos de aprobación.",
+    "url_imagen": "https://images.unsplash.com/photo-1593407088324-762bb4a610e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxMDkzMTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/513985",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-150732",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-150732"
+      ]
+    }
+  },
+  {
+    "id": 4495,
+    "fecha": "2026-12-12T21:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-107473 permite Server-Side Request Forgery en JP1 Integrated Management Manager con CVSS 9.9",
+    "resumen": "La vulnerabilidad SSRF afecta a JP1/Integrated Management 3-Manager (versiones 13-00 a 13-50-32) y a JP1/Integrated Management 2-Manager (versiones 12-50 a 12-50-71), permitiendo a un atacante forzar peticiones HTTP desde el servidor y potencialmente acceder a recursos internos. El vector de explotación es remoto y la criticidad es 9.9, requiriendo parche inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1549605659-32d82da3a059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxMDkzMDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-107473",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-107473",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-107473"
+      ]
+    }
+  },
+  {
     "id": 4494,
     "fecha": "2026-12-12T18:37:01Z",
     "categoria": "Ciberseguridad",
@@ -75280,55 +75321,6 @@
       {
         "id": "T1068",
         "name": "Exploitation for Privilege Escalation"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1401,
-    "fecha": "2026-07-15T10:44:52Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Nigeria Refuerza Ciberseguridad",
-    "resumen": "Nigeria ha avanzado en la implementación de reglas que obligan a las organizaciones a revelar ciberataques, uniendo esfuerzos con otras naciones para lograr una mayor transparencia en la ciberseguridad, lo que podría ayudar a combatir el aumento de los beneficios de los cibercriminales a través de ataques como phishing, ransomware y exploits de vulnerabilidades. Esto se enmarca en un contexto de creciente preocupación por la seguridad digital en la región.",
-    "url_imagen": "https://images.unsplash.com/photo-1605360846282-023d330bad8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxMTIyOTJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyber-risk/nigeria-cybersecurity-efforts-cybercriminals-profits",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:nigeria deepens cybersecurity efforts as cybercriminals see more profits",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1400,
-    "fecha": "2026-07-15T10:44:46Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Malware en paquetes npm de AsyncAPI",
-    "resumen": "Se han detectado cuatro paquetes npm comprometidos en el namespace @asyncapi que distribuyen un cargador de botnet de múltiples etapas, afectando a los paquetes @asyncapi/generator-helpers, @asyncapi/generator-components, @asyncapi/generator y @asyncapi/specs, lo que podría permitir ataques de malware y ransomware a través de la cadena de suministro de software. Los vectores de ataque incluyen la inyección de malware en paquetes de npm, lo que puede afectar a los desarrolladores y usuarios que los utilizan.",
-    "url_imagen": "https://images.unsplash.com/photo-1609602420235-b1be6de11059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxMTIyODd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/compromised-asyncapi-npm-packages.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:compromised asyncapi npm packages deliver multi stage botnet malware",
-    "ttps": [
-      {
-        "id": "T1195",
-        "name": "Supply Chain Compromise"
-      },
-      {
-        "id": "T1204.002",
-        "name": "Malicious File"
-      },
-      {
-        "id": "T1496",
-        "name": "Resource Hijacking: Cargador de Botnet de Múltiples Etapas"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
       }
     ],
     "iocs": {}
