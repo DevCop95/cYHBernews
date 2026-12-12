@@ -1,5 +1,56 @@
 [
   {
+    "id": 4481,
+    "fecha": "2026-12-12T00:01:38Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-96785 permite bypass de MFA en MaxKey y acceso sin credenciales",
+    "resumen": "La vulnerabilidad crítica (CVSS 10.0) en MaxKey 4.2.0 permite a un atacante no autenticado eludir la verificación SMS cuando MFA está deshabilitado, logrando iniciar sesión con solo el número de móvil y un valor arbitrario de otpCaptcha. El exploit afecta configuraciones con MFA desactivado, comprometiendo la IAM y sistemas integrados.",
+    "url_imagen": "https://images.unsplash.com/photo-1633242817503-60e9390aee53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwMzM2OTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-96785",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-96785",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-96785"
+      ]
+    }
+  },
+  {
+    "id": 4480,
+    "fecha": "2026-12-12T00:01:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "CISA no probó adecuadamente las herramientas de ciberseguridad del programa CDM en casi 100 agencias federales",
+    "resumen": "Un informe del watchdog del DHS revela que el programa Continuous Diagnostics and Mitigation (CDM) careció de pruebas exhaustivas, dejando potenciales brechas en la monitorización y mitigación de amenazas para las agencias federales. La falta de validación aumenta el riesgo de exposición a exploits y compromete la postura de seguridad institucional.",
+    "url_imagen": "https://images.unsplash.com/photo-1767972464040-8bfee42d7bed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwMzM2OTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+    "fuente": "The Record",
+    "dedup_key": "txt:cisa failed to test cyber tools deployed to nearly 100 federal agencies dhs watchdog says",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4479,
+    "fecha": "2026-12-12T00:01:31Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Policía internacional desmantela la operación Chaos Ransomware y detiene a cuatro miembros",
+    "resumen": "La segunda desarticulación en dos años del grupo Chaos Ransomware reduce su capacidad operativa y captura a cuatro individuos clave, aunque el botín incautado es menor que en la operación anterior. El operativo evidencia la cooperación transfronteriza entre agencias de ciberseguridad y refuerza la presión sobre infraestructuras críticas vulnerables a ransomware.",
+    "url_imagen": "https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwMzM2OTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:international police take down chaos ransomware arrest 4",
+    "ttps": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4478,
     "fecha": "2026-12-11T21:01:54Z",
     "categoria": "Ciberseguridad",
@@ -75299,63 +75350,6 @@
     "enlace_original": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5099539-extended-security-update/",
     "fuente": "Bleeping Computer",
     "dedup_key": "txt:microsoft releases windows 10 kb5099539 extended security update",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1385,
-    "fecha": "2026-07-14T16:10:51Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Túnel de Castellana con IA",
-    "resumen": "El nuevo túnel de la Castellana en Madrid incorporará tecnología basada en inteligencia artificial (IA) para vigilar y gestionar en tiempo real el tráfico, permitiendo detectar incidencias y controlar velocidades de vehículos. Esta infraestructura de 675 metros de longitud estará lista para su uso en diciembre.",
-    "url_imagen": "https://images.unsplash.com/photo-1717501217963-67e30c290e6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwNDU0NTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/movilidad/madrid-va-a-abrir-tunel-que-vigila-trafico-ia-tiempo-real-asi-funcionara-nuevo-subterraneo-castellana",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:madrid va a abrir un túnel que vigila el tráfico con ia en tiempo real así funcionará el nuevo subterráneo de la castellana",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "platform.instagram.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://i.blogs.es/688b87/tunel/375_142.jpeg",
-        "https://i.blogs.es/9e9694/tunel-castellana/1024_2000.jpeg",
-        "https://i.blogs.es/b41d18/tunel/375_142.png",
-        "https://i.blogs.es/e8014d/noruega/375_142.jpeg",
-        "https://www.20minutos.es/madrid/asi-funcionara-tunel-inteligente-ia-castellana-capaz-detectar-incidencias-controlar-velocidades-vehiculos_7012101_0.html",
-        "https://www.abc.es/espana/madrid/luz-final-tunel-finaliza-excavacion-castellana-ia-20260707140718-nt.html",
-        "https://www.elmundo.es/madrid/2026/07/08/6a4d41a0e85ece605b8b45a1.html",
-        "https://www.larazon.es/madrid/finaliza-excavacion-tunel-castellana-que-contara-vigilar-seguridad_202607076a4ce5f6c48a78681b7857b3.html"
-      ]
-    }
-  },
-  {
-    "id": 1384,
-    "fecha": "2026-07-14T16:10:45Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Cámaras hackeadas por Rusia",
-    "resumen": "Funcionarios de inteligencia holandeses informan que al menos una agencia rusa está comprometiendo cámaras conectadas a Internet en Europa para espiar logística militar y personal ucraniano, lo que supone un riesgo significativo para la seguridad de la información y la privacidad digital. Los vectores de ataque incluyen la explotación de vulnerabilidades en dispositivos de IoT, como cámaras de seguridad, para obtener acceso no autorizado a información confidencial.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064643087-96ce7f0737c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwNDU0NDV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/russian-intelligence-compromising-cameras-nato-ukraine-netherlands",
-    "fuente": "The Record",
-    "dedup_key": "txt:nato logistics ukrainian troops are top subjects of russian camera hacks advisory says",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1383,
-    "fecha": "2026-07-14T16:10:38Z",
-    "categoria": "IA",
-    "severidad": "ALTA",
-    "titulo": "IA Avanzada sin Regulación",
-    "resumen": "Modelos de inteligencia artificial (IA) de vanguardia se están desplegando con mayor autonomía y menos supervisión humana, lo que plantea preocupaciones sobre la necesidad de regulación y transparencia en su uso. Varios gobiernos estatales están intentando legislar la transparencia en el uso de la IA, pero aún no existe un marco regulatorio claro.",
-    "url_imagen": "https://images.unsplash.com/photo-1739054729987-4b3c60f072a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwNDU0Mzh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cybersecurity-operations/frontier-ai-genie-out-of-bottle-where-rulebook",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:frontier ai the genie s out of the bottle but where s the rulebook",
     "ttps": [],
     "iocs": {}
   }
