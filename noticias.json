@@ -1,5 +1,51 @@
 [
   {
+    "id": 4485,
+    "fecha": "2026-12-12T06:01:36Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "ARTEX, el framework de IA ofensiva que acelera ataques y requiere nuevas defensas más allá del parcheado",
+    "resumen": "ARTEX es un framework open-source de agentes IA que automatiza pruebas de penetración y permite a actores estatales y cibercriminales planificar, adaptar y ejecutar exploits con mínima intervención humana, incrementando la velocidad y sofisticación de los ataques. Las organizaciones deben reforzar la detección de comportamientos anómalos y aplicar controles de integridad en entornos de desarrollo para mitigar esta amenaza emergente.",
+    "url_imagen": "https://images.unsplash.com/photo-1606167497835-b905197ed54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwNTUyOTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+    "fuente": "Microsoft Security",
+    "dedup_key": "txt:beyond patching protecting your business against ai enabled attacks like artex",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4484,
+    "fecha": "2026-12-12T06:01:31Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Hackers inician escaneo de la vulnerabilidad IIS2Bleed (CVE-2026-145705) en servidores Microsoft IIS",
+    "resumen": "Se detectó actividad de probing contra la vulnerabilidad out-of-bounds read en HTTP.sys (CVE-2026-145705, CVSS 7.5) en más de 3,200 servidores, indicando preparación para explotación remota y posible filtrado de datos. La amenaza se observa en honeypots de Previdian, lo que sugiere un aumento de intentos de ataque dirigidos a infraestructuras web críticas.",
+    "url_imagen": "https://images.unsplash.com/photo-1740560051549-cc6799220d48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcwNTUyOTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-145705",
+    "ttps": [
+      {
+        "id": "T1595.001",
+        "name": "Scanning IP Blocks"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-145705"
+      ]
+    }
+  },
+  {
     "id": 4483,
     "fecha": "2026-12-12T03:01:27Z",
     "categoria": "Ciberseguridad",
@@ -75299,67 +75345,6 @@
     "fuente": "Dark Reading",
     "dedup_key": "txt:6 ghz wi fi flaws could disrupt critical systems",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1388,
-    "fecha": "2026-07-14T19:12:10Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Descubrimiento de \"consciencia\" en IA",
-    "resumen": "Anthropic ha identificado un espacio de trabajo global llamado J-Space en su modelo de lenguaje Claude, donde se analiza y manipula conceptos antes de generar respuestas, lo que sugiere una forma de \"consciencia\" en la IA. Sin embargo, la propia Anthropic reconoce que este espacio no es esencial para la mayoría de las funciones del modelo y que Claude puede seguir funcionando sin él, aunque con algunas limitaciones cognitivas.",
-    "url_imagen": "https://images.unsplash.com/photo-1750365919878-2735d30fa3d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwNTYzMzB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/robotica-e-ia/anthropic-asegura-haber-encontrado-consciencia-claude-datos-cuentan-otra-historia",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:anthropic asegura haber encontrado la consciencia de claude aunque los datos cuentan otra historia",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "platform.instagram.com",
-        "www.tomshardware.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://i.blogs.es/1d48c3/palasturbina/375_142.jpeg",
-        "https://i.blogs.es/cbc261/consciencia-ia/1024_2000.jpeg",
-        "https://transformer-circuits.pub/2026/workspace/index.html",
-        "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-it-can-read-claudes-thoughts-as-detailed-in-new-research-paper-models-observed-to-have-a-global-workspace-revealing-more-of-what-makes-llms-tick"
-      ]
-    }
-  },
-  {
-    "id": 1387,
-    "fecha": "2026-07-14T19:12:00Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "LabubaRAT se disfraza como software NVIDIA",
-    "resumen": "Se ha descubierto un troyano de acceso remoto (RAT) basado en Rust llamado LabubaRAT, que se disfraza como software de NVIDIA para evadir la detección en entornos de Windows, permitiendo a los atacantes crear una base de operaciones reutilizable para actividades maliciosas. El vector de ataque implica la suplantación de software legítimo de NVIDIA para infiltrarse en los sistemas objetivo.",
-    "url_imagen": "https://images.unsplash.com/photo-1694903110330-cc64b7e1d21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQwNTYzMjF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/labubarat-masquerades-as-nvidia.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:labubarat masquerades as nvidia software to control windows hosts",
-    "ttps": [
-      {
-        "id": "T1195",
-        "name": "Supply Chain Compromise"
-      },
-      {
-        "id": "T1036",
-        "name": "Masquerading"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      }
-    ],
     "iocs": {}
   }
 ]
