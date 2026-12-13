@@ -1,5 +1,28 @@
 [
   {
+    "id": 4502,
+    "fecha": "2026-12-13T12:02:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-10728 permite suplantación de autoridad en Mbed TLS 3.6.6-4.1.0",
+    "resumen": "La interpretación errónea de la extensión BasicConstraints en certificados X.509 permite a Mbed TLS aceptar como CA a certificados no autorizados, facilitando ataques de man-in-the-middle contra TLS. Se recomienda actualizar inmediatamente a versiones 4.0.0 o superiores.",
+    "url_imagen": "https://images.unsplash.com/photo-1794908471673-651c8f9048ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxNjMzMjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/validacion-incorrecta-de-certificados-x509-en-mbed-tls",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-10728",
+    "ttps": [
+      {
+        "id": "T1557.001",
+        "name": "LLMNR/NBT-NS Poisoning and SMB Relay"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-10728"
+      ]
+    }
+  },
+  {
     "id": 4501,
     "fecha": "2026-12-13T09:01:43Z",
     "categoria": "Ciberseguridad",
@@ -75293,20 +75316,6 @@
     "enlace_original": "https://thehackernews.com/2026/07/tuxbot-v3-evolution-shows-signs-of-llm.html",
     "fuente": "The Hacker News",
     "dedup_key": "txt:tuxbot v3 evolution shows signs of llm assisted iot botnet development",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1408,
-    "fecha": "2026-07-15T19:04:15Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Gemini CLI de Google abusada",
-    "resumen": "Un actor de amenaza ruso, conocido como \"bandcampro\", ha utilizado la herramienta de línea de comandos (CLI) de Google Gemini, una herramienta de inteligencia artificial (IA) de código abierto, como un agente de hacking y para operar una botnet de malware a pequeña escala, lo que supone un riesgo para la seguridad de los sistemas informáticos. El abuso de herramientas de IA como Gemini CLI destaca la importancia de monitorear y controlar el uso de estas tecnologías para prevenir ataques cibernéticos.",
-    "url_imagen": "https://images.unsplash.com/photo-1770220742903-f113513d0194?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxNDIyNTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/google-gemini-cli-abused-as-a-hacking-agent-malware-botnet-operator/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:google gemini cli abused as a hacking agent malware botnet operator",
     "ttps": [],
     "iocs": {}
   }
