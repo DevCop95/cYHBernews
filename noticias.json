@@ -1,5 +1,23 @@
 [
   {
+    "id": 4499,
+    "fecha": "2026-12-13T06:01:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-124957 permite escalada a administrador de clúster mediante pods creados sin validación de recursos",
+    "resumen": "La vulnerabilidad en forklift-controller permite a usuarios con permisos de creación de Conversion especificar namespaces, secretos e imágenes, generando pods con privilegios del controlador y exponiendo credenciales de namespaces protegidos, lo que posibilita escalada a nivel de clúster.",
+    "url_imagen": "https://images.unsplash.com/photo-1778259205831-cf8f8bfebc80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxNDE2OTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-124957",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-124957",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-124957"
+      ]
+    }
+  },
+  {
     "id": 4498,
     "fecha": "2026-12-13T03:02:04Z",
     "categoria": "Ciberseguridad",
@@ -75304,20 +75322,6 @@
         "name": "User Execution"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1404,
-    "fecha": "2026-07-15T13:26:34Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "Debilidad AI en SASE",
-    "resumen": "La seguridad de acceso seguro (SASE) tiene un punto ciego en cuanto a la inteligencia artificial (AI), ya que la inspección de paquetes ya no es suficiente para abordar las nuevas amenazas que surgen con el uso de herramientas de AI generativas, extensiones de navegador no autorizadas y agentes autónomos en los flujos de trabajo empresariales. Esto representa un desafío para la seguridad de la información, ya que los empleados comparten propiedad intelectual en aplicaciones de SaaS y navegadores.",
-    "url_imagen": "https://images.unsplash.com/photo-1689443111384-1cf214df988a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxMjE5OTV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/sase-has-ai-blind-spot-inspecting.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:sase has an ai blind spot inspecting packets is no longer enough",
-    "ttps": [],
     "iocs": {}
   }
 ]
