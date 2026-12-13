@@ -1,5 +1,23 @@
 [
   {
+    "id": 4497,
+    "fecha": "2026-12-13T00:02:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-114765 permite escritura fuera de límites en Hitachi Advanced Database y Data Binder con CVSS 9.9",
+    "resumen": "Vulnerabilidad crítica de out-of-bounds write afecta versiones específicas de Hitachi Advanced Database (06-00 a 06-03-/A) y Hitachi Advanced Data Binder (02-02 a 05-10-/F), posibilitando ejecución remota de código. Se recomienda parchear inmediatamente y aplicar mitigaciones de integridad de memoria.",
+    "url_imagen": "https://images.unsplash.com/photo-1555209183-8facf96a4349?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxMjAxMjJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-114765",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-114765",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-114765"
+      ]
+    }
+  },
+  {
     "id": 4496,
     "fecha": "2026-12-12T21:01:49Z",
     "categoria": "Ciberseguridad",
@@ -75288,41 +75306,6 @@
     "fuente": "Bleeping Computer",
     "dedup_key": "txt:cisa warns admins to patch actively exploited sharepoint flaws",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1402,
-    "fecha": "2026-07-15T13:26:23Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "UEFI Shims Vulnerables",
-    "resumen": "Investigadores de ESET descubrieron 11 shim bootloaders UEFI vulnerables firmados por Microsoft, que permiten a los atacantes eludir UEFI Secure Boot explotando vulnerabilidades de hasta una década de antigüedad. Esto representa un riesgo significativo para la seguridad de los sistemas, ya que permite la carga de código malicioso en sistemas protegidos por Secure Boot.",
-    "url_imagen": "https://images.unsplash.com/photo-1664139542493-a0d84c83e184?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxMjE5ODR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.welivesecurity.com/es/investigaciones/vulnerable-uefi-shims-bypass-secure-boot/",
-    "fuente": "WeLiveSecurity",
-    "dedup_key": "txt:los uefi shims olvidados socavan secure boot",
-    "ttps": [
-      {
-        "id": "T1542.003",
-        "name": "Bypass User Account Control: Bootloader"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1497",
-        "name": "Virtualization/Sandbox Evasion: Eludir UEFI Secure Boot"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      }
-    ],
     "iocs": {}
   }
 ]
