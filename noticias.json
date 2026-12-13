@@ -1,5 +1,67 @@
 [
   {
+    "id": 4506,
+    "fecha": "2026-12-13T18:01:24Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "AI-orquestada actividad de intrusión con reconocimiento y explotación automatizados amenaza entornos productivos",
+    "resumen": "Se detecta un nuevo patrón de ataque donde agentes de IA coordinan reconocimiento, explotación y decisiones posteriores con mínima intervención humana, desafiando los controles tradicionales de detección y respuesta. La prioridad es implementar técnicas de deceptive defense para interrumpir la cadena de ataque antes de que alcance sistemas críticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1606606767399-01e271823a2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxODQ4ODR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://isc.sans.edu/diary/rss/33618",
+    "fuente": "SANS ISC",
+    "dedup_key": "txt:artexpot defensive deception sun dec 13th",
+    "ttps": [
+      {
+        "id": "T1595",
+        "name": "Active Scanning"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4505,
+    "fecha": "2026-12-13T18:01:22Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "GitHub cierra vulnerabilidad crítica en flujos de trabajo de repositorios públicos pero persisten riesgos",
+    "resumen": "La medida elimina una brecha explotada frecuentemente para inyectar código malicioso en pipelines CI/CD, sin embargo, los analistas advierten que múltiples vectores de ataque siguen activos en la plataforma. SECTOR: Tecnología",
+    "url_imagen": "https://images.unsplash.com/photo-1562813733-b31f71025d54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxODQ4ODN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:github tightens security for development workflows but threats persist",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1195.001",
+        "name": "Compromise Software Dependencies and Development Tools"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1059.005",
+        "name": "Visual Basic"
+      },
+      {
+        "id": "T1564.001",
+        "name": "Hidden Files and Directories"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4504,
     "fecha": "2026-12-13T15:01:31Z",
     "categoria": "Ciberseguridad",
@@ -75303,33 +75365,5 @@
         "https://www.chinadaily.com.cn/a/202607/10/WS6a508b1da310986e2b4649a7.html"
       ]
     }
-  },
-  {
-    "id": 1413,
-    "fecha": "2026-07-15T21:55:09Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "OkoBot Malware Ataca Wallets",
-    "resumen": "El marco de malware OkoBot, activo desde abril de 2025, incluye un módulo que engaña a los propietarios de wallets de hardware Ledger y Trezor para que revelen su frase de recuperación a través de phishing, aprovechando la confianza en el software de escritorio legítimo de los wallets. El ataque se ejecuta en máquinas Windows infectadas, donde la solicitud maliciosa parece provenir del propio software del wallet.",
-    "url_imagen": "https://images.unsplash.com/photo-1654588836225-f6953d1b697d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxNTI1MTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/okobot-malware-framework-injects-seed.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:okobot malware framework injects seed phrase phishing into ledger and trezor apps",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1411,
-    "fecha": "2026-07-15T21:54:58Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "IA: Nuevos riesgos en marketplaces",
-    "resumen": "El auge de los agentes de IA está impulsando el desarrollo de marketplaces que permiten a empresas y usuarios incorporar funciones desarrolladas por terceros, lo que crea un nuevo vector de ataque para ciberdelincuentes que pueden aprovechar vulnerabilidades en estas capacidades adicionales. Esto puede aumentar el riesgo de ataques de malware, phishing y otros tipos de ciberdelitos que aprovechan la falta de control sobre las funcionalidades de terceros.",
-    "url_imagen": "https://images.unsplash.com/photo-1767955006100-cf73d990599f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxNTI0OTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/la-ia-tambien-tiene-su-propia-app-store-y-los-ciberdelincuentes-ya-estan-dentro/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:la ia también tiene su propia app store y los ciberdelincuentes ya están dentro",
-    "ttps": [],
-    "iocs": {}
   }
 ]
