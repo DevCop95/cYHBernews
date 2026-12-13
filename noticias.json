@@ -1,5 +1,31 @@
 [
   {
+    "id": 4498,
+    "fecha": "2026-12-13T03:02:04Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-119025 permite RCE en MCP Inspector vía URL OAuth y carga de payloads",
+    "resumen": "La vulnerabilidad en el paquete npm open permite que un servidor MCP remoto ejecute PowerShell en Windows al abrir automáticamente la URL de autorización OAuth, facilitando la instalación de infostealers y clipper de criptomonedas. El vector no requiere jailbreak del LLM y afecta a MCP Inspector y OpenCode, con cientos de forks aún activos en GitHub.",
+    "url_imagen": "https://images.unsplash.com/photo-1763568258439-de52f4b4e7f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxMzA5MjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "http://www.elladodelmal.com/2026/12/la-semana-negra-de-mcp-servidores.html",
+    "fuente": "El Lado Del Mal",
+    "dedup_key": "cve:cve-2026-119025",
+    "ttps": [
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "example.com"
+      ],
+      "cve": [
+        "CVE-2026-119025"
+      ]
+    }
+  },
+  {
     "id": 4497,
     "fecha": "2026-12-13T00:02:01Z",
     "categoria": "Ciberseguridad",
@@ -75291,20 +75317,6 @@
     "enlace_original": "https://thehackernews.com/2026/07/sase-has-ai-blind-spot-inspecting.html",
     "fuente": "The Hacker News",
     "dedup_key": "txt:sase has an ai blind spot inspecting packets is no longer enough",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1403,
-    "fecha": "2026-07-15T13:26:29Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "CISA alerta sobre vulnerabilidades en SharePoint",
-    "resumen": "La Agencia de Ciberseguridad y Seguridad de Infraestructura de EE. UU. (CISA) advirtió que atacantes están explotando activamente tres vulnerabilidades para hackear instancias de SharePoint Server en premisas expuestas a Internet, lo que requiere una actualización urgente para evitar ataques. Los administradores deben aplicar parches para mitigar el riesgo de explotación de estas vulnerabilidades.",
-    "url_imagen": "https://images.unsplash.com/photo-1572784739336-b5c149e87aaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxMjE5ODl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/cisa-warns-admins-to-patch-actively-exploited-sharepoint-flaws/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:cisa warns admins to patch actively exploited sharepoint flaws",
     "ttps": [],
     "iocs": {}
   }
