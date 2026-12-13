@@ -1,5 +1,44 @@
 [
   {
+    "id": 4507,
+    "fecha": "2026-12-13T21:02:09Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-130877 permite escalada de privilegios en external-secrets-operator con CVSS 9.9",
+    "resumen": "La vulnerabilidad permite a un usuario autenticado con permisos de gestión de secretos reconfigurar el proveedor para que el controlador envíe su token de cuenta de servicio interno a un destino controlado por el atacante, facilitando la toma total del clúster. Impacta la confidencialidad e integridad de los datos en entornos Kubernetes.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644808226-a5b2e691fc51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxOTU3Mjl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-130877",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1550.002",
+        "name": "Pass the Hash"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1552.001",
+        "name": "Credentials In Files"
+      },
+      {
+        "id": "T1548.003",
+        "name": "Sudo and Sudo Caching"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-130877"
+      ]
+    }
+  },
+  {
     "id": 4506,
     "fecha": "2026-12-13T18:01:24Z",
     "categoria": "Ciberseguridad",
@@ -75335,34 +75374,6 @@
     "iocs": {
       "cve": [
         "CVE-2016-9840"
-      ]
-    }
-  },
-  {
-    "id": 1415,
-    "fecha": "2026-07-15T21:55:21Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "China lanza superclúster de IA",
-    "resumen": "China ha lanzado el Dawning 8000, un superclúster de inteligencia artificial que integra 100.000 tarjetas de cálculo desarrolladas en el país, con el desafío de lograr que trabajen juntos de manera eficiente y superar los retos de escalabilidad y complejidad. El proyecto busca reducir la dependencia de tecnologías extranjeras y fortalecer la capacidad nacional en computación de alto rendimiento.",
-    "url_imagen": "https://images.unsplash.com/photo-1718241905462-56e7b9f722f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxNTI1MjF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/robotica-e-ia/china-acaba-reunir-100-000-aceleradores-nacionales-supercluster-desafio-trabajen-juntos-eficiencia",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:china acaba de reunir 100 000 aceleradores nacionales en un superclúster el desafío ahora es que trabajen juntos con eficiencia",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "docs.nvidia.com",
-        "platform.instagram.com",
-        "www.chinadaily.com.cn",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://docs.nvidia.com/multi-node-nvlink-systems/multi-node-tuning-guide/nccl.html",
-        "https://i.blogs.es/1e9bf8/supercluster-chino-2/1024_2000.jpeg",
-        "https://i.blogs.es/c518fb/magnific_pon-el-logo-de-meta-en-la_bmmtf85oqr/375_142.jpeg",
-        "https://public-inspection.federalregister.gov/2019-13245.pdf?1561121121=",
-        "https://www.chinadaily.com.cn/a/202607/10/WS6a508b1da310986e2b4649a7.html"
       ]
     }
   }
