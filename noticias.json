@@ -1,5 +1,61 @@
 [
   {
+    "id": 4504,
+    "fecha": "2026-12-13T15:01:31Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-150710 permite lectura fuera de límites en Ville Helin WLA DX 10.7",
+    "resumen": "La función obtain_source_file_names del parser de objetos en wlalink/analyze.c permite un out-of-bounds read local, con exploit disponible públicamente; se recomienda actualizar a la versión 10.8.",
+    "url_imagen": "https://images.unsplash.com/photo-1650303923845-fea02ee7a52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxNzQwOTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/514114",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-150710",
+    "ttps": [],
+    "iocs": {
+      "sha1": [
+        "dcaec7bdd72994e773c5f451ee446df197138130"
+      ],
+      "cve": [
+        "CVE-2026-150710"
+      ]
+    }
+  },
+  {
+    "id": 4503,
+    "fecha": "2026-12-13T15:01:24Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Aumento de explotaciones de NemesIIS apunta a robar claves ASP.NET en miles de ataques",
+    "resumen": "La vulnerabilidad crítica en Microsoft IIS está siendo utilizada en varios miles de incidentes, permitiendo a los atacantes extraer claves de configuración ASP.NET y evadir mitigaciones de parcheo tradicionales.",
+    "url_imagen": "https://images.unsplash.com/photo-1698086032723-77b19d2ce2f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxNzQwODV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:nemesiis exploitation surges as attackers hunt for asp net keys",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      },
+      {
+        "id": "T1552.001",
+        "name": "Credentials In Files"
+      },
+      {
+        "id": "T1562.001",
+        "name": "Disable or Modify Tools"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "asp.net"
+      ]
+    }
+  },
+  {
     "id": 4502,
     "fecha": "2026-12-13T12:02:01Z",
     "categoria": "Ciberseguridad",
@@ -75273,49 +75329,6 @@
     "enlace_original": "https://cybersecuritynews.es/la-ia-tambien-tiene-su-propia-app-store-y-los-ciberdelincuentes-ya-estan-dentro/",
     "fuente": "CyberSecurity News",
     "dedup_key": "txt:la ia también tiene su propia app store y los ciberdelincuentes ya están dentro",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1410,
-    "fecha": "2026-07-15T19:04:29Z",
-    "categoria": "IA",
-    "severidad": "ALTA",
-    "titulo": "Centros de datos: pocos empleos",
-    "resumen": "Los centros de datos consumen mucha electricidad, contaminan el aire y el agua, y generan pocos empleos estables a pesar de las promesas de creación de empleo. En Cedar Rapids, Iowa, dos proyectos de centros de datos de QTS y Google van a generar solo 61 puestos de trabajo permanentes a cambio de incentivos de más de 580 millones de dólares en impuestos y tasas municipales.",
-    "url_imagen": "https://images.unsplash.com/photo-1739054730060-2cfb438ed96a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxNDIyNjl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/empresas-y-economia/argumento-creacion-empleo-ha-sido-gran-baza-para-levantar-centros-datos-estaria-bien-fuera-cierto",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:el argumento de la creación de empleo ha sido la gran baza para levantar centros de datos estaría bien si fuera cierto",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "futurism.com",
-        "platform.instagram.com",
-        "publications.turnerandtownsend.com",
-        "www.economicdevelopmentcr.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://futurism.com/future-society/data-center-economics-job-labor-construction-ai",
-        "https://i.blogs.es/cc3a0b/magnific_genial-ahora-quiero-que-s_onsp0eiynm/1024_2000.jpeg",
-        "https://i.blogs.es/f615ae/centros-de-datos-parque/375_142.png",
-        "https://publications.turnerandtownsend.com/global-construction-market-intelligence-2026/",
-        "https://www.economicdevelopmentcr.com/data-centers"
-      ]
-    }
-  },
-  {
-    "id": 1409,
-    "fecha": "2026-07-15T19:04:21Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "TuxBot v3: Botnet IoT con IA",
-    "resumen": "Investigadores de ciberseguridad han descubierto un marco de botnet de Internet de las cosas (IoT) llamado TuxBot v3 Evolution, que muestra signos de haber sido desarrollado con la asistencia de un modelo de lenguaje grande (LLM), aunque con resultados no muy exitosos, incluyendo un aviso de seguridad que el desarrollador ignoró. El vector de ataque implica el uso de código generado por IA para crear botnets IoT, lo que plantea preocupaciones sobre la posible automatización de ataques de ciberseguridad.",
-    "url_imagen": "https://images.unsplash.com/photo-1717501218221-1da14c0f365e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxNDIyNjF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/tuxbot-v3-evolution-shows-signs-of-llm.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:tuxbot v3 evolution shows signs of llm assisted iot botnet development",
     "ttps": [],
     "iocs": {}
   }
