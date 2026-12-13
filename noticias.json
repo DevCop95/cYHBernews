@@ -1,5 +1,40 @@
 [
   {
+    "id": 4501,
+    "fecha": "2026-12-13T09:01:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-150621 en kaybi-gh K7 permite asignación de recursos remota",
+    "resumen": "La falla en la función desconocida del archivo Federation Handler permite a un atacante remoto provocar una asignación indebida de recursos, potencialmente causando denegación de servicio. El exploit está públicamente disponible; la mitigación consiste en actualizar a la versión 1.9.1 con el parche d352adacf0fc22281ea483d726172a02d75a7a8b.",
+    "url_imagen": "https://images.unsplash.com/flagged/photo-1550949078-fbd850f36ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxNTI1MDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/514066",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-150621",
+    "ttps": [],
+    "iocs": {
+      "sha1": [
+        "d352adacf0fc22281ea483d726172a02d75a7a8b"
+      ],
+      "cve": [
+        "CVE-2026-150621"
+      ]
+    }
+  },
+  {
+    "id": 4500,
+    "fecha": "2026-12-13T09:01:36Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Hackers vinculados a China usan señuelos de inundaciones Nepal-Tíbet para campaña de phishing dirigida",
+    "resumen": "El grupo de espionaje cibernético StormBamboo ha lanzado una campaña de spear-phishing que explota la cobertura mediática de las inundaciones de agosto 2026 en Nepal-Tíbet, distribuyendo el payload Sliver para establecer acceso persistente en más de 200 objetivos tibetanos.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064642578-7faacdc6336e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxNTI0OTd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:china linked hackers use nepal tibet flood lures in sliver phishing campaign targeting over 200",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4499,
     "fecha": "2026-12-13T06:01:32Z",
     "categoria": "Ciberseguridad",
@@ -75273,55 +75308,6 @@
     "fuente": "Bleeping Computer",
     "dedup_key": "txt:google gemini cli abused as a hacking agent malware botnet operator",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1407,
-    "fecha": "2026-07-15T16:16:34Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidad en Claude",
-    "resumen": "Se ha descubierto una falla en Claude que permite enviar automáticamente prompts maliciosos a agentes de IA, lo que, combinado con la vulnerabilidad \"PromptFiction\", podría haber permitido un ataque de extremo a extremo en un sistema objetivo. La vulnerabilidad \"PromptFiction\" ya ha sido corregida.",
-    "url_imagen": "https://images.unsplash.com/photo-1782330298761-3e41cd894295?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxMzIxOTV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/claude-flaw-malicious-prompts-ai-agents",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:claude flaw automatically sends malicious prompts to ai agents",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1405,
-    "fecha": "2026-07-15T13:26:40Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Exploit de cursor de 2 clics",
-    "resumen": "Un exploit de cursor de 2 clics permite a actores maliciosos acceder a entornos de desarrollo y robar secretos y código fuente, aprovechando vulnerabilidades simples y conocidas. El ataque puede ser iniciado a través de técnicas de phishing o explotación de vulnerabilidades en el navegador, permitiendo a los atacantes tomar el control del entorno de desarrollo.",
-    "url_imagen": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxMjIwMDB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/application-security/2-click-cursor-exploit-dev-environment-takeover",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:2 click cursor exploit enables dev environment takeover",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1189",
-        "name": "Forced Authentication"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
     "iocs": {}
   }
 ]
