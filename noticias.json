@@ -1,5 +1,101 @@
 [
   {
+    "id": 4517,
+    "fecha": "2026-12-14T12:01:43Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Anthropic asegura que ninguno de sus modelos actuales representa un riesgo excesivo para su despliegue comercial",
+    "resumen": "El CEO Dario Amodei confirmó en 60 Minutes que la compañía no retiene modelos por considerarlos peligrosos, pero mantiene una triple revisión de seguridad antes de cualquier lanzamiento, enfocándose en evitar usos como generación de armas biológicas o hacking. La declaración llega en medio de crecientes alertas sobre ciberataques impulsados por IA y vulnerabilidades criptográficas.",
+    "url_imagen": "https://images.unsplash.com/photo-1666597107756-ef489e9f1f09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNDk3MDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/robotica-e-ia/dario-amodei-ceo-anthropic-confirma-que-ninguno-sus-modelos-presenta-riesgo-excesivo-como-para-no-lanzarlo-al-mercado",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:dario amodei ceo de anthropic confirma que ninguno de sus modelos presenta un riesgo excesivo como para no lanzarlo al mercado",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4516,
+    "fecha": "2026-12-14T12:01:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Reino Unido culpa al FSB ruso de ciberataque contra el sector energético y sanciona a la unidad de espionaje",
+    "resumen": "El gobierno británico atribuye a la rama de inteligencia del FSB la intrusión en infraestructuras energéticas ocurrida en junio, señalando uso de malware dirigido y exfiltración de credenciales, y ha impuesto sanciones a la entidad responsable.",
+    "url_imagen": "https://images.unsplash.com/photo-1785670831344-ede74ce198f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNDk3MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+    "fuente": "The Record",
+    "dedup_key": "txt:uk blames russia s fsb for cyberattack on energy sector sanctions spy unit",
+    "ttps": [
+      {
+        "id": "T1003",
+        "name": "OS Credential Dumping"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4515,
+    "fecha": "2026-12-14T12:01:37Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Malware oculto en instaladores y actualizaciones de Mailbird Next permite acceso remoto a Windows",
+    "resumen": "Investigaciones revelan que versiones oficiales del instalador 4.38.2 y actualizaciones in-app de Mailbird Next fueron comprometidas con payload que abre una puerta trasera para control remoto; la empresa no ha confirmado explotación activa pero el vector de infección es la distribución legítima del cliente de correo.",
+    "url_imagen": "https://images.unsplash.com/photo-1564551713171-b1a90c34daa5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNDk2OTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:malware found in official mailbird email client installers and in app updates for windows",
+    "ttps": [
+      {
+        "id": "T1195.001",
+        "name": "Compromise Software Dependencies and Development Tools"
+      },
+      {
+        "id": "T1219",
+        "name": "Remote Access Tools"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4514,
+    "fecha": "2026-12-14T12:01:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Críticas vulnerabilidades CVE-2026-141122 y CVE-2026-141123 permiten RCE y escalada a root en NetScaler Console de Citrix",
+    "resumen": "Dos CVE críticos en NetScaler Console y su agente permiten ejecución remota de código, denegación de servicio y elevación de privilegios a root mediante acceso a la IP del appliance; se requiere parchear a la versión 14.1-74.36 o superior.",
+    "url_imagen": "https://images.unsplash.com/photo-1624718666169-674e3779c524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNDk2OTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-netscaler-console-de-citrix",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-141122,cve-2026-141123",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1547.001",
+        "name": "Registry Run Keys / Startup Folder"
+      },
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-141122",
+        "CVE-2026-141123"
+      ]
+    }
+  },
+  {
     "id": 4513,
     "fecha": "2026-12-14T09:01:46Z",
     "categoria": "Ciberseguridad",
@@ -75255,86 +75351,5 @@
         "CVE-2024-23681"
       ]
     }
-  },
-  {
-    "id": 1425,
-    "fecha": "2026-07-16T13:40:25Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware TELEPUZ ataca",
-    "resumen": "Se ha detectado un nuevo malware modular llamado TELEPUZ que se propaga a través de sitios web infectados con engaños de ClickFix desde finales de abril de 2026, permitiendo a los atacantes robar datos y ejecutar comandos en los sistemas infectados. El malware es ligero y modular, con un número limitado de dominios de comando y control (C2) actualmente, pero con un potencial de expansión.",
-    "url_imagen": "https://images.unsplash.com/photo-1660644807802-497b674c6ac2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyMDkyMjV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/new-telepuz-malware-spreads-via.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:new telepuz malware spreads via clickfix to steal data and run commands",
-    "ttps": [
-      {
-        "id": "T1189",
-        "name": "Drive-by Compromise"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1046",
-        "name": "Network Service Discovery"
-      },
-      {
-        "id": "T1021",
-        "name": "Remote Services"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1424,
-    "fecha": "2026-07-16T13:40:18Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Miembros de Scattered Spider condenados",
-    "resumen": "Dos miembros destacados del colectivo cibercriminal Scattered Spider fueron condenados a cinco años y seis meses de prisión por el hackeo de Transport for London (TfL) en 2024, lo que pone de relieve la efectividad de las acciones legales contra el cibercrimen. El ataque afectó la infraestructura de TfL, demostrando la importancia de la ciberseguridad en el sector de transporte.",
-    "url_imagen": "https://images.unsplash.com/photo-1596457233038-45a990575b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyMDkyMjB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/scattered-spider-members-behind-transport-for-london-hack-get-five-years-in-prison/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:scattered spider members behind tfl hack get five years in prison",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1423,
-    "fecha": "2026-07-16T10:54:54Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad zlib CVE-2016-9842",
-    "resumen": "La función inflateMark en zlib 1.2.8 presenta una vulnerabilidad (CVE-2016-9842) con una puntuación CVSS de 8.8, permitiendo a los atacantes un impacto no especificado a través de cambios a la izquierda de enteros negativos, afectando productos como Debian Linux, OpenSUSE y zlib. Los vectores de ataque pueden implicar explotación de esta debilidad en entornos que utilizan zlib.",
-    "url_imagen": "https://images.unsplash.com/photo-1719255417989-b6858e87359e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxOTkyOTR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2016-9842",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2016-9842",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2016-9842"
-      ]
-    }
-  },
-  {
-    "id": 1422,
-    "fecha": "2026-07-16T10:54:47Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "IA detecta vulnerabilidades",
-    "resumen": "La inteligencia artificial (IA) está revolucionando la seguridad ofensiva al detectar vulnerabilidades y generar payloads, pero la verificación humana sigue siendo crucial para probar y validar los hallazgos. Las herramientas asistidas por IA pueden analizar código, resumir superficies de ataque y ejecutar flujos de trabajo de prueba de manera rápida y eficiente.",
-    "url_imagen": "https://images.unsplash.com/photo-1717501217963-67e30c290e6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxOTkyODd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/ai-can-find-bugs-but-human-knowledge.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:ai can find bugs but human knowledge still proves them",
-    "ttps": [],
-    "iocs": {}
   }
 ]
