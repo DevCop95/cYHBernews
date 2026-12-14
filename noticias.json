@@ -1,5 +1,107 @@
 [
   {
+    "id": 4521,
+    "fecha": "2026-12-14T15:01:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-142383 permite bypass de autenticación y ejecución remota en FortiWeb 7.2-13 y 8.0-5",
+    "resumen": "Vulnerabilidad de path traversal en FortiWeb (versiones 7.2.12-7.2.13, 7.4.10-7.4.13, 7.6.5-7.6.9, 8.0.2-8.0.5) permite a un atacante no autenticado evadir la autenticación y ejecutar peticiones con privilegios de administrador, con CVSS 9.8.",
+    "url_imagen": "https://images.unsplash.com/photo-1583695477819-357b45d15825?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNjA1MDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-142383",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-142383"
+      ]
+    }
+  },
+  {
+    "id": 4520,
+    "fecha": "2026-12-14T15:01:37Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Kryptos Logic suministró zero-days a Predator spyware usado en ataques a móviles desde 2021",
+    "resumen": "La empresa estadounidense Kryptos Logic proporcionó exploits de vulnerabilidades no divulgadas que alimentaron el spyware Predator de Intellexa, comprometiendo dispositivos móviles en campañas de espionaje entre 2021 y 2024; cesó su colaboración tras sanciones del Departamento del Tesoro de EE. UU.",
+    "url_imagen": "https://images.unsplash.com/photo-1590065707046-4fde65275b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNjA0OTd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:researchers identify kryptos logic as supplier of zero days used in predator spyware attacks",
+    "ttps": [
+      {
+        "id": "T1195.002",
+        "name": "Compromise Software Supply Chain"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4519,
+    "fecha": "2026-12-14T15:01:35Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Vulnerabilidad SoftSeal en Microsoft 365 permite spoofing de más de 100 marcas en campañas de phishing masivo",
+    "resumen": "Un defecto en la autenticación de Microsoft 365, identificado como SoftSeal, fue explotado para enviar más de 10 millones de correos de phishing que superaron los controles de SPF/DKIM/DMARC, facilitando la suplantación de identidad de cientos de marcas. El vector de ataque se basa en la manipulación de los encabezados de remitente, comprometiendo la confianza en la infraestructura de correo empresarial.",
+    "url_imagen": "https://images.unsplash.com/photo-1596457233038-45a990575b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNjA0OTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:microsoft 365 flaw let hackers spoof 100 brands in phishing emails",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4518,
+    "fecha": "2026-12-14T15:01:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Sage CRM expone 13 vulnerabilidades críticas en Apache Tomcat 9/10",
+    "resumen": "Sage CRM integra Apache Tomcat 9.0.x y 10.1.x vulnerables a 13 CVE, entre ellos CVE-2026-133325 y CVE-2026-118028, que permiten acceso no autorizado al clúster, manipulación de datos y denegación de servicio. La mitigación requiere actualizar a Tomcat 9.0.125 o 10.1.63 y reemplazar EncryptInterceptor por TLS 1.2.",
+    "url_imagen": "https://images.unsplash.com/photo-1694954960354-f671619ea37d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNjA0OTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-sage-crm",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:multiples vulnerabilidades en sage crm",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1562.001",
+        "name": "Disable or Modify Tools"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-116561",
+        "CVE-2026-118028",
+        "CVE-2026-133325",
+        "CVE-2026-95517"
+      ]
+    }
+  },
+  {
     "id": 4517,
     "fecha": "2026-12-14T12:01:43Z",
     "categoria": "IA",
@@ -75243,113 +75345,5 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 1430,
-    "fecha": "2026-07-16T19:02:58Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Netflix Lemur",
-    "resumen": "Se ha identificado una vulnerabilidad (CVE-2023-30797) con un puntaje CVSS de 7.5 en Netflix Lemur, que genera credenciales predeterminadas con valores insuficientemente aleatorios, permitiendo a un atacante adivinar las credenciales y acceder a recursos gestionados por Lemur. La versión afectada es anterior a 1.3.2.",
-    "url_imagen": "https://images.unsplash.com/photo-1630332458162-acc073374da7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyMjg1Nzh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2023-30797",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2023-30797",
-    "ttps": [
-      {
-        "id": "T1110",
-        "name": "Brute Force"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1555",
-        "name": "Credentials from Password Stores"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2023-30797"
-      ]
-    }
-  },
-  {
-    "id": 1428,
-    "fecha": "2026-07-16T16:14:07Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Privacidad en la Era de la IA",
-    "resumen": "Se argumenta que dar control a las personas sobre sus datos personales no es efectivo para regular la privacidad en la era de la IA, y en su lugar, se deben implementar medidas como minimización de datos, deberes fiduciarios y responsabilidad por diseño tecnológico negligente o imprudente. Esto permitiría una regulación más efectiva de la privacidad en un entorno donde la IA y el procesamiento de datos son cada vez más comunes.",
-    "url_imagen": "https://images.unsplash.com/photo-1591696331111-ef9586a5b17a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyMTg0NDd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/07/protecting-privacy-in-an-ai-era.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:protecting privacy in an ai era",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "papers.ssrn.com",
-        "www.wsj.com"
-      ],
-      "url": [
-        "https://archive.is/gEhP5",
-        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6985419",
-        "https://www.wsj.com/tech/cybersecurity/ai-privacy-laws-data-26d9769f"
-      ]
-    }
-  },
-  {
-    "id": 1427,
-    "fecha": "2026-07-16T16:13:59Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Agentes AI rompen protocolos",
-    "resumen": "Los flujos de trabajo de seguridad tradicionales, diseñados para entornos que cambiaban a velocidad humana, ya no son efectivos frente a los agentes de inteligencia artificial (AI), que requieren una nueva aproximación basada en una fundación de identidad en vivo y flexibilidad para crear flujos de trabajo personalizados. Esto implica una revisión de los protocolos de seguridad para adaptarse a la velocidad y complejidad de los entornos impulsados por AI.",
-    "url_imagen": "https://images.unsplash.com/photo-1717501217912-933d2792d493?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyMTg0NDB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/ai-agents-broke-the-security-playbook-heres-what-replaces-it/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:ai agents broke the security playbook here s what replaces it",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1426,
-    "fecha": "2026-07-16T13:40:33Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Artemis Java",
-    "resumen": "La versión de Artemis Java Test Sandbox anterior a 1.11.2 presenta una vulnerabilidad de escape de sandbox (CVE-2024-23681) con un CVSS Score de 8.2, permitiendo a un atacante ejecutar código Java arbitrario al cargar librerías no de confianza mediante System.load o System.loadLibrary. Esto puede ser explotado para ejecutar código malicioso en sistemas que ejecutan el código supuestamente aislado.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064643392-8dd713152ae9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyMDkyMzN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2024-23681",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2024-23681",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1055",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2024-23681"
-      ]
-    }
   }
 ]
