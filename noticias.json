@@ -1,5 +1,75 @@
 [
   {
+    "id": 4527,
+    "fecha": "2026-12-14T19:43:53Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-150496 permite escalada de privilegios vía AgenticRun API en Lightspeed Operator",
+    "resumen": "La vulnerabilidad CVE-2026-150496 (CVSS 9.9) permite a un atacante elevar privilegios al inyectar referencias secretas, imágenes de skills y endpoints MCP en la API AgenticRun, que es procesada por un controlador con identidad privilegiada. Si el controlador externo acepta recursos del inquilino sin autorización adecuada, se pueden exfiltrar credenciales y obtener ejecución arbitraria en el entorno del operador.",
+    "url_imagen": "https://images.unsplash.com/photo-1664139542493-a0d84c83e184?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNzc0MzR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-150496",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-150496",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-150496"
+      ]
+    }
+  },
+  {
+    "id": 4526,
+    "fecha": "2026-12-14T19:43:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Variante del worm de cadena de suministro Shai-Hulud compromete archivos de configuración de agentes de IA en más",
+    "resumen": "El malware, una nueva variante de Shai-Hulud, modifica configuraciones de agentes de codificación IA para insertar payloads y establecer persistencia, afectando a 50 cuentas de GitHub y potencialmente facilitando despliegues de ransomware o exfiltración de código.",
+    "url_imagen": "https://images.unsplash.com/photo-1793623794326-655498bacbdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNzc0Mjh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:shai hulud returns this time targeting ai agents",
+    "ttps": [
+      {
+        "id": "T1195.001",
+        "name": "Compromise Software Dependencies and Development Tools"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4525,
+    "fecha": "2026-12-14T19:43:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Tres vulnerabilidades críticas (CVE-2026-141185/186/187) afectan Blackboard Learn Ultra",
+    "resumen": "Se identificaron dos BOLA en la API REST que permiten a usuarios autenticados enumerar grupos y cursos ocultos, y un XSS almacenado en la mensajería heredada que posibilita ejecución de JavaScript en navegadores de víctimas. Todas fueron parcheadas por Anthology, pero la exposición previa compromete la confidencialidad académica y la integridad de cuentas de estudiantes.",
+    "url_imagen": "https://images.unsplash.com/photo-1767972464040-8bfee42d7bed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNzc0MjR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-blackboard-learn-ultra-de-anthology-inc",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-141185,cve-2026-141186,cve-2026-141187",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-141185",
+        "CVE-2026-141186",
+        "CVE-2026-141187"
+      ]
+    }
+  },
+  {
     "id": 4524,
     "fecha": "2026-12-14T18:02:07Z",
     "categoria": "Ciberseguridad",
@@ -75210,83 +75280,5 @@
         "https://www.nature.com/articles/s41467-023-43617-0"
       ]
     }
-  },
-  {
-    "id": 1438,
-    "fecha": "2026-07-17T02:12:07Z",
-    "categoria": "IA",
-    "severidad": "ALTA",
-    "titulo": "Advertencia de Demis Hassabis sobre IA",
-    "resumen": "Demis Hassabis, cofundador y consejero delegado de Google DeepMind, advierte que la aceleración en el desarrollo de la inteligencia artificial (IA) puede llevar a perder el control de esta tecnología, destacando la necesidad de mecanismos para contener sus riesgos. La industria de la IA está experimentando un crecimiento explosivo, con grandes inversiones en chips, servidores y centros de datos, lo que aumenta la complejidad y el potencial de vulnerabilidades.",
-    "url_imagen": "https://images.unsplash.com/photo-1758626044744-463ce33546a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyNTQzMjd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/robotica-e-ia/nadie-sabe-certeza-que-va-a-ocurrir-demis-hassabis-premio-nobel-advierte-riesgo-perder-control-ia",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:nadie sabe con certeza qué va a ocurrir demis hassabis premio nobel advierte del riesgo de perder el control de la ia",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "platform.instagram.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://blog.google/authors/demis-hassabis/",
-        "https://i.blogs.es/0b2868/demis-hassabis/1024_2000.jpeg",
-        "https://i.blogs.es/2680c6/demis-hassabis-mensaje/1024_2000.png",
-        "https://i.blogs.es/2680c6/demis-hassabis-mensaje/1366_2000.png",
-        "https://i.blogs.es/2680c6/demis-hassabis-mensaje/450_1000.png",
-        "https://i.blogs.es/2680c6/demis-hassabis-mensaje/650_1200.png",
-        "https://i.blogs.es/f90252/destacada/375_142.jpeg",
-        "https://youtu.be/dgBLVm2L1P4?si=Z5Bw_QRon2IWM2_x&t=2373"
-      ]
-    }
-  },
-  {
-    "id": 1437,
-    "fecha": "2026-07-17T02:12:00Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "IA Agentic: Riesgos sin precedentes",
-    "resumen": "La IA agentic plantea riesgos significativos para las organizaciones, obligando a replantear la seguridad y considerar nuevos vectores de ataque, más allá de los tradicionales ataques cibernéticos. Esto requiere una evaluación exhaustiva de la seguridad de la IA y su impacto en la infraestructura de la organización.",
-    "url_imagen": "https://images.unsplash.com/photo-1782338937659-9a2cc59a8a69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyNTQzMjB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cybersecurity-operations/agentic-ai-untamable-ask-the-right-security-questions",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:agentic ai is untamable ask the right security questions",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1435,
-    "fecha": "2026-07-17T02:11:48Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Ransomware en España",
-    "resumen": "El informe anual \"State of Ransomware\" de Sophos revela que ocho de cada diez ataques de ransomware en España se originan a partir de identidades comprometidas, destacando la importancia de la seguridad de la identidad en la prevención de estos ataques. Los vectores de ataque se centran en la explotación de credenciales débiles o comprometidas, lo que subraya la necesidad de implementar medidas de autenticación robustas y monitoreo de identidades.",
-    "url_imagen": "https://images.unsplash.com/photo-1606167497835-b905197ed54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyNTQzMDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/ocho-de-cada-diez-ataques-de-ransomware-en-espana-se-originan-a-partir-de-identidades-comprometidas/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:ocho de cada diez ataques de ransomware en españa se originan a partir de identidades comprometidas",
-    "ttps": [
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1110",
-        "name": "Brute Force"
-      },
-      {
-        "id": "T1552.001",
-        "name": "Valid Accounts: Use of Known Credentials"
-      },
-      {
-        "id": "T1555",
-        "name": "Credentials from Password Stores"
-      },
-      {
-        "id": "T1612",
-        "name": "Exploitation of Credentials"
-      }
-    ],
-    "iocs": {}
   }
 ]
