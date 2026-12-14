@@ -1,5 +1,57 @@
 [
   {
+    "id": 4524,
+    "fecha": "2026-12-14T18:02:07Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "La Ley STOP CSAM obliga a empresas a escanear archivos cifrados bajo riesgo de demandas",
+    "resumen": "El proyecto de ley, adjunto al paquete de defensa del Congreso, permite a víctimas de abuso sexual infantil demandar a plataformas por negligencia, lo que podría forzar a los proveedores a implementar inspección de tráfico cifrado, comprometiendo la confidencialidad de los datos.",
+    "url_imagen": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNzEzMjd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+    "fuente": "Wired Security",
+    "dedup_key": "txt:a child safety bill would make using encryption a liability for companies",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4523,
+    "fecha": "2026-12-14T18:02:05Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Operación internacional desmantela la banda de ransomware Akira tras tres años de actividad",
+    "resumen": "La coordinación de agencias de varios países culminó en la captura de los líderes y la interrupción de la infraestructura de Akira, responsable de cientos de incidentes de ransomware desde 2023, reduciendo significativamente la amenaza para organizaciones globales.",
+    "url_imagen": "https://images.unsplash.com/photo-1650765815273-da496048137b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNzEzMjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/akira-ransomware-takedown",
+    "fuente": "The Record",
+    "dedup_key": "txt:international law enforcement maneuver takes down akira ransomware gang",
+    "ttps": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4522,
+    "fecha": "2026-12-14T18:02:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Operación internacional desmantela red Akira ransomware y confisca más de €3 M en cripto y efectivo",
+    "resumen": "La acción coordinada de agencias policiales derribó más de 300 servidores y dominios vinculados a la familia Akira, arrestó a un sospechoso en Rumanía y recuperó fondos, reduciendo la capacidad operativa del grupo.",
+    "url_imagen": "https://images.unsplash.com/photo-1592609930961-219235eded71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyNzEzMjJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:akira ransomware disrupted in global takedown of 300 servers domains",
+    "ttps": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4521,
     "fecha": "2026-12-14T15:01:43Z",
     "categoria": "Ciberseguridad",
@@ -75233,115 +75285,6 @@
       {
         "id": "T1612",
         "name": "Exploitation of Credentials"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1434,
-    "fecha": "2026-07-16T22:00:21Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad DoS en Starlette",
-    "resumen": "Se ha identificado la vulnerabilidad CVE-2023-30798 con un score CVSS de 7.5, que permite a un atacante remoto y no autenticado causar un denial of service (DoS) en el servicio HTTP de Starlette, un framework de Python, debido al uso de MultipartParser antes de la versión 0.25.0. Esto puede resultar en un consumo excesivo de memoria y la interrupción del servicio.",
-    "url_imagen": "https://images.unsplash.com/photo-1666875758414-bdc6c0d6f64e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyMzkyMjF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2023-30798",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2023-30798",
-    "ttps": [
-      {
-        "id": "T1498",
-        "name": "Network Denial of Service"
-      },
-      {
-        "id": "T1498.001",
-        "name": "TCP Flood"
-      },
-      {
-        "id": "T1498.002",
-        "name": "UDP Flood"
-      },
-      {
-        "id": "T1498.003",
-        "name": "HTTP Flood"
-      },
-      {
-        "id": "T1498.004",
-        "name": "DNS Flood"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2023-30798"
-      ]
-    }
-  },
-  {
-    "id": 1433,
-    "fecha": "2026-07-16T22:00:12Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Phishing evita filtros AI",
-    "resumen": "Más de 1 millón de correos electrónicos utilizan texto oculto para engañar a los filtros de seguridad de inteligencia artificial (IA) y modelos de lenguaje (LLMs), permitiendo que ataques de phishing lleguen a los buzones de correo. Esto aprovecha la debilidad de la IA en la detección de \"text salting\", una técnica que incluye texto no visible para evitar la detección.",
-    "url_imagen": "https://images.unsplash.com/photo-1763568258533-d0597f86ce62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyMzkyMTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/threat-intelligence/1m-emails-hidden-text-dupe-ai-security-filters",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:1m emails use hidden text to dupe ai security filters",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1497",
-        "name": "Virtualization/Sandbox Evasion (no se menciona explícitamente, pero se puede inferir que se trata de evasión de detección)"
-      },
-      {
-        "id": "T1497.001",
-        "name": "Sandbox Evasion (no se menciona explícitamente, pero se puede inferir que se trata de evasión de detección en sandbox)"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1431,
-    "fecha": "2026-07-16T21:59:58Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Suplantación de IDs OAuth evita detección",
-    "resumen": "La empresa de ciberseguridad Proofpoint ha detectado una técnica de evasión que utiliza la suplantación de identificadores de cliente de OAuth para eludir los mecanismos de detección de Microsoft Entra, lo que representa un desafío para los sistemas de seguridad tradicionales. Esta técnica permite a los atacantes realizar campañas a gran escala contra Microsoft Entra, producto diseñado para gestionar identidades y accesos en la nube.",
-    "url_imagen": "https://images.unsplash.com/photo-1562957103-b3a2f95fceaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyMzkxOTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/la-suplantacion-de-ids-de-cliente-oauth-desafia-los-sistemas-de-deteccion-de-microsoft-entra/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:la suplantación de ids de cliente oauth desafía los sistemas de detección de microsoft entra",
-    "ttps": [
-      {
-        "id": "T1556",
-        "name": "Session Hijacking"
-      },
-      {
-        "id": "T1556.003",
-        "name": "OAuth Access Token Manipulation"
-      },
-      {
-        "id": "T1497",
-        "name": "Virtualization/Sandbox Evasion"
-      },
-      {
-        "id": "T1586",
-        "name": "Modify Authentication Process"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
       }
     ],
     "iocs": {}
