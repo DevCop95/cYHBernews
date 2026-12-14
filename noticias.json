@@ -1,5 +1,32 @@
 [
   {
+    "id": 4508,
+    "fecha": "2026-12-14T00:01:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "ExifTool 13.20-13.67 permite ejecución remota de Perl vía JSON en metadatos de imágenes",
+    "resumen": "La vulnerabilidad CVE-2026-151084 permite a un atacante inyectar código Perl en objetos JSON incrustados en EXIF, ejecutándose al copiar o leer etiquetas con la opción Struct. Afecta a todas las versiones de Image::ExifTool entre 13.20 y 13.67, exponiendo sistemas que procesan imágenes sin sanitizar.",
+    "url_imagen": "https://images.unsplash.com/photo-1633242817503-60e9390aee53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyMDY0OTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/514214",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-151084",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-151084"
+      ]
+    }
+  },
+  {
     "id": 4507,
     "fecha": "2026-12-13T21:02:09Z",
     "categoria": "Ciberseguridad",
@@ -75356,24 +75383,6 @@
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvJyiSKr4FFIDZUFzpSPDVYoDHbqIPJU3AFh9QXf-yOw5lWx5qO99Nzy3qhEc_oNW15NSiIXB4BsFkwVI-FFooaGKV3zEdgJOpd4jJHf_u4MyCqmH2C3ovUN_xjpAEV_qB8LHA/s640/0xWordMPI.jpg",
         "https://elladodelmal.com",
         "https://www.0xWord.com"
-      ]
-    }
-  },
-  {
-    "id": 1416,
-    "fecha": "2026-07-16T02:09:03Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en zlib 1.2.8",
-    "resumen": "La vulnerabilidad CVE-2016-9840, con una puntuación CVSS de 8.8, afecta a la biblioteca zlib 1.2.8, permitiendo a los atacantes aprovechar una aritmética de puntero incorrecta en el archivo Inftrees.c, lo que podría tener un impacto no especificado en productos que la utilizan, como opensuse y boost. El vector de ataque depende del contexto y podría ser explotado por atacantes que buscan aprovechar debilidades en la biblioteca.",
-    "url_imagen": "https://images.unsplash.com/photo-1598281944140-e3673d72513c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxNjc3NDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2016-9840",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2016-9840",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2016-9840"
       ]
     }
   }
