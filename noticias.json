@@ -1,5 +1,88 @@
 [
   {
+    "id": 4513,
+    "fecha": "2026-12-14T09:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2025-8387 permite carga arbitraria de archivos en plugin Zombify de WordPress",
+    "resumen": "Vulnerabilidad crítica (CVSS 9.8) en Zombify ≤ 1.7.5 permite a atacantes no autenticados subir archivos maliciosos y potencialmente ejecutar código remoto en el servidor web. La falla radica en la ausencia de validación de tipo de archivo en la función zf_createFileFromChunks.",
+    "url_imagen": "https://images.unsplash.com/photo-1594398985750-3b54ec074a0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyMzg5MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2025-8387",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2025-8387",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2025-8387"
+      ]
+    }
+  },
+  {
+    "id": 4512,
+    "fecha": "2026-12-14T09:01:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Phishing de múltiples etapas con señuelo HTML en <div> para robar credenciales en campaña de bonos de diciembre",
+    "resumen": "Se detectó un correo de phishing que utiliza un archivo HTML adjunto sin binario malicioso, pero con código incrustado en un <div> que despliega un kit de robo de credenciales al abrirse. El vector combina ingeniería social (bono salarial) y ejecución de scripts en el cliente, aumentando la superficie de ataque en entornos corporativos.",
+    "url_imagen": "https://images.unsplash.com/photo-1567641091594-71640a68f847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyMzg5MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://isc.sans.edu/diary/rss/33622",
+    "fuente": "SANS ISC",
+    "dedup_key": "txt:multiple stages phishing with lure stored in an html div mon dec 14th",
+    "ttps": [
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      },
+      {
+        "id": "T1204.002",
+        "name": "Malicious File"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1055",
+        "name": "Process Injection"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4511,
+    "fecha": "2026-12-14T09:01:36Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Cuatro vulnerabilidades críticas y medias (CVE-2026-144899 a CVE-2026-144900) afectan al módulo NACEX de PrestaShop",
+    "resumen": "Se detectaron una exposición de credenciales en logs (CVE-2026-144899), dos inyecciones SQL ciegas (CVE-2026-144897, CVE-2026-144898) y un XSS reflejado (CVE-2026-144900) que permiten a atacantes remotos sin autenticación extraer datos, manipular consultas y ejecutar código en el navegador. El fabricante ha lanzado una actualización que corrige todas las fallas.",
+    "url_imagen": "https://images.unsplash.com/photo-1773245148692-bb4fa68e26fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyMzg4OTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-modulo-de-nacex-para-prestashop",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:multiples vulnerabilidades en el modulo de nacex para prestashop",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1552.001",
+        "name": "Credentials In Files"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-144897",
+        "CVE-2026-144898",
+        "CVE-2026-144899",
+        "CVE-2026-144900"
+      ]
+    }
+  },
+  {
     "id": 4510,
     "fecha": "2026-12-14T03:01:32Z",
     "categoria": "Ciberseguridad",
@@ -75253,106 +75336,5 @@
     "dedup_key": "txt:ai can find bugs but human knowledge still proves them",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1421,
-    "fecha": "2026-07-16T10:54:42Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Hackers rusos trojanizan apps",
-    "resumen": "Un actor de amenaza ruso motivado financieramente, identificado como UAT-11795, está utilizando software trojanizado para robar credenciales y criptomonedas mediante la implementación de una nueva puerta trasera llamada Starland RAT, aprovechando aplicaciones como WebEx y Zoom. El ataque aprovecha la confianza en aplicaciones de videoconferencia para infiltrarse en sistemas y obtener acceso no autorizado.",
-    "url_imagen": "https://images.unsplash.com/photo-1689608172664-837c6675ceba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxOTkyODJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/russian-hackers-trojanize-webex-zoom-apps-to-push-starland-malware/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:russian hackers trojanize webex zoom apps to push starland malware",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1218",
-        "name": "Signed Binary Proxy Execution no se menciona explícitamente, pero se puede inferir que se está utilizando un software trojanizado, lo que se relaciona con T1204."
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials no se menciona explícitamente, pero se puede inferir que se están robando credenciales."
-      },
-      {
-        "id": "T1219",
-        "name": "Remote Access Tools se menciona la implementación de una nueva puerta trasera llamada Starland RAT, lo que se relaciona con esta técnica."
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1420,
-    "fecha": "2026-07-16T10:54:35Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Ransomware \"The Gentlemen\" evoluciona",
-    "resumen": "El grupo de ransomware \"The Gentlemen\" ha expandido sus operaciones mediante el uso de un nuevo backdoor personalizado, lo que les permite facilitar la recopilación de datos y mejorar sus tácticas de ataque, aumentando el riesgo de infecciones de ransomware y brechas de datos. Los vectores de ataque incluyen la explotación de vulnerabilidades y el uso de técnicas de ingeniería social para infiltrarse en sistemas.",
-    "url_imagen": "https://images.unsplash.com/photo-1624969862644-791f3dc98927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxOTkyNzZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/el-grupo-de-ransomware-the-gentlemen-expande-sus-operaciones-con-nuevo-malware/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:el grupo de ransomware the gentlemen expande sus operaciones con nuevo malware",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1219",
-        "name": "Exploitation of Remote Services"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1419,
-    "fecha": "2026-07-16T08:05:13Z",
-    "categoria": "IA",
-    "severidad": "ALTA",
-    "titulo": "ChatGPT en WhatsApp",
-    "resumen": "Se ha vuelto a habilitar el acceso a ChatGPT en WhatsApp para usuarios europeos, permitiendo interactuar con la inteligencia artificial de OpenAI a través de un número de teléfono específico, sin necesidad de registro previo. El uso de ChatGPT en WhatsApp puede tener implicaciones de seguridad, como la exposición a posibles vulnerabilidades en la comunicación o la recopilación de datos por parte de la IA.",
-    "url_imagen": "https://images.unsplash.com/photo-1767950467836-ef59566126c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxODkxMTR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/basics/como-usar-chatgpt-whatsapp-vuelve-a-estar-disponible-union-europea",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:cómo usar chatgpt en whatsapp ahora que vuelve a estar disponible en la unión europea",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "platform.instagram.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://i.blogs.es/2dbf6a/captura-2026-07-13-a-las-16.03.00/1024_2000.png",
-        "https://i.blogs.es/2dbf6a/captura-2026-07-13-a-las-16.03.00/1366_2000.png",
-        "https://i.blogs.es/2dbf6a/captura-2026-07-13-a-las-16.03.00/450_1000.png",
-        "https://i.blogs.es/2dbf6a/captura-2026-07-13-a-las-16.03.00/650_1200.png",
-        "https://i.blogs.es/8beed3/captura-2026-07-13-a-las-16.01.54/1024_2000.png",
-        "https://i.blogs.es/8beed3/captura-2026-07-13-a-las-16.01.54/1366_2000.png",
-        "https://i.blogs.es/8beed3/captura-2026-07-13-a-las-16.01.54/450_1000.png",
-        "https://i.blogs.es/8beed3/captura-2026-07-13-a-las-16.01.54/650_1200.png",
-        "https://i.blogs.es/dd36ca/chatgpt-whatsapp/1024_2000.jpeg",
-        "https://i.blogs.es/de46a1/eustella/375_142.jpeg"
-      ]
-    }
   }
 ]
