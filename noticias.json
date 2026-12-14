@@ -1,5 +1,28 @@
 [
   {
+    "id": 4510,
+    "fecha": "2026-12-14T03:01:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "NASA SBN-Client v1.0_cfe_6.7 presenta desbordamiento de buffer en recv_msg() explotable vía CVE-2026-151155",
+    "resumen": "La vulnerabilidad permite a un atacante que controle la conexión SBN enviar un encabezado MsgSz de hasta 65535 bytes, provocando overflow de pila que puede colgar el cliente o ejecutar código arbitrario. Afecta a todas las instalaciones que utilicen el cliente SBN de NASA.",
+    "url_imagen": "https://images.unsplash.com/photo-1585745074026-a798b375ac0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyMTcyOTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/514248",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-151155",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-151155"
+      ]
+    }
+  },
+  {
     "id": 4509,
     "fecha": "2026-12-14T01:10:52Z",
     "categoria": "Ciberseguridad",
@@ -75331,32 +75354,5 @@
         "https://i.blogs.es/de46a1/eustella/375_142.jpeg"
       ]
     }
-  },
-  {
-    "id": 1418,
-    "fecha": "2026-07-16T08:05:07Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Desmantelada red de fraude cibernético",
-    "resumen": "La policía española ha desmantelado una red de fraude cibernético que operaba en España, con un valor estimado de €140M, mediante ataques cibernéticos y lavado de dinero a través de redes financieras complejas. Los hackers ibéricos llevaron a cabo una variedad de ataques, incluyendo posibles técnicas de phishing, malware y explotación de vulnerabilidades.",
-    "url_imagen": "https://images.unsplash.com/photo-1751448555253-f39c06e29d82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQxODkxMDd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/threat-intelligence/police-disrupt-140m-euro-cyber-fraud-ring-spain",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:police disrupt a 140m cyber fraud ring in spain",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
   }
 ]
