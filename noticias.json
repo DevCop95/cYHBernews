@@ -1,5 +1,50 @@
 [
   {
+    "id": 4534,
+    "fecha": "2026-12-15T03:02:03Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-13403 permite ejecución remota de comandos en Trellix HX Console 10.0.5",
+    "resumen": "Vulnerabilidad crítica (CVSS 10.0) sin autenticación que expone un endpoint de generación de PDF, permitiendo inyección de código y SSRF para ejecutar comandos arbitrarios en el servidor. Afecta a entornos que despliegan la consola HX de Trellix, incrementando el riesgo de compromisos totales.",
+    "url_imagen": "https://images.unsplash.com/photo-1654375408506-382720d3e05f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczMDM3MjR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-13403",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-13403"
+      ]
+    }
+  },
+  {
+    "id": 4533,
+    "fecha": "2026-12-15T03:01:57Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hackers contaminan feed oficial del plugin Popup Maker para infiltrar backdoors en sitios WordPress",
+    "resumen": "Se detectó una campaña de supply-chain que compromete el feed de notificaciones del plugin Popup Maker, distribuyendo JavaScript malicioso que instala backdoors y permite ejecución remota de código en sitios vulnerables. La técnica aprovecha la confianza del repositorio oficial para propagar el payload a gran escala.",
+    "url_imagen": "https://images.unsplash.com/photo-1511376777868-611b54f68947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczMDM3MTd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:hackers poison popup maker plugin feed to backdoor wordpress websites",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4532,
     "fecha": "2026-12-15T00:02:07Z",
     "categoria": "Ciberseguridad",
@@ -75182,55 +75227,6 @@
     "fuente": "Dark Reading",
     "dedup_key": "txt:gold eagle clearinghouse targets security gap but how is unclear",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1445,
-    "fecha": "2026-07-17T13:18:28Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "UE ordena a Google abrir Android",
-    "resumen": "La Comisión Europea ordenó a Google que permita a asistentes de IA rivales acceder a la cámara, micrófono y pantalla de Android, así como a utilizar una palabra de activación con la pantalla apagada y controlar otras aplicaciones en segundo plano, otorgando las mismas capacidades que tiene Gemini. Esto debe implementarse en la próxima versión mayor de Android, Android 18, antes del 1 de agosto de 2027.",
-    "url_imagen": "https://images.unsplash.com/photo-1759662011366-8a743eae9649?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyOTQzMDh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/eu-orders-google-to-open-android-mic.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:e u orders google to open android mic camera and screen to rival ai assistants",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1444,
-    "fecha": "2026-07-17T13:18:22Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Zero-day LegacyHive en Windows",
-    "resumen": "Un investigador de seguridad ha publicado un exploit zero-day llamado LegacyHive que permite a los atacantes escalar privilegios en sistemas Windows actualizados, otorgándoles privilegios de administrador. El vector de ataque aprovecha una vulnerabilidad en el sistema operativo para conceder acceso no autorizado.",
-    "url_imagen": "https://images.unsplash.com/photo-1573166717911-d3625658b6f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyOTQzMDN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/new-windows-legacyhive-zero-day-exploit-grants-hackers-admin-access/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:new windows legacyhive zero day gives hackers admin privileges",
-    "ttps": [
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1548",
-        "name": "Abuse Elevation Control Mechanism"
-      }
-    ],
     "iocs": {}
   }
 ]
