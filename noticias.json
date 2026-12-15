@@ -1,5 +1,77 @@
 [
   {
+    "id": 4540,
+    "fecha": "2026-12-15T12:01:58Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-149353 permite eliminación total de cuentas de gestión mediante login alternativo en dispositivos de fábrica",
+    "resumen": "Una vulnerabilidad sin autenticación en el puerto de gestión permite a un atacante eliminar todas las cuentas de administración y activar una cuenta SUPER_ADMIN predeterminada idéntica en cada dispositivo, facilitando el control total del equipo.",
+    "url_imagen": "https://images.unsplash.com/photo-1794908471673-651c8f9048ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczMzYxMTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-149353",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-149353",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-149353"
+      ]
+    }
+  },
+  {
+    "id": 4539,
+    "fecha": "2026-12-15T12:01:51Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "19 extensiones maliciosas de Firefox roban credenciales bancarias corporativas de Banco do Brasil",
+    "resumen": "Investigadores detectaron 19 complementos de Firefox que se presentan como herramientas de diagnóstico y extraen contraseñas, cookies y códigos OTP de clientes corporativos del banco, comprometiendo accesos a la banca en línea. La campaña aprovecha la confianza en el repositorio oficial de extensiones para distribuir el malware.",
+    "url_imagen": "https://images.unsplash.com/photo-1751448555253-f39c06e29d82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczMzYxMTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:19 malicious firefox extensions target corporate banking passwords cookies and one time codes",
+    "ttps": [
+      {
+        "id": "T1129",
+        "name": "Shared Modules"
+      },
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      },
+      {
+        "id": "T1195.001",
+        "name": "Compromise Software Dependencies and Development Tools"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4538,
+    "fecha": "2026-12-15T12:01:49Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Woolworths sufre pérdida de $180 millones por ciberataque que cerró su tienda online",
+    "resumen": "Un ataque de denegación de servicio y posible acceso no autorizado obligó a Woolworths a suspender su plataforma de e-commerce, generando una caída de ingresos estimada en $180 millones y exponiendo datos de clientes. El incidente destaca la vulnerabilidad de infraestructuras críticas de retail ante amenazas DDoS y ransomware.",
+    "url_imagen": "https://images.unsplash.com/photo-1617208203738-f71ee5c873ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczMzYxMDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:woolworths reports 180 million sales loss after cyberattacks",
+    "ttps": [
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1499.001",
+        "name": "OS Exhaustion Flood"
+      },
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4537,
     "fecha": "2026-12-15T09:01:55Z",
     "categoria": "Ciberseguridad",
@@ -75149,73 +75221,6 @@
         "name": "Active Scanning"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1454,
-    "fecha": "2026-07-17T19:00:34Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidad HollowByte",
-    "resumen": "La vulnerabilidad HollowByte permite a atacantes no autenticados desencadenar una condición de denegación de servicio (DoS) en servidores OpenSSL mediante una carga maliciosa de solo 11 bytes, lo que puede provocar un aumento significativo en el consumo de memoria del servidor. El vector de ataque es un paquete malicioso que explota la vulnerabilidad en OpenSSL.",
-    "url_imagen": "https://images.unsplash.com/photo-1669054626218-f0b57b8ec632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQzMTQ4MzZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/hollowbyte-ddos-flaw-bloats-openssl-server-memory-with-11-byte-payload/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:hollowbyte ddos flaw bloats openssl server memory with 11 byte payload",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1453,
-    "fecha": "2026-07-17T16:11:37Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad KNX CVE-2023-4346",
-    "resumen": "La vulnerabilidad CVE-2023-4346 (CVSS 7.5) afecta a dispositivos KNX con autorización de conexión y Opción 1, permitiendo a atacantes bloquear dispositivos y limitar el acceso de usuarios legítimos a través de redes o acceso físico. Los dispositivos pueden ser configurados con una clave BCU, pero su restablecimiento puede ser imposible sin la contraseña actual, lo que facilita el bloqueo por parte de atacantes.",
-    "url_imagen": "https://images.unsplash.com/photo-1659274270360-eaa4475d5557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQzMDQ2OTd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2023-4346",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2023-4346",
-    "ttps": [
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      },
-      {
-        "id": "T1490.001",
-        "name": "Block System Recovery"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1215",
-        "name": "Credentials from Passwords"
-      },
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2023-4346"
-      ]
-    }
-  },
-  {
-    "id": 1451,
-    "fecha": "2026-07-17T16:11:25Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Google contra ataques AI",
-    "resumen": "Google Cloud integra capacidades de Wiz en una plataforma de defensa agente para automatizar la detección y remediación de amenazas contra ataques de inteligencia artificial (AI), mejorando la seguridad contra ataques avanzados. La plataforma de defensa agente utiliza capacidades de automatización y aprendizaje automático (ML) para detectar y responder a amenazas de manera proactiva.",
-    "url_imagen": "https://images.unsplash.com/photo-1779787819289-e292176abf69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQzMDQ2ODZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cloud-security/google-bets-agentic-defense-strategy-outpace-attackers",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:google bets agentic defense strategy can outpace attackers",
-    "ttps": [],
     "iocs": {}
   }
 ]
