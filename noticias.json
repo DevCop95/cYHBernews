@@ -1,5 +1,45 @@
 [
   {
+    "id": 4536,
+    "fecha": "2026-12-15T06:01:53Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-151470 permite SQL injection remoto en oretnom23 php-travel-agency-system",
+    "resumen": "La vulnerabilidad en admin/passwordchange.php permite inyectar código SQL mediante el parámetro new_password, habilitando ejecución remota sin autenticación. Afecta a todas las versiones del proyecto, sin parche disponible y el exploit ya está público.",
+    "url_imagen": "https://images.unsplash.com/photo-1633948760408-acbd63da255b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczMTQ1MTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/516523",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-151470",
+    "ttps": [],
+    "iocs": {
+      "sha1": [
+        "4e28b8f84d72420373dd15c3ae32900beb7e0635"
+      ],
+      "cve": [
+        "CVE-2026-151470"
+      ]
+    }
+  },
+  {
+    "id": 4535,
+    "fecha": "2026-12-15T06:01:44Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "INFO",
+    "titulo": "Estudio revela recuperación de 410.000 claves privadas de criptomonedas por nonces débiles en firmas ECC",
+    "resumen": "Analizando 10.7 mil millones de firmas digitales de Bitcoin, Solana, Cardano y Ethereum, investigadores explotaron nonces predecibles para extraer 410.566 claves privadas, comprometiendo activos on-chain de 6,6 M USD. El hallazgo evidencia fallos en la generación de nonces en implementaciones ECDSA, Schnorr y EdDSA, subrayando la necesidad de adoptar RFC 6979 y métodos deterministas.",
+    "url_imagen": "https://images.unsplash.com/photo-1620825937374-87fc7d6bddc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczMTQ1MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "http://www.elladodelmal.com/2026/12/como-crackear-410000-claves-privadas-de.html",
+    "fuente": "El Lado Del Mal",
+    "dedup_key": "txt:como crackear 410 000 claves privadas de bitcoin solana cardano o ehtereum con nonces inseguros",
+    "ttps": [
+      {
+        "id": "T1552.004",
+        "name": "Private Keys"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4534,
     "fecha": "2026-12-15T03:02:03Z",
     "categoria": "Ciberseguridad",
@@ -75190,43 +75230,6 @@
         "name": "Email Collection"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1447,
-    "fecha": "2026-07-17T13:18:38Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Sistema de Cifrado de Voz de Alan Turing",
-    "resumen": "Se ha descubierto un sistema de cifrado de voz portátil llamado \"Delilah\" desarrollado por Alan Turing entre 1943 y 1945, que forma parte de una caché de documentos de la época de la guerra conocidos como los \"papeles Bayley\". El sistema Delilah es un ejemplo temprano de tecnología de cifrado de voz, y su descubrimiento proporciona una visión única en la historia de la criptografía y la seguridad de la comunicación.",
-    "url_imagen": "https://images.unsplash.com/photo-1763568258439-de52f4b4e7f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyOTQzMTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/07/details-of-alan-turings-voice-encryption-system.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:details of alan turing s voice encryption system",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "spectrum.ieee.org",
-        "www.bonhams.com"
-      ],
-      "url": [
-        "https://spectrum.ieee.org/alan-turings-delilah",
-        "https://www.bonhams.com/auction/28322/lot/45/turing-alan-the-delilah-project-the-papers-of-alan-turing-and-donald-bayley-relating-to-the-delilah-project/"
-      ]
-    }
-  },
-  {
-    "id": 1446,
-    "fecha": "2026-07-17T13:18:33Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Gold Eagle: Brecha de Seguridad",
-    "resumen": "La Casa Blanca ha lanzado Gold Eagle para coordinar la respuesta a vulnerabilidades en un mundo con nuevas tecnologías de Inteligencia Artificial (IA), pero aún existen dudas sobre su implementación y cómo abordará las brechas de seguridad en un entorno cada vez más complejo. La efectividad de Gold Eagle dependerá de su capacidad para abordar las vulnerabilidades de manera proactiva y coordinada, especialmente en relación con ataques cibernéticos y exploits de zero-day.",
-    "url_imagen": "https://images.unsplash.com/photo-1660644807804-ffacfd7a4137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQyOTQzMTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/gold-eagle-clearinghouse-targets-security-gap",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:gold eagle clearinghouse targets security gap but how is unclear",
-    "ttps": [],
     "iocs": {}
   }
 ]
