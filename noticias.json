@@ -1,5 +1,78 @@
 [
   {
+    "id": 4556,
+    "fecha": "2026-12-15T21:01:36Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Logseq 2.0.4 vulnerable a inyección de comandos OS (CVE-2026-152869) permite ejecución remota en Windows",
+    "resumen": "La vulnerabilidad permite a un atacante colocar valores maliciosos en los campos oauth-authorize-endpoint o oauth-logout-endpoint de un repositorio clonado; al ejecutar logseq login o logseq logout en Windows, el CLI interpreta la cadena y ejecuta comandos arbitrarios mediante cmd.exe. Afecta a todas las instalaciones de Logseq ≤ 2.0.4 en entornos Windows, exponiendo a usuarios a ejecución de código no autorizado.",
+    "url_imagen": "https://images.unsplash.com/photo-1768839722988-91767bb82b10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNjg0OTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/518316",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-152869",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-152869"
+      ]
+    }
+  },
+  {
+    "id": 4555,
+    "fecha": "2026-12-15T21:01:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2025-33021 permite ejecución remota de código en ZTS CLI y SFTP Log Services",
+    "resumen": "Vulnerabilidad de validación de entrada con CVSS 10.0 afecta a los servicios CLI y SFTP Log de ZTS, posibilitando ejecución remota de código; los despliegues basados en Istio están excluidos.",
+    "url_imagen": "https://images.unsplash.com/photo-1637249796683-463fcf0bc9f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNjg0OTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2025-33021",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2025-33021",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2025-33021"
+      ]
+    }
+  },
+  {
+    "id": 4554,
+    "fecha": "2026-12-15T21:01:28Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Fallos en firmas permiten a investigadores recuperar 678 claves privadas Taproot con 103 BTC totales",
+    "resumen": "Un patrón oculto en firmas generadas por software no identificado expuso 678 claves privadas Taproot, comprometiendo 102,83 BTC en agosto; la vulnerabilidad permite la extracción total de fondos sin necesidad de romper la criptografía subyacente.",
+    "url_imagen": "https://images.unsplash.com/photo-1689608172664-837c6675ceba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNjg0ODh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:flawed signatures let researchers recover 678 bitcoin taproot private keys that held 103 btc",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4553,
+    "fecha": "2026-12-15T21:01:25Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "IA multimodal supera captchas cognitivos de objetos eléctricos en pruebas de DeepSeek y ChatGPT",
+    "resumen": "En experimentos recientes, modelos de visión como DeepSeek, GPT-4V y Gemini lograron identificar y seleccionar objetos eléctricos en un captcha cognitivo, evidenciando que los MM-LLM pueden eludir barreras anti-bot diseñadas para humanos. El fallo de clasificación muestra la necesidad de reforzar los desafíos visuales con ofuscación y análisis de comportamiento.",
+    "url_imagen": "https://images.unsplash.com/photo-1767955006100-cf73d990599f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNjg0ODZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "http://www.elladodelmal.com/2026/12/el-captcha-cognitivo-de-los-objetos.html",
+    "fuente": "El Lado Del Mal",
+    "dedup_key": "txt:el captcha cognitivo de los objetos electricos",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4552,
     "fecha": "2026-12-15T18:01:52Z",
     "categoria": "Ciberseguridad",
@@ -75133,107 +75206,5 @@
         "CVE-2026-16130"
       ]
     }
-  },
-  {
-    "id": 1471,
-    "fecha": "2026-07-18T15:51:55Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-16123",
-    "resumen": "Se ha identificado una debilidad en nextlevelbuilder GoClaw hasta la versión 3.13.2, que afecta la función ToolsInvokeHandler.ServeHTTP y causa una falta de autorización, permitiendo ataques remotos. La explotación de esta vulnerabilidad ya está disponible públicamente y podría ser utilizada para lanzar ataques.",
-    "url_imagen": "https://images.unsplash.com/photo-1552260310-cc8c1f795c6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQzODk5MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/206257",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-16123",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1550",
-        "name": "Use Alternate Authentication Material (no se menciona explícitamente, pero se infiere que la falta de autorización podría permitir a un atacante utilizar credenciales no autorizadas)"
-      },
-      {
-        "id": "T1071",
-        "name": "Application Layer Protocol"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-16123"
-      ]
-    }
-  },
-  {
-    "id": 1469,
-    "fecha": "2026-07-18T13:04:23Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Seguimiento de períodos vulnerado",
-    "resumen": "Las aplicaciones de seguimiento de períodos pueden estar recopilando y compartiendo datos personales sin consentimiento, lo que plantea preocupaciones sobre la privacidad digital y la seguridad de los usuarios, mientras que ciberespías rusos se enfocan en ataques a la infraestructura y se descubren brechas de seguridad en generadores de música AI.",
-    "url_imagen": "https://images.unsplash.com/photo-1768839722988-91767bb82b10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQzNzk4NjR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.wired.com/story/security-news-this-week-your-period-tracker-is-probably-spying-on-you/",
-    "fuente": "Wired Security",
-    "dedup_key": "txt:your period tracker is probably spying on you",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1468,
-    "fecha": "2026-07-18T10:15:28Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Ataques de inyección de comandos evitados",
-    "resumen": "Los ataques de \"context bombing\" engañan a los agentes de IA maliciosos para que se detengan antes de causar daño, evitando así posibles incidentes de seguridad. Esto representa una técnica efectiva para contrarrestar las tácticas de los agentes autónomos maliciosos que intentan explotar vulnerabilidades en sistemas de IA.",
-    "url_imagen": "https://images.unsplash.com/photo-1583743493454-f122b10f8920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQzNjk3Mjh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.wired.com/story/prompt-injection-attacks-are-thwarting-ai-hacking-agents/",
-    "fuente": "Wired Security",
-    "dedup_key": "txt:prompt injection attacks are thwarting ai hacking agents",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1467,
-    "fecha": "2026-07-18T10:15:21Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Ransomware 2.0: DragonForce",
-    "resumen": "DragonForce evoluciona de una banda de ransomware a una plataforma criminal que permite a múltiples grupos lanzar ataques bajo sus propias marcas, potenciando el cibercrimen organizado con un nuevo modelo de negocio. Esto podría aumentar la frecuencia y variedad de ataques de ransomware, afectando a diversas organizaciones a través de vectores de ataque como phishing y exploits de vulnerabilidades.",
-    "url_imagen": "https://images.unsplash.com/photo-1504139969750-3244f9258fce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQzNjk3MjJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.welivesecurity.com/es/cibercrimen/dragonforce-de-banda-a-cartel-ransomware-2026/",
-    "fuente": "WeLiveSecurity",
-    "dedup_key": "txt:de banda a plataforma criminal dragonforce redefine el negocio del ransomware en 2026",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1586",
-        "name": "Payload Delivery (Entrega de carga útil, en este caso, a través de phishing y exploits)"
-      },
-      {
-        "id": "T1587",
-        "name": "Develop Capabilities (Desarrollo de capacidades, en este caso, la evolución de DragonForce como plataforma)"
-      },
-      {
-        "id": "T1555",
-        "name": "Credentials from Password Stores"
-      }
-    ],
-    "iocs": {}
   }
 ]
