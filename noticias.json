@@ -1,5 +1,144 @@
 [
   {
+    "id": 4552,
+    "fecha": "2026-12-15T18:01:52Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Siemens Polarion V2506 afectado por cinco CVE críticos que permiten SSRF, DoS y path traversal",
+    "resumen": "Se identifican cinco vulnerabilidades (CVE-2026-33859, CVE-2026-33860, CVE-2026-33861, CVE-2026-103861, CVE-2026-103862) en Polarion V2506 que facilitan ataques de denegación de servicio, server-side request forgery y traversal de rutas, pudiendo ser explotadas por atacantes autenticados o sin autenticación. Siemens recomienda actualizar a la versión V2506.2610 o superior para mitigar los vectores de ataque.",
+    "url_imagen": "https://images.unsplash.com/photo-1752069005653-d6ffdf06a0ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNTc3MTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+    "fuente": "CISA Advisories",
+    "dedup_key": "txt:siemens polarion view csaf summary polarion before v2512 is affected by multiple vulnerabilitie",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1574.001",
+        "name": "DLL"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "www.siemens.com"
+      ],
+      "url": [
+        "https://www.siemens.com/cert/advisories",
+        "https://www.siemens.com/cert/operational-guidelines-industrial-security",
+        "https://www.siemens.com/industrialsecurity",
+        "https://www.siemens.com/productcert/terms-of-use"
+      ],
+      "cve": [
+        "CVE-2026-103861",
+        "CVE-2026-103862",
+        "CVE-2026-33859",
+        "CVE-2026-33860",
+        "CVE-2026-33861"
+      ]
+    }
+  },
+  {
+    "id": 4551,
+    "fecha": "2026-12-15T18:01:50Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "RadNet sufre tres intrusiones cibernéticas respaldadas por IA que comprometen datos de pacientes",
+    "resumen": "El informe a la SEC detalla incidentes en octubre, noviembre y diciembre donde actores maliciosos explotaron vulnerabilidades en sistemas de IA para acceder a información clínica sensible, aumentando el riesgo de exposición masiva de datos de salud.",
+    "url_imagen": "https://images.unsplash.com/photo-1592609930961-219235eded71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNTc3MTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+    "fuente": "The Record",
+    "dedup_key": "txt:healthcare imaging giant radnet reports multiple ai backed cyber intrusions",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1039",
+        "name": "Data from Network Shared Drive"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4550,
+    "fecha": "2026-12-15T18:01:47Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Worm auto-propagante NemesIIS explota vulnerabilidad crítica en Microsoft .NET para comprometer servidores",
+    "resumen": "NemesIIS, un gusano de propagación automática, aprovecha la falla .NET ya bajo explotación masiva para infectar servidores vulnerables y acelerar la cadena de ataque. Su capacidad de auto-distribución incrementa el riesgo de compromiso a gran escala en entornos Windows.",
+    "url_imagen": "https://images.unsplash.com/photo-1573166717911-d3625658b6f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNTc3MDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:self spreading nemesiis worm targeting vulnerable servers",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1105",
+        "name": "Ingress Tool Transfer"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4549,
+    "fecha": "2026-12-15T18:01:45Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Ataque a la cadena de suministro Bex filtra credenciales mediante logs públicos de GitHub Actions",
+    "resumen": "Investigadores detectaron commits maliciosos en el repositorio “bex-co/bex” que insertan hooks de recolección de credenciales en scripts CI y modifican el redactor de logs, permitiendo la exfiltración de secretos a través de los registros públicos de GitHub Actions. El vector de ataque aprovecha la confianza en la infraestructura CI/CD y compromete la confidencialidad de datos críticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1583695477819-357b45d15825?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNTc3MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:bex supply chain attack dumps production secrets into public github actions logs",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4548,
+    "fecha": "2026-12-15T18:01:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Kit de phishing Hostile Harbor compromete 2.800 cuentas de Microsoft 365 en 18 segundos",
+    "resumen": "El kit Hostile Harbor automatiza la toma de control de cuentas M365 mediante credenciales robadas, logrando acceso persistente en menos de 20 s y afectando a 265 organizaciones. La técnica combina formularios falsos y scripts de automatización para escalar rápidamente el phishing.",
+    "url_imagen": "https://images.unsplash.com/photo-1666875758381-9e627d24133e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNTc3MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:phishing kit hijacks 2 800 microsoft 365 accounts in automated attacks",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing Link"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4547,
     "fecha": "2026-12-15T15:31:29Z",
     "categoria": "Ciberseguridad",
@@ -75093,118 +75232,6 @@
       {
         "id": "T1555",
         "name": "Credentials from Password Stores"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1466,
-    "fecha": "2026-07-18T07:41:40Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en Joomla Page Builder CK",
-    "resumen": "Se ha detectado una vulnerabilidad de carga de archivos arbitrarios en Joomla Page Builder CK versión 3.5.10, lo que permite a atacantes subir archivos maliciosos al servidor, potencialmente llevando a ataques de ejecución remota de código. El vector de ataque se basa en la falta de validación adecuada de los archivos subidos.",
-    "url_imagen": "https://images.unsplash.com/photo-1590865948290-0b718c33d28e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQzNjA1MDB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.exploit-db.com/exploits/52626",
-    "fuente": "Exploit-DB",
-    "dedup_key": "txt:webapps joomla page builder ck 3 5 10 arbitrary file upload",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1465,
-    "fecha": "2026-07-18T07:41:30Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Hackeo a Asociación del Fútbol Argentino",
-    "resumen": "La Asociación del Fútbol Argentino sufrió un ciberataque en el que una de sus cuentas institucionales fue utilizada sin autorización para difundir mensajes a periodistas, lo que sugiere un posible incidente de seguridad relacionado con phishing o acceso no autorizado a cuentas. El incidente ocurrió durante la Copa del Mundo, lo que podría indicar un intento de explotar la visibilidad mediática del evento.",
-    "url_imagen": "https://images.unsplash.com/photo-1761497039673-83fea602ae8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQzNjA0OTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.welivesecurity.com/es/cibercrimen/ciberataque-afa-correos-no-autorizados-mundial-2026/",
-    "fuente": "WeLiveSecurity",
-    "dedup_key": "txt:un hackeo mundial el ciberataque a la asociación del fútbol argentino",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1464,
-    "fecha": "2026-07-18T05:20:07Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad RCE en Langflow",
-    "resumen": "Se ha detectado una vulnerabilidad de ejecución de código remoto (RCE) en la versión 1.9.0 de Langflow, lo que permite a un atacante ejecutar código arbitrario en el sistema afectado, potencialmente a través de un vector de ataque como un exploit específico. Esto podría tener un impacto significativo en la seguridad de los sistemas que utilizan Langflow, especialmente si se utiliza en entornos de desarrollo o producción de aplicaciones web.",
-    "url_imagen": "https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQzNTIwMDd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.exploit-db.com/exploits/52627",
-    "fuente": "Exploit-DB",
-    "dedup_key": "txt:webapps langflow 1 9 0 rce",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1463,
-    "fecha": "2026-07-18T02:01:55Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Amenaza Malware",
-    "resumen": "El malware representa una amenaza significativa para la ciberseguridad, permitiendo a los atacantes acceder, controlar o dañar sistemas informáticos a través de vectores de ataque como phishing, exploits de vulnerabilidades y descargas de software malicioso. El impacto puede variar desde el robo de datos hasta la parálisis de servicios críticos.",
-    "url_imagen": "https://images.unsplash.com/photo-1624916145576-5b5772d9bccb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQzNDAxMTV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9154",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:malware",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1189",
-        "name": "Drive-by Compromise"
-      },
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1462,
-    "fecha": "2026-07-18T02:01:45Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Proxies Residenciales \"Limpios\" para Carding",
-    "resumen": "Los ciberdelincuentes buscan proxies residenciales \"limpios\" para combinarlos con huellas digitales de navegador, perfiles de dispositivo y otros señales de identidad para evadir sistemas de detección de fraude modernos, ya que los proxies residenciales ya no son efectivos por sí solos para el carding. Esto indica un aumento en la sofisticación de los ataques de phishing y fraude en línea.",
-    "url_imagen": "https://images.unsplash.com/photo-1780253256194-34e5867ccb8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQzNDAxMDZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/inside-the-search-for-clean-residential-proxies-for-carding/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:inside the search for clean residential proxies for carding",
-    "ttps": [
-      {
-        "id": "T1071",
-        "name": "Application Layer Protocol"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1557",
-        "name": "Adversary-in-the-Middle"
-      },
-      {
-        "id": "T1595",
-        "name": "Active Scanning (no se menciona explícitamente, pero se infiere que los ciberdelincuentes necesitan escanear y buscar proxies residenciales \"limpios\")"
-      },
-      {
-        "id": "T1615",
-        "name": "Compromise of Client Application (no se menciona explícitamente, pero se infiere que los ciberdelincuentes"
       }
     ],
     "iocs": {}
