@@ -1,5 +1,101 @@
 [
   {
+    "id": 4560,
+    "fecha": "2026-12-16T00:01:20Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Meta lanza modelo de IA que recrea imágenes y sonidos percibidos directamente desde señales cerebrales",
+    "resumen": "El nuevo sistema de Meta interpreta patrones neuronales para generar representaciones visuales y auditivas del entorno, ofreciendo una herramienta potencial para pacientes con discapacidades comunicativas, aunque genera inquietudes sobre la privacidad mental y el posible abuso de datos neurocognitivos.",
+    "url_imagen": "https://images.unsplash.com/photo-1782330298826-5f787e536299?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNzkyODF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://iaenespanol.substack.com/p/meta-desarrolla-una-ia-capaz-de-reconstruir",
+    "fuente": "IA en Español",
+    "dedup_key": "txt:meta desarrolla una ia capaz de reconstruir lo que vemos y escuchamos a partir del cerebro",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4559,
+    "fecha": "2026-12-16T00:01:18Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Siemens COMOS vulnerado por múltiples heap-buffer overflows en PDFium (CVE-2026-2648,-4455,-6305,-6306,-6361)",
+    "resumen": "Varias versiones de Siemens COMOS < 10.6.2 contienen vulnerabilidades de desbordamiento de búfer en la librería PDFium que permiten ejecución arbitraria de código al abrir un PDF malicioso; el vector de ataque es la importación o visualización de archivos PDF no confiables. Siemens ha publicado la versión 10.6.2 con mitigación y recomienda actualizar inmediatamente.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644808219-1f103401bc85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNzkyNzh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+    "fuente": "CISA Advisories",
+    "dedup_key": "txt:siemens comos view csaf summary comos is affected by multiple heap based buffer overflows in th",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "www.siemens.com"
+      ],
+      "url": [
+        "https://www.siemens.com/cert/advisories",
+        "https://www.siemens.com/cert/operational-guidelines-industrial-security",
+        "https://www.siemens.com/industrialsecurity",
+        "https://www.siemens.com/productcert/terms-of-use"
+      ],
+      "cve": [
+        "CVE-2026-2648",
+        "CVE-2026-4455",
+        "CVE-2026-6305",
+        "CVE-2026-6306",
+        "CVE-2026-6361"
+      ]
+    }
+  },
+  {
+    "id": 4558,
+    "fecha": "2026-12-16T00:01:15Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Agente IA explota CVE-2026-141110 en Citrix NetScaler y roba configuraciones en 6 horas",
+    "resumen": "Un actor de amenaza con capacidades de agente autónomo está aprovechando la vulnerabilidad crítica CVE-2026-141110 (CVSS 9.4) para eludir la autenticación en Citrix NetScaler SVM y extraer configuraciones sensibles en menos de seis horas, evidenciando un vector de ataque de tipo zero-day con impacto directo en la disponibilidad y confidencialidad del entorno.",
+    "url_imagen": "https://images.unsplash.com/photo-1596397125864-8d99cd4af8fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNzkyNzV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-141110",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1005",
+        "name": "Data from Local System"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-141110"
+      ]
+    }
+  },
+  {
+    "id": 4557,
+    "fecha": "2026-12-16T00:01:12Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hackers comprometen la pasarela de pagos Redsys y exponen 500 000 tarjetas de crédito",
+    "resumen": "Un actor no identificado vulneró el módulo e-commerce de Redsys, accediendo a datos de medio millón de tarjetas, lo que genera un riesgo crítico de fraude y posibles ataques de phishing dirigidos a los titulares.",
+    "url_imagen": "https://images.unsplash.com/photo-1767972464040-8bfee42d7bed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczNzkyNzN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:hackers breach redsys payment gateway 500 000 credit cards exposed",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4556,
     "fecha": "2026-12-15T21:01:36Z",
     "categoria": "Ciberseguridad",
@@ -75116,94 +75212,6 @@
     "iocs": {
       "cve": [
         "CVE-2026-16215"
-      ]
-    }
-  },
-  {
-    "id": 1475,
-    "fecha": "2026-07-19T02:12:56Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Detección de Vulnerabilidades con IA",
-    "resumen": "Un webinar aborda la detección de vulnerabilidades con IA, explorando cómo la IA transforma la industria de la ciberseguridad y presentando desafíos de seguridad de aplicaciones, incluyendo riesgos de codificación automática y la implementación de programas de seguridad basados en riesgos. El webinar cubrirá temas como la automatización de pruebas de seguridad de aplicaciones y la seguridad de aplicaciones móviles y web con tecnologías como Neuron Mobile y Neuron.",
-    "url_imagen": "https://images.unsplash.com/photo-1717501218456-c4789b65fc21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ0MjcxNzZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/Cyber_Security_Channel/114039",
-    "fuente": "TG: Cyber Security Channel",
-    "dedup_key": "txt:join the webinar vulnerability detection with ai explore how ai is transforming the industry understand the latest",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1474,
-    "fecha": "2026-07-18T21:45:10Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Campaña FortiBleed vinculada a INC y Lynx",
-    "resumen": "La campaña FortiBleed ha sido rastreada hasta las operaciones de ransomware INC y Lynx, donde una vulnerabilidad en Nextcloud parece haber sido utilizada como parte de su flujo de trabajo operativo para expandirse o acceder a infraestructuras después de una compromisión inicial. Esto sugiere un vector de ataque que combina explotación de vulnerabilidades con tácticas de ransomware para maximizar el impacto.",
-    "url_imagen": "https://images.unsplash.com/photo-1625696825581-166f8343fcda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ0MTExMTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/Cyber_Security_Channel/114040",
-    "fuente": "TG: Cyber Security Channel",
-    "dedup_key": "txt:fortibleed campaign traced to inc and lynx ransomware operations the nextcloud issue appears to have been used as pa",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1473,
-    "fecha": "2026-07-18T21:45:04Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad CVE-2026-34963",
-    "resumen": "Se ha identificado una vulnerabilidad de seguridad en la versión de barebox anterior a 2026.04.0, con un CVSS Score de 8.4, que permite a un atacante ejecutar código en el contexto del bootloader mediante un EFI PE binario malicioso, aprovechando un desbordamiento de pila o lectura fuera de límites en la memoria del heap. Los vectores de ataque incluyen TFTP, USB, tarjetas SD y arranque en red.",
-    "url_imagen": "https://images.unsplash.com/photo-1751448555253-f39c06e29d82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ0MTExMDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-34963",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-34963",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1055",
-        "name": "Unintended Proxy"
-      },
-      {
-        "id": "T1072",
-        "name": "Software Deployment Tools"
-      },
-      {
-        "id": "T1091",
-        "name": "Replication Through Removable Media"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-34963"
-      ]
-    }
-  },
-  {
-    "id": 1472,
-    "fecha": "2026-07-18T18:56:35Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-16130",
-    "resumen": "Se ha identificado una vulnerabilidad en nearai ironclaw versión 0.29.1, afectando la función validate_path, lo que permite el seguimiento de enlaces con acceso local, y existe un exploit público disponible. Se recomienda aplicar el parche 369ff3d240cf3c0787b50e1e9f182e1a06c71255 para solucionar este problema.",
-    "url_imagen": "https://images.unsplash.com/photo-1585745074026-a798b375ac0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ0MDA5OTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/206270",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-16130",
-    "ttps": [],
-    "iocs": {
-      "sha1": [
-        "369ff3d240cf3c0787b50e1e9f182e1a06c71255"
-      ],
-      "cve": [
-        "CVE-2026-16130"
       ]
     }
   }
