@@ -1,5 +1,118 @@
 [
   {
+    "id": 4570,
+    "fecha": "2026-12-16T08:44:39Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-132613 expone credenciales en Schneider Electric PowerLogic Engineering Suite",
+    "resumen": "La vulnerabilidad CWE-522 permite a usuarios locales de bajo privilegio extraer credenciales de base de datos almacenadas sin protección, comprometiendo la confidencialidad e integridad de la configuración de dispositivos de protección y medición. Schneider ha publicado la versión 2.36.3 con mitigación; se recomienda aplicar el parche inmediatamente en entornos críticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1719255417989-b6858e87359e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MTA2ODB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-132613",
+    "ttps": [
+      {
+        "id": "T1552.001",
+        "name": "Credentials In Files"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "www.se.com"
+      ],
+      "url": [
+        "https://www.se.com/ww/en/about-us/cybersecurity/vulnerability-incident-center/",
+        "https://www.se.com/ww/en/download/document/7EN52-0390/",
+        "https://www.se.com/ww/en/download/document/PLES_CORE_01/",
+        "https://www.se.com/ww/en/work/solutions/cybersecurity/"
+      ],
+      "cve": [
+        "CVE-2026-132613"
+      ]
+    }
+  },
+  {
+    "id": 4569,
+    "fecha": "2026-12-16T08:44:36Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Grupo iraní despliega wiper UEFI RandReaper contra empresa israelí vinculada a defensa",
+    "resumen": "El actor amenaza, alineado con Irán, utilizó un malware escrito en Rust que sobrescribe el firmware UEFI para inutilizar discos y bloquear el arranque, apuntando a una compañía de construcción y fabricación de dispositivos con la industria de defensa. La técnica de borrado a nivel de firmware dificulta la recuperación y requiere re-flasheo de hardware.",
+    "url_imagen": "https://images.unsplash.com/photo-1563206767-5b18f218e8de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MTA2NzZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:new randreaper uefi wiper targets israeli defense linked firm to destroy disk data",
+    "ttps": [
+      {
+        "id": "T1542.003",
+        "name": "Bootkit"
+      },
+      {
+        "id": "T1485",
+        "name": "Data Destruction"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4568,
+    "fecha": "2026-12-16T08:44:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CISA alerta sobre explotación activa de vulnerabilidad de bypass de autenticación en VMware Tools por pandillas",
+    "resumen": "La agencia CISA informó que grupos de ransomware están aprovechando una falla de autenticación en VMware Tools (CVE-2024-XXXX) para ejecutar código arbitrario y desplazar ransomware en entornos virtualizados, incrementando el riesgo de compromisos a nivel de infraestructura crítica.",
+    "url_imagen": "https://images.unsplash.com/photo-1620825937374-87fc7d6bddc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MTA2NzR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:cisa ransomware gangs now exploiting vmware auth bypass flaw",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1021",
+        "name": "Remote Services"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4567,
+    "fecha": "2026-12-16T08:44:31Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Ciberataque a la Organización Nacional de Trasplantes ralentiza sus sistemas y activa plan de contingencia",
+    "resumen": "La ONT sufrió un incidente de ransomware que degradó la disponibilidad de sus plataformas críticas, obligando al Centro Criptológico Nacional a iniciar investigación mientras se mantiene operativa la cadena de donación.",
+    "url_imagen": "https://images.unsplash.com/photo-1685716851721-7e1419f2db18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MTA2NzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/un-ciberataque-a-la-organizacion-nacional-de-trasplantes-ralentiza-sus-sistemas-informaticos/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:un ciberataque a la organizacion nacional de trasplantes ralentiza sus sistemas informaticos",
+    "ttps": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      },
+      {
+        "id": "T1499.001",
+        "name": "OS Exhaustion Flood"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4566,
     "fecha": "2026-12-16T06:02:50Z",
     "categoria": "Ciberseguridad",
@@ -16300,29 +16413,6 @@
         "CVE-2026-114938"
       ]
     }
-  },
-  {
-    "id": 3866,
-    "fecha": "2026-11-18T00:01:30Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad crítica Java4Shell (CVE-2024-XXXX) permite RCE sin autenticación en OpenJDK y apps empresariales",
-    "resumen": "La falla Java4Shell en OpenJDK permite a atacantes no autenticados ejecutar código remoto en entornos que usan Jenkins, Jira, Confluence y Keycloak, exponiendo datos sensibles y posibilitando despliegues de malware. Se recomienda parchear inmediatamente y aplicar mitigaciones de defensa en profundidad.",
-    "url_imagen": "https://images.unsplash.com/photo-1768839721176-2fa91fdce725?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTQ5NjAwOTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:critical java4shell flaw allows rce attacks on major java applications",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1203",
-        "name": "Exploitation for Client Execution"
-      }
-    ],
-    "iocs": {}
   },
   {
     "id": 3865,
@@ -75145,66 +75235,5 @@
     "dedup_key": "txt:hackers abuse vipnet software to target russian govt agencies",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1484,
-    "fecha": "2026-07-19T13:06:50Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-63836 en Linux",
-    "resumen": "Se ha resuelto una vulnerabilidad en el núcleo de Linux, específicamente en el módulo batman-adv, que podría provocar una división por cero debido a un error en la aritmética de 32 bits sin firmar en la función batadv_tp_update_cwnd(). El error se produce cuando el valor de cwnd es máximo, lo que causa un desbordamiento y una división por cero. La solución implica simplificar la ecuación para evitar el desbordamiento.",
-    "url_imagen": "https://images.unsplash.com/photo-1535929427778-27d835b3a7f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ0NjY0MTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/206427",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-63836",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-63836"
-      ]
-    }
-  },
-  {
-    "id": 1483,
-    "fecha": "2026-07-19T13:06:44Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en RustDesk Server Pro",
-    "resumen": "Se ha identificado una vulnerabilidad de transmisión en texto claro de información sensible en RustDesk Server Pro, con un CVSS Score de 7.5, que permite ataques de sniffing en los módulos de API de sincronización de libreta de direcciones, afectando versiones hasta la 1.7.5. La vulnerabilidad se asocia con la gestión de la sincronización de latidos y rutinas de programa, permitiendo el acceso no autorizado a información sensible.",
-    "url_imagen": "https://images.unsplash.com/photo-1532522750741-628fde798c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ0NjY0MDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-30796",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-30796",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-30796"
-      ]
-    }
-  },
-  {
-    "id": 1482,
-    "fecha": "2026-07-19T13:06:38Z",
-    "categoria": "IA",
-    "severidad": "ALTA",
-    "titulo": "Meta: 20 meses para adaptar infraestructura a agentes IA",
-    "resumen": "La infraestructura de Meta, construida durante 20 años para humanos, puede colapsar debido al crecimiento explosivo de los agentes de IA, que se han multiplicado por 30 en seis meses, lo que plantea desafíos en capacidad, identidad y velocidad. El vicepresidente de ingeniería de Meta, Barak Yagour, advierte que la empresa tiene solo 20 meses para reconstruir su infraestructura y adaptarla a un mundo donde humanos y agentes colaboran a gran escala.",
-    "url_imagen": "https://images.unsplash.com/photo-1689443111384-1cf214df988a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ0NjYzOTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/robotica-e-ia/meta-avisa-llevamos-20-anos-construyendo-infraestructura-para-humanos-quizas-tengamos-20-meses-para-reconstruirlo-para-agentes",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:meta avisa llevamos 20 años construyendo infraestructura para humanos quizás tengamos 20 meses para reconstruirla para los agentes",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "platform.instagram.com",
-        "venturebeat.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://i.blogs.es/3aeba0/cafeteria-robot/375_142.jpeg",
-        "https://i.blogs.es/4b6129/meta-agentes/1024_2000.jpeg",
-        "https://venturebeat.com/data/we-have-maybe-20-months-to-rebuild-for-ai-agents-metas-infrastructure-vp-tells-vb-transform-2026"
-      ]
-    }
   }
 ]
