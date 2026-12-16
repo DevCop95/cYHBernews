@@ -1,5 +1,112 @@
 [
   {
+    "id": 4577,
+    "fecha": "2026-12-16T12:01:41Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CISA incorpora CVE-2026-123903 y CVE-2026-142119 al catálogo KEV de vulnerabilidades explotadas",
+    "resumen": "CISA añadió dos CVE críticos, uno en VMware vCenter Server y otro en ONLYOFFICE Workspace, evidenciando explotación activa y obligando a agencias federales a priorizar su remediación bajo el BOD 26-04.",
+    "url_imagen": "https://images.unsplash.com/photo-1618060931775-18ed14951776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MjI1MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-123903,cve-2026-142119",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-123903",
+        "CVE-2026-142119"
+      ]
+    }
+  },
+  {
+    "id": 4576,
+    "fecha": "2026-12-16T12:01:39Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Hackers despliegan malware RandReaper contra empresa israelí con vínculos militares",
+    "resumen": "ESET detectó una variante inédita de ransomware de borrado de datos, RandReaper, que se propagó lateralmente en la red de la compañía y eliminó archivos críticos en cuestión de minutos. El ataque sugiere un actor con capacidad de acceso a infraestructura sensible y potencialmente vinculado a operaciones de espionaje estatal.",
+    "url_imagen": "https://images.unsplash.com/photo-1624916145576-5b5772d9bccb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MjI0OTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+    "fuente": "The Record",
+    "dedup_key": "txt:hackers target israeli company with military ties in destructive cyberattack",
+    "ttps": [
+      {
+        "id": "T1485",
+        "name": "Data Destruction"
+      },
+      {
+        "id": "T1021",
+        "name": "Remote Services"
+      },
+      {
+        "id": "T1070.004",
+        "name": "File Deletion"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4575,
+    "fecha": "2026-12-16T12:01:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "HP Advance expone 17 vulnerabilidades, 8 críticas, incluyendo CVE-2026-136463 a CVE-2026-136470",
+    "resumen": "Se identificaron 17 fallos en HP Advance (AC Prints & Scan, Output Central y Gateway) que pueden ser explotados sin autenticación para elevar privilegios, ejecutar código arbitrario o eludir controles de ruta. La mitigación requiere actualizar a las versiones V1R4.0.28/31 o posteriores según el componente.",
+    "url_imagen": "https://images.unsplash.com/photo-1606606767399-01e271823a2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MjI0OTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-advance-de-hp",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:multiples vulnerabilidades en advance de hp",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1548",
+        "name": "Abuse Elevation Control Mechanism"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1083",
+        "name": "File and Directory Discovery"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "hp.com"
+      ],
+      "email": [
+        "e-sw-ops-support@hp.com"
+      ],
+      "cve": [
+        "CVE-2026-136463",
+        "CVE-2026-136464",
+        "CVE-2026-136465",
+        "CVE-2026-136466",
+        "CVE-2026-136467",
+        "CVE-2026-136468",
+        "CVE-2026-136469",
+        "CVE-2026-136470"
+      ]
+    }
+  },
+  {
     "id": 4574,
     "fecha": "2026-12-16T09:01:44Z",
     "categoria": "Ciberseguridad",
@@ -75131,73 +75238,6 @@
     "iocs": {
       "cve": [
         "CVE-2026-12484"
-      ]
-    }
-  },
-  {
-    "id": 1491,
-    "fecha": "2026-07-19T21:46:57Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Ciberataques con IA: 91% de empresas temen",
-    "resumen": "El 91% de las empresas teme ser víctimas de ciberataques impulsados por inteligencia artificial, lo que refleja una creciente preocupación por la seguridad digital ante el aumento de las amenazas. Las organizaciones deben incrementar sus medidas de protección para contrarrestar el crecimiento de ataques como phishing, malware y ransomware que pueden ser potenciados por la IA.",
-    "url_imagen": "https://images.unsplash.com/photo-1764336312138-14a5368a6cd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ0OTc2MTd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/el-91-de-las-empresas-teme-los-ciberataques-impulsados-por-inteligencia-artificial/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:el 91 de las empresas teme los ciberataques impulsados por inteligencia artificial",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1490,
-    "fecha": "2026-07-19T18:59:13Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Dependencia tecnológica en Europa",
-    "resumen": "La suspensión de Fable 5 y Mythos, modelos de Anthropic, ha aumentado la conciencia sobre la dependencia tecnológica europea de los hiperescaladores de EEUU, llevando a las empresas a reconsiderar su uso de modelos como Gemini y OpenAI, y a buscar soluciones de código abierto y soberanía digital. Esto ha cambiado las conversaciones con las empresas, que ahora buscan modelos que puedan controlar y ejecutar en sus propias instalaciones.",
-    "url_imagen": "https://images.unsplash.com/photo-1758626042818-b05e9c91b84a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ0ODc1NTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/legislacion-y-derechos/andreas-prins-experto-soberania-digital-sentimiento-uniforme-no-confiamos-hiperescaladores-eeuu",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:andreas prins experto en soberanía digital el sentimiento es uniforme ya no confiamos en los hiperescaladores de eeuu",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "es.wikipedia.org",
-        "openchip.com",
-        "platform.instagram.com",
-        "www.euractiv.com",
-        "www.suse.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://community.penpot.app/",
-        "https://i.blogs.es/0c1820/adios-suscripciones/375_142.jpeg",
-        "https://i.blogs.es/216a61/andreas-prins/1024_2000.jpeg",
-        "https://i.blogs.es/ac93b5/side-by-side-2/1024_682.jpeg",
-        "https://i.blogs.es/ac93b5/side-by-side-2/500_333.jpeg",
-        "https://i.blogs.es/ac93b5/side-by-side-2/840_560.jpeg",
-        "https://i.blogs.es/f552c3/malmhamnen_lulea-jpg-webp/375_142.jpeg",
-        "https://openchip.com/es/suse-y-openchip-se-alian-para-desarrollar-hardware-risc-v-soberano-europeo-y-un-stack-de-software-de-codigo-abierto/",
-        "https://www.euractiv.com/news/the-german-state-pioneering-digital-sovereignty/",
-        "https://www.suse.com/c/author/aprinssuse-com/"
-      ]
-    }
-  },
-  {
-    "id": 1489,
-    "fecha": "2026-07-19T15:54:11Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-63874 en Linux",
-    "resumen": "Se ha resuelto una vulnerabilidad de carrera en el núcleo de Linux, específicamente en el módulo MCTP USB, que podría permitir la reprogramación de trabajos pendientes después de una parada, lo que podría llevar a una situación de carrera entre la finalización de una operación USB y la cancelación de un trabajo de reintentos. La solución implica el uso de un nuevo bloqueo para asegurar la secuencia entre la parada y la cancelación de trabajos pendientes.",
-    "url_imagen": "https://images.unsplash.com/photo-1618060931775-18ed14951776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ0NzY0NTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/206469",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-63874",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-63874"
       ]
     }
   }
