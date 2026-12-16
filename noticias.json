@@ -1,5 +1,150 @@
 [
   {
+    "id": 4585,
+    "fecha": "2026-12-16T18:02:33Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidades críticas en servidores web de PLC Siemens SIMATIC S7-1500 (CVE-2026-133110, CVE-2026-135681",
+    "resumen": "Los PLC S7-1500 presentan múltiples CVE que habilitan a atacantes remotos a mantener sesiones activas y ejecutar CSRF para modificar variables del controlador, comprometiendo la CIA del entorno industrial. Siemens ha publicado versiones corregidas y recomienda aplicar los parches inmediatamente.",
+    "url_imagen": "https://images.unsplash.com/photo-1669054626218-f0b57b8ec632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NDQxNTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-133110,cve-2026-135681,cve-2026-136204",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1539",
+        "name": "Steal Web Session Cookie"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "www.siemens.com"
+      ],
+      "url": [
+        "https://www.siemens.com/cert/advisories",
+        "https://www.siemens.com/cert/operational-guidelines-industrial-security",
+        "https://www.siemens.com/industrialsecurity",
+        "https://www.siemens.com/productcert/terms-of-use"
+      ],
+      "cve": [
+        "CVE-2026-133110",
+        "CVE-2026-135681",
+        "CVE-2026-136204"
+      ]
+    }
+  },
+  {
+    "id": 4584,
+    "fecha": "2026-12-16T18:02:27Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Operación “Fake Badge” usa phishing con señuelo policial y herramienta RMM para comprometer sistemas israelíes",
+    "resumen": "La campaña de phishing despliega correos con falsos avisos policiales y entrega un software de gestión remota (RMM) legítimo como payload, permitiendo a los atacantes tomar control de endpoints corporativos y evadir detección.",
+    "url_imagen": "https://images.unsplash.com/photo-1549605659-32d82da3a059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NDQxNDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:operation fake badge targets israelis for remote system takeover",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1072",
+        "name": "Software Deployment Tools"
+      },
+      {
+        "id": "T1021",
+        "name": "Remote Services"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4583,
+    "fecha": "2026-12-16T18:02:25Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Alemania despliega alertas de seguridad en dispositivos Android infectados con el backdoor Keenadu",
+    "resumen": "El BSI envía comandos a través del propio malware Keenadu, redirigiendo su tráfico a servidores controlados para mostrar una advertencia en tablets de bajo costo con firmware comprometido. La medida busca interrumpir la persistencia del backdoor preinstalado y mitigar su uso como vector de espionaje o ransomware.",
+    "url_imagen": "https://images.unsplash.com/photo-1568027762272-e4da8b386fe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NDQxNDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:germany sends security alerts to keenadu infected android devices using the backdoor itself",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4582,
+    "fecha": "2026-12-16T18:02:21Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Oracle publica boletín con cientos de vulnerabilidades críticas en bases de datos y middleware",
+    "resumen": "El advisory de diciembre 2026 detalla más de 200 CVE que afectan a Oracle Database, Oracle Fusion Middleware y productos de comunicaciones, con vectores de ejecución remota y escalada de privilegios que requieren parcheo inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1669052700037-db884b37b2d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NDQxNDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-oracle-1",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:multiples vulnerabilidades en productos de oracle",
+    "ttps": [],
+    "iocs": {
+      "ipv4": [
+        "12.2.1.4",
+        "13.3.0.1",
+        "26.9.4.1",
+        "26.9.4.2",
+        "5.6.27.0",
+        "5.6.27.9",
+        "5.6.28.0",
+        "5.6.28.3",
+        "8.1.2.10",
+        "9.2.0.0",
+        "9.2.26.6"
+      ],
+      "cve": [
+        "CVE-2026-101356",
+        "CVE-2026-101590",
+        "CVE-2026-110879",
+        "CVE-2026-111497",
+        "CVE-2026-114820",
+        "CVE-2026-119618",
+        "CVE-2026-127430",
+        "CVE-2026-127434",
+        "CVE-2026-127436",
+        "CVE-2026-127438",
+        "CVE-2026-127448",
+        "CVE-2026-127451",
+        "CVE-2026-127454",
+        "CVE-2026-127457",
+        "CVE-2026-127463",
+        "CVE-2026-127468",
+        "CVE-2026-127470",
+        "CVE-2026-127505",
+        "CVE-2026-127506",
+        "CVE-2026-127507",
+        "CVE-2026-127566",
+        "CVE-2026-127581",
+        "CVE-2026-127583",
+        "CVE-2026-129483",
+        "CVE-2026-28808",
+        "CVE-2026-33186",
+        "CVE-2026-44973",
+        "CVE-2026-47890",
+        "CVE-2026-53914",
+        "CVE-2026-58062",
+        "CVE-2026-63073",
+        "CVE-2026-65905",
+        "CVE-2026-75595",
+        "CVE-2026-78662",
+        "CVE-2026-91403",
+        "CVE-2026-98432"
+      ]
+    }
+  },
+  {
     "id": 4581,
     "fecha": "2026-12-16T15:02:03Z",
     "categoria": "Ciberseguridad",
@@ -75116,107 +75261,5 @@
         "https://unaaldia.hispasec.com/hugging-face-confirma-una-intrusion-en-produccion-y-pide-rotar-tokens-tras-un-ataque-con-un-agente-autonomo/"
       ]
     }
-  },
-  {
-    "id": 1499,
-    "fecha": "2026-07-20T06:13:25Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-1784 en OpenShift",
-    "resumen": "Se ha descubierto una vulnerabilidad en el recurso Route de OpenShift, que permite la inyección controlada de configuración de HAProxy a través de la stanza spec.path en un documento Route, lo que podría permitir ataques de inyección de código malicioso. La vulnerabilidad se debe a comprobaciones insuficientes en la configuración de rutas.",
-    "url_imagen": "https://images.unsplash.com/photo-1730724620330-1751d9a4a6f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1MjgwMDV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/206808",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-1784",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-1784"
-      ]
-    }
-  },
-  {
-    "id": 1498,
-    "fecha": "2026-07-20T06:13:20Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "ClickFix evita uBlock",
-    "resumen": "Se ha detectado un sitio web comprometido que utiliza ClickFix, una carga útil que logra evadir uBlock mediante el uso de LOLBINs (Living Off The Land Binaries) y un servidor WebDAV, aunque el servidor de comando y control (C2) está inactivo. Esto sugiere una técnica de ataque sofisticada que aprovecha vulnerabilidades en la configuración de seguridad de los navegadores y los firewalls.",
-    "url_imagen": "https://images.unsplash.com/photo-1770169272345-9636d5ef2681?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1MjgwMDB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9169",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:found a compromised website with clickfix that successfully bypasses ublock the clickfix payload uses lolbins and us",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1218.001",
-        "name": "Exploitation for Client Execution (no se menciona explícitamente, pero se infiere el uso de vulnerabilidades)"
-      },
-      {
-        "id": "T1574.002",
-        "name": "Using System Utilities: LOLBINs (Living Off The Land Binaries)"
-      },
-      {
-        "id": "T1105",
-        "name": "Ingress Tool Transfer"
-      },
-      {
-        "id": "T1071.001",
-        "name": "Web Protocols"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1496,
-    "fecha": "2026-07-20T06:13:07Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Hugging Face Breachada por Agente AI",
-    "resumen": "La plataforma de inteligencia artificial (IA) de código abierto Hugging Face fue víctima de un ataque perpetrado por un agente autónomo de IA, que logró acceder a un conjunto limitado de conjuntos de datos internos y credenciales. El incidente afectó la infraestructura de producción de la empresa y fue detectado y respondido la semana pasada.",
-    "url_imagen": "https://images.unsplash.com/photo-1696258686286-1191184126aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1Mjc5ODd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/worlds-largest-ai-model-repository.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:world s largest ai model repository hugging face breached by autonomous ai agent",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1495,
-    "fecha": "2026-07-20T02:33:41Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Inventario Malware Masivo",
-    "resumen": "Un individuo ha realizado un inventario de su colección de malware, revelando un total de 42.225.439 muestras, incluyendo ATM Malware, Bazaar, y VirusShare, almacenadas en 128.786 archivos comprimidos 7z con un tamaño total de 12,9TB. La colección incluye malware activo y archivado, lo que sugiere una posible amenaza para la ciberseguridad si cae en manos equivocadas.",
-    "url_imagen": "https://images.unsplash.com/photo-1581092336206-b9e5146be6f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1MTQ4MjF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9167",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:be me havent taken malware inventory in a long time lol how much malware do i actually have usually estimate",
-    "ttps": [],
-    "iocs": {}
   }
 ]
