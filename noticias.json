@@ -1,5 +1,106 @@
 [
   {
+    "id": 4590,
+    "fecha": "2026-12-16T19:32:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Tres ciberataques contra LG provocan cierre de 15 plantas de baterías en Corea del Sur",
+    "resumen": "Los incidentes, atribuidos a actores avanzados, comprometieron la infraestructura industrial de LG, forzando el apagado de 15 fábricas de baterías y desencadenando investigaciones gubernamentales y policiales.",
+    "url_imagen": "https://images.unsplash.com/photo-1564551713171-b1a90c34daa5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NDk1NTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:lg probe puts south korea s industrial cyber defenses under scrutiny",
+    "ttps": [
+      {
+        "id": "T1489",
+        "name": "Service Stop"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4589,
+    "fecha": "2026-12-16T19:32:28Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Hackers comprometen CI de Julia y roban claves AWS y tokens PyPI",
+    "resumen": "Los atacantes accedieron a los sistemas de integración continua del lenguaje Julia, extrayendo cuatro claves de acceso AWS y dos tokens de publicación en PyPI, sin evidencia de artefactos manipulados. La vulnerabilidad ha sido mitigada y los usuarios no requieren acciones inmediatas.",
+    "url_imagen": "https://images.unsplash.com/photo-1637249796683-463fcf0bc9f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NDk1NDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:hackers breach julia programming language ci systems steal aws keys and pypi tokens",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4588,
+    "fecha": "2026-12-16T19:32:26Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Cisco alerta sobre vulnerabilidad crítica RCE en firewalls ASA y FTD explotada en ataques activos",
+    "resumen": "Cisco ha identificado una vulnerabilidad de ejecución remota de código (RCE) de máxima severidad en los firewalls ASA y FTD, actualmente explotada por actores maliciosos para obtener control total del dispositivo. La amenaza afecta a infraestructuras críticas y requiere parcheo inmediato mediante los boletines de seguridad de Cisco.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064548016-0b5c13ca2c85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NDk1NDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:cisco warns of max severity asa ftd firewall flaw exploited in attacks",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4587,
+    "fecha": "2026-12-16T19:32:24Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Pandora ITSM 5.0.109 expone cuatro CVE críticos que permiten RCE y suplantación",
+    "resumen": "Cuatro vulnerabilidades críticas (CVE-2026-75788, CVE-2026-75789, CVE-2026-107109 y CVE-2026-107111) permiten a un atacante no autenticado ejecutar código arbitrario, acceder y modificar conversaciones del chat y eludir controles de acceso. La explotación afecta a instalaciones expuestas de Pandora ITSM y requiere actualización inmediata a la versión 111 o superior.",
+    "url_imagen": "https://images.unsplash.com/photo-1751448555253-f39c06e29d82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NDk1NDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-pandora-itsm-de-pandora-fms",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:multiples vulnerabilidades en pandora itsm de pandora fms",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-107109",
+        "CVE-2026-107111",
+        "CVE-2026-75788",
+        "CVE-2026-75789"
+      ]
+    }
+  },
+  {
+    "id": 4586,
+    "fecha": "2026-12-16T19:32:22Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "INCIBE y Banco de España advierten de estafa en Wallapop que vacía cuentas mediante comprador falso",
+    "resumen": "Ciberdelincuentes se hacen pasar por compradores en Wallapop y desvían la transacción a sitios falsos para capturar credenciales bancarias, provocando vaciado de cuentas. La alerta conjunta destaca la necesidad de validar URLs y canales oficiales antes de compartir datos financieros.",
+    "url_imagen": "https://images.unsplash.com/photo-1654588836225-f6953d1b697d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NDk1NDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/incibe-alerta-de-una-estafa-en-wallapop-que-vacia-cuentas-con-un-falso-comprador/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:incibe alerta de una estafa en wallapop que vacia cuentas con un falso comprador",
+    "ttps": [
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing Link"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4585,
     "fecha": "2026-12-16T18:02:33Z",
     "categoria": "Ciberseguridad",
@@ -16006,29 +16107,6 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 3902,
-    "fecha": "2026-11-18T21:02:25Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "CVE-2026-114835 permite toma de control sin autenticación del Oracle Access Manager en Fusion Middleware",
-    "resumen": "Vulnerabilidad crítica (CVSS 10.0) en el componente Admin Console de Oracle Access Manager permite a un atacante no autenticado con acceso HTTP comprometer totalmente el sistema, afectando versiones 12.2.1.4.0 y 14.1.2.1.0 y potencialmente extendiéndose a otros productos del stack.",
-    "url_imagen": "https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTUwMzU3NDV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-114835",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-114835",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-114835"
-      ]
-    }
   },
   {
     "id": 3900,
@@ -75165,101 +75243,5 @@
     "dedup_key": "txt:software provider to more than 2 000 us hospitals says hackers stole employee and customer data",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1503,
-    "fecha": "2026-07-20T11:41:12Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Exponiendo secretos de vigilancia",
-    "resumen": "La Unión Americana de Libertades Civiles (ACLU) ha lanzado una herramienta para abogados en Massachusetts para exponer los secretos de vigilancia estatal, incluyendo tecnologías como reconocimiento facial y informes policiales generados por IA. Esta iniciativa busca transparentar el uso de estas tecnologías en la construcción de casos criminales.",
-    "url_imagen": "https://images.unsplash.com/photo-1594398985750-3b54ec074a0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1NDc2NzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.wired.com/story/the-aclu-is-arming-lawyers-to-expose-state-surveillance-secrets/",
-    "fuente": "Wired Security",
-    "dedup_key": "txt:the aclu is arming lawyers to expose state surveillance secrets",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1502,
-    "fecha": "2026-07-20T11:41:06Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Error en Flock: Cámaras de seguimiento de matrículas",
-    "resumen": "Un error en el sistema de seguimiento de matrículas de Flock, que utiliza tecnología de aprendizaje automático (ML), llevó a la identificación errónea y persecución de un vehículo debido a una matrícula mal registrada, lo que destaca la importancia de la precisión en la entrada de datos y la verificación en los sistemas de seguridad. El incidente también revela que la red de cámaras de Flock se utiliza para rastrear a personas, no solo vehículos, lo que plantea preocupaciones sobre la privacidad y el uso de la tecnología de vigilancia.",
-    "url_imagen": "https://images.unsplash.com/photo-1581080972400-da57f10ea9cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1NDc2NjZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/07/on-flock-license-plate-tracking-cameras.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:on flock license plate tracking cameras",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "gizmodo.com",
-        "www.404media.co",
-        "www.cleveland.com",
-        "www.thedrive.com"
-      ],
-      "url": [
-        "https://archive.ph/k4E8q",
-        "https://gizmodo.com/flocks-ceo-is-sorry-for-calling-privacy-activists-terrorists-2000787247",
-        "https://www.404media.co/how-cops-use-flock-to-track-people-not-cars/",
-        "https://www.cleveland.com/news/2026/07/ohio-audit-flags-unusual-police-database-searches.html",
-        "https://www.thedrive.com/news/how-flock-cameras-wrongly-tracked-me-for-days-over-stolen-plates-and-sent-police-after-me",
-        "https://www.thedrive.com/news/inside-the-flock-dragnet-how-systemic-errors-led-to-police-ambushing-me-for-no-reason"
-      ]
-    }
-  },
-  {
-    "id": 1501,
-    "fecha": "2026-07-20T11:41:01Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en 7-Zip",
-    "resumen": "Se ha descubierto una vulnerabilidad en 7-Zip, identificada como CVE-2026-14266, que permite a un atacante ejecutar código en la máquina del usuario al abrir un archivo XZ malicioso, aprovechando un desbordamiento de búfer basado en la pila en el procesamiento de datos XZ. La vulnerabilidad ya ha sido parcheada en la versión 7-Zip 26.02.",
-    "url_imagen": "https://images.unsplash.com/photo-1633948760408-acbd63da255b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1NDc2NjF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/new-7-zip-vulnerability-could-let.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-14266",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1211",
-        "name": "Exploitation for Credential Access no aplica en este caso, pero si T1068 - Exploitation for Privilege Escalation no aplica, pero si"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-14266"
-      ]
-    }
-  },
-  {
-    "id": 1500,
-    "fecha": "2026-07-20T11:40:54Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Intrusión en Hugging Face",
-    "resumen": "Hugging Face informa de una intrusión en su infraestructura de producción iniciada por un dataset malicioso y culminada con el robo de credenciales de servicio, recomendando la rotación de tokens y la revisión de la actividad reciente. El ataque, que involucró un agente autónomo, no parece haber manipulado modelos o recursos públicos.",
-    "url_imagen": "https://images.unsplash.com/photo-1782155789201-b6d7ea3704c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1NDc2NTV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://unaaldia.hispasec.com/hugging-face-confirma-una-intrusion-en-produccion-y-pide-rotar-tokens-tras-un-ataque-con-un-agente-autonomo/?utm_source=rss&utm_medium=rss&utm_campaign=hugging-face-confirma-una-intrusion-en-produccion-y-pide-rotar-tokens-tras-un-ataque-con-un-agente-autonomo",
-    "fuente": "Una al Día (Hispasec)",
-    "dedup_key": "txt:hugging face confirma una intrusión en producción y pide rotar tokens tras un ataque con un agente autónomo",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "unaaldia.hispasec.com"
-      ],
-      "url": [
-        "https://unaaldia.hispasec.com",
-        "https://unaaldia.hispasec.com/hugging-face-confirma-una-intrusion-en-produccion-y-pide-rotar-tokens-tras-un-ataque-con-un-agente-autonomo/"
-      ]
-    }
   }
 ]
