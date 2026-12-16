@@ -1,5 +1,94 @@
 [
   {
+    "id": 4581,
+    "fecha": "2026-12-16T15:02:03Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "El primer ministro checo atribuye el ciberataque al Ministerio del Interior a fallos sistémicos de seguridad",
+    "resumen": "El ataque, detectado la semana pasada, comprometió sistemas críticos del Ministerio del Interior, evidenciando vulnerabilidades de gestión y detección que podrían haber permitido un acceso prolongado y extracción de datos sensibles. El incidente subraya la necesidad de reforzar la arquitectura de defensa y los procesos de respuesta ante incidentes en entornos gubernamentales.",
+    "url_imagen": "https://images.unsplash.com/photo-1606167497835-b905197ed54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MzMzMjN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/czech-republic-cyberattack-babis",
+    "fuente": "The Record",
+    "dedup_key": "txt:czech pm blames years of security failures for interior ministry cyberattack",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4580,
+    "fecha": "2026-12-16T15:02:00Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "NIST actualiza su marco de privacidad para mitigar riesgos de datos en entornos de IA",
+    "resumen": "El Instituto Nacional de Estándares y Tecnología publica una versión revisada del Privacy Framework, incorporando controles específicos para la gestión de datos generados y procesados por modelos de IA generativa, con énfasis en la minimización, anonimización y auditoría continua.",
+    "url_imagen": "https://images.unsplash.com/photo-1624378515195-6bbdb73dff1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MzMzMjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:privacy is hard nist updates framework to make it easier",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4579,
+    "fecha": "2026-12-16T15:01:59Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Hacker compromete cuentas GitHub de ingenieros de Redis y accede a clave de firma de paquetes Linux",
+    "resumen": "Un atacante tomó control de dos cuentas de GitHub de empleados de Redis, insertó flujos de trabajo que exfiltran secretos en nueve repositorios y alcanzó el componente del sistema de compilación que almacena la clave de firma de paquetes Linux; aún se investiga si se obtuvo información sensible.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644807804-ffacfd7a4137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MzMzMTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:two redis engineers github accounts hijacked in attack targeting linux package signing key",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1567.001",
+        "name": "Exfiltration to Code Repository"
+      },
+      {
+        "id": "T1105",
+        "name": "Ingress Tool Transfer"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4578,
+    "fecha": "2026-12-16T15:01:52Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-105478 permite escalada de privilegios en Veeam Recovery Orchestrator",
+    "resumen": "Un usuario local con privilegios limitados puede extraer la clave de autenticación del agente y ejecutar código arbitrario con los derechos del servicio Veeam Backup Service, afectando todas las versiones ≤13.1.1. La mitigación consiste en actualizar a Recovery Orchestrator 13.1.2 o superior.",
+    "url_imagen": "https://images.unsplash.com/photo-1793623794326-655498bacbdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MzMzMTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/exposicion-de-una-clave-de-autenticacion-en-recovery-orchestrator-de-veeam",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-105478",
+    "ttps": [
+      {
+        "id": "T1552",
+        "name": "Unsecured Credentials"
+      },
+      {
+        "id": "T1003",
+        "name": "OS Credential Dumping"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "ipv4": [
+        "13.1.2.25"
+      ],
+      "cve": [
+        "CVE-2026-105478"
+      ]
+    }
+  },
+  {
     "id": 4577,
     "fecha": "2026-12-16T12:01:41Z",
     "categoria": "Ciberseguridad",
@@ -12598,29 +12687,6 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 4033,
-    "fecha": "2026-11-24T14:00:25Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "VMware vCenter expone vulnerabilidad crítica CVE-2026-123903 con puntuación 9.8 que permite eludir autenticación",
-    "resumen": "Broadcom lanzó parches para 23 CVE que afectan a VMware ESX, vCenter, Workstation, Fusion y Avi Load Balancer; el flaw en vmdir (CVE-2026-123903) permite a un atacante remoto eludir la autenticación y ejecutar código arbitrario.",
-    "url_imagen": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU1Mjg4MjZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-123903",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-123903"
-      ]
-    }
   },
   {
     "id": 4032,
@@ -75152,93 +75218,5 @@
     "dedup_key": "txt:be me havent taken malware inventory in a long time lol how much malware do i actually have usually estimate",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1494,
-    "fecha": "2026-07-20T02:33:32Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Aumento en consultas de ciberseguridad",
-    "resumen": "El 72% de los mediadores de seguros detecta un aumento en las consultas sobre ciberseguridad, impulsado por la creciente ciberamenaza y la sofisticación de las herramientas y aplicaciones de IA. Esto refleja la necesidad de conocimientos técnicos en ciberseguridad para abordar las nuevas amenazas.",
-    "url_imagen": "https://images.unsplash.com/photo-1605360846282-023d330bad8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1MTQ4MTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/ciberseguros-el-72-de-los-mediadores-detecta-un-aumento-en-las-consultas-sobre-ciberseguridad/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:ciberseguros el 72 de los mediadores detecta un aumento en las consultas sobre ciberseguridad",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1493,
-    "fecha": "2026-07-19T21:47:11Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidades RCE en WordPress",
-    "resumen": "Se han publicado exploits para las vulnerabilidades de ejecución de código remoto (RCE) \"wp2shell\" en WordPress Core, lo que permite a los atacantes ejecutar código arbitrario en sitios web vulnerables, por lo que es crucial aplicar parches de seguridad de inmediato para prevenir ataques de ransomware y otros tipos de malware. Los administradores deben actualizar sus sitios web lo antes posible para evitar la explotación de estas vulnerabilidades.",
-    "url_imagen": "https://images.unsplash.com/photo-1567641091594-71640a68f847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ0OTc2MzF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/wordpress-core-wp2shell-rce-flaws-get-public-exploits-patch-now/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:wordpress core wp2shell rce flaws get public exploits patch now",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1210",
-        "name": "Exploitation of Remote Services"
-      },
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1492,
-    "fecha": "2026-07-19T21:47:06Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en Keras",
-    "resumen": "Se ha identificado una vulnerabilidad (CVE-2026-12484) en la versión 3.15.0 de keras-team/keras que permite la deserialización insegura de datos PyTorch pickle controlados por un atacante a través del método `keras.layers.TorchModuleWrapper.from_config`, lo que puede conducir a la ejecución arbitraria de código si se procesan configuraciones de capas Keras no confiables. La vulnerabilidad se debe a la falta de prácticas de deserialización seguras a menos que se active explícitamente el modo seguro de Keras.",
-    "url_imagen": "https://images.unsplash.com/photo-1590065707046-4fde65275b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ0OTc2MjZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/206777",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-12484",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1210",
-        "name": "Exploitation of Remote Services"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-12484"
-      ]
-    }
   }
 ]
