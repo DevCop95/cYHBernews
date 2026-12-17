@@ -1,5 +1,76 @@
 [
   {
+    "id": 4609,
+    "fecha": "2026-12-17T09:01:55Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-154419 permite ataque remoto por división por cero en vgmstream XWB Parser",
+    "resumen": "La función init_vgmstream_wbnd_sdbk del parser XWB en vgmstream (r2083/r2117/r2168) contiene una división por cero que puede ser explotada de forma remota; el exploit ya está disponible públicamente y requiere parchear el commit fdff0f485ca39658f19372eb298ac1eabc3e6210.",
+    "url_imagen": "https://images.unsplash.com/photo-1543148898-0a32d4cf6d1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0OTgxMTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/521449",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-154419",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "sha1": [
+        "fdff0f485ca39658f19372eb298ac1eabc3e6210"
+      ],
+      "cve": [
+        "CVE-2026-154419"
+      ]
+    }
+  },
+  {
+    "id": 4608,
+    "fecha": "2026-12-17T09:01:52Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CERT-EU alerta sobre aumento de ciberataques automatizados con IA durante la temporada navideña",
+    "resumen": "El equipo de respuesta de la UE advierte que los agentes de IA, como el framework abierto Artex, están siendo usados como medio de ejecución para comprometer infraestructuras en cuestión de minutos, superando las defensas tradicionales basadas en higiene básica. Recomienda parcheo inmediato, eliminación de credenciales por defecto y vigilancia reforzada de proveedores durante el periodo de vacaciones.",
+    "url_imagen": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0OTgxMTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:la ue advierte de mas ciberataques con ia en navidad los agentes de ia no se toman vacaciones",
+    "ttps": [
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1588.006",
+        "name": "Vulnerabilities"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4607,
+    "fecha": "2026-12-17T09:01:45Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Ayuntamiento de Sevilla expone 787 correos y datos personales por envío masivo sin CCO",
+    "resumen": "La empresa municipal de aguas Emasesa filtró accidentalmente direcciones de correo, nombres y cargos de 787 usuarios al enviar un mensaje sin copia oculta, comprometiendo la confidencialidad de la información. El incidente se detectó el 2 de diciembre y se notificó a los afectados, señalando un error operativo sin indicios de explotación externa.",
+    "url_imagen": "https://images.unsplash.com/photo-1753715613382-dc3e8456dbc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0OTgxMDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/el-ayuntamiento-de-sevilla-expone-datos-de-usuarios-de-la-empresa-de-aguas/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:el ayuntamiento de sevilla expone datos de usuarios de la empresa de aguas",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4606,
     "fecha": "2026-12-17T06:01:47Z",
     "categoria": "Ciberseguridad",
@@ -75073,76 +75144,5 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 1523,
-    "fecha": "2026-07-21T02:12:00Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en libtiff",
-    "resumen": "Se ha identificado una vulnerabilidad de denegación de servicio (CVE-2023-52355) en la biblioteca libtiff, con un CVSS Score de 7.5, que puede ser explotada a través de un archivo TIFF malicioso para causar un fallo de falta de memoria en la API TIFFRasterScanlineSize64(). Un atacante remoto podría aprovechar esta vulnerabilidad para provocar una denegación de servicio.",
-    "url_imagen": "https://images.unsplash.com/photo-1581080972400-da57f10ea9cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1OTk5MjB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2023-52355",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2023-52355",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2023-52355"
-      ]
-    }
-  },
-  {
-    "id": 1522,
-    "fecha": "2026-07-21T02:11:52Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Brecha de datos en Estée Lauder",
-    "resumen": "La empresa de cosméticos Estée Lauder ha sufrido una brecha de datos después de que hackers explotaran una vulnerabilidad en Oracle E-Business Suite, utilizada para operaciones de recursos humanos. El incidente pone de relieve la importancia de parchear vulnerabilidades conocidas en software empresarial para prevenir ataques de este tipo.",
-    "url_imagen": "https://images.unsplash.com/photo-1564551713171-b1a90c34daa5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1OTk5MTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/est-e-lauder-discloses-data-breach-via-oracle-e-business-flaw/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:estée lauder discloses data breach via oracle e business flaw",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1200",
-        "name": "Exploitation for Client Execution (no se menciona explícitamente, pero se infiere que se explotó una vulnerabilidad)"
-      },
-      {
-        "id": "T1585",
-        "name": "Establish Accounts (no se menciona explícitamente, pero se infiere que los atacantes podrían haber creado cuentas para acceder a los sistemas)"
-      },
-      {
-        "id": "T1550",
-        "name": "Use Alternate Authentication Material (no se menciona explícitamente, pero se infiere que los atacantes podrían haber utilizado credenciales para acceder a los sistemas)"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1520,
-    "fecha": "2026-07-20T21:57:20Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-64651",
-    "resumen": "La herramienta `@ai-sdk/harness-opencode` presenta una vulnerabilidad que permite a código no confiable ejecutarse en un entorno sandbox y realizar llamadas arbitrarias a herramientas expuestas al host, incluyendo secretos y operaciones de despliegue, sin autorización correspondiente. La explotación requiere un entorno Linux y una sesión activa de Harness con herramientas proporcionadas por el host, así como código no confiable ejecutándose en el sandbox.",
-    "url_imagen": "https://images.unsplash.com/photo-1607971584791-aca00eb17fd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1ODQ2NDB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/208254",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-64651",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-64651"
-      ]
-    }
   }
 ]
