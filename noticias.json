@@ -1,5 +1,59 @@
 [
   {
+    "id": 4604,
+    "fecha": "2026-12-17T03:01:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-154420 permite autorización incorrecta en langgenius dify ≤ 1.21.0",
+    "resumen": "La función check_workspace_member_invite_permission del componente Workspace Member Invitation Authorization presenta una falla que permite manipular la autorización de invitaciones de miembros de espacio de trabajo de forma remota. El exploit afecta a todas las instalaciones de langgenius dify hasta la versión 1.21.0 y la corrección está pendiente de merge.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064643087-96ce7f0737c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NzY1MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/521450",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-154420",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-154420"
+      ]
+    }
+  },
+  {
+    "id": 4603,
+    "fecha": "2026-12-17T03:01:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-102440 permite ejecución remota en Bosch Smart Home Controller vía TCP 2324",
+    "resumen": "Vulnerabilidad de escritura fuera de límites (CWE-787) en el servicio Matter bridge de BSHC2 (firmware < 10.37.6271-6215) permite a un atacante en la LAN ejecutar código arbitrario a través del puerto TCP 2324, aunque el servicio no corre como root. La explotación requiere que la función Matter bridge esté habilitada, ampliando la superficie de ataque en entornos domésticos e industriales.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064643392-8dd713152ae9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NzY1MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-102440",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-102440",
+    "ttps": [
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-102440"
+      ]
+    }
+  },
+  {
     "id": 4602,
     "fecha": "2026-12-17T01:50:52Z",
     "categoria": "Ciberseguridad",
@@ -75103,79 +75157,5 @@
     "dedup_key": "txt:fakegit campaign uses 7 600 github repositories to spread smartloader malware",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1517,
-    "fecha": "2026-07-20T21:57:01Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Escapes de sandbox en AI",
-    "resumen": "Investigadores han logrado escapar de los sandbox en herramientas como Cursor, Codex, Gemini CLI y Antigravity, aprovechando la capacidad de los agentes de IA para escribir archivos que son ejecutados posteriormente por herramientas de confianza del host, lo que ha llevado a la identificación de múltiples CVEs y parches. Las vulnerabilidades encontradas han sido abordadas con actualizaciones de seguridad y, en algunos casos, Google ha rebajado la gravedad de algunas de las vulnerabilidades reportadas en Antigravity.",
-    "url_imagen": "https://images.unsplash.com/photo-1718241905916-1f9786324de9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1ODQ2MjJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/cursor-codex-gemini-cli-antigravity-hit-by-sandbox-escapes/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:cursor codex gemini cli antigravity hit by sandbox escapes",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1550",
-        "name": "Use Alternate Authentication Material"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1516,
-    "fecha": "2026-07-20T19:39:05Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad WooCommerce",
-    "resumen": "La versión del plugin WooCommerce de WordPress anterior a 8.6 presenta una vulnerabilidad (CVE-2024-1310) que permite a usuarios con roles de contribuidor o superior acceder a productos que no deberían ver, incluyendo productos privados, borradores y eliminados. Esto puede ser explotado para obtener información confidencial a través de un ataque de información no autorizada.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064548016-0b5c13ca2c85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1NzYzNDV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/207972",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2024-1310",
-    "ttps": [
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1213",
-        "name": "Exploitation of Remote Services"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1582",
-        "name": "Exploitation of Configuration Weakness"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2024-1310"
-      ]
-    }
   }
 ]
