@@ -1,5 +1,151 @@
 [
   {
+    "id": 4617,
+    "fecha": "2026-12-17T12:02:26Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Grupos de hackers afirman que la IA acelera la generación de código y el análisis de datos robados en ataques",
+    "resumen": "Según el New York Times, 14 de 21 grupos de hackers encuestados utilizan modelos de IA, como Claude y ChatGPT, para automatizar escritura de scripts, clasificación de información y selección de víctimas, reduciendo días de procesamiento a minutos y aumentando la frecuencia de ataques. El uso de IA está democratizando el hacking, permitiendo a actores sin experiencia lanzar campañas de extorsión y ransomware contra sectores críticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1590971862391-06cac0657603?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1MDg5NDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/seguridad/nos-pasabamos-dias-procesando-informacion-dos-cada-tres-grupos-hackers-entrevistados-nyt-usan-ia-para-atacar",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:nos pasabamos dias procesando informacion dos de cada tres grupos de hackers entrevistados por nyt ya usan ia para atacar",
+    "ttps": [
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1119",
+        "name": "Automated Collection"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4616,
+    "fecha": "2026-12-17T12:02:16Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hackers comprometen Barracuda Email Security Gateway y borran logs tras vulnerabilidad crítica",
+    "resumen": "Los atacantes obtuvieron acceso root en dispositivos ESG de Barracuda, instalaron archivos persistentes y eliminaron registros de auditoría, explotando una falla sin parchear que afecta a un número limitado de unidades. La compañía ha emitido un parche y advierte sobre actividad de explotación en curso.",
+    "url_imagen": "https://images.unsplash.com/photo-1573166613605-3b4dfcbf1268?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1MDg5MzZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:hackers exploit critical barracuda flaw to hijack email security gateways and erase logs",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1070.001",
+        "name": "Clear Windows Event Logs"
+      },
+      {
+        "id": "T1547",
+        "name": "Boot or Logon Autostart Execution"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4615,
+    "fecha": "2026-12-17T12:02:13Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "España se posiciona entre los diez países con mayor número de ciberataques a dispositivos IoT en 2026",
+    "resumen": "El informe de Zscaler ThreatLabz indica que España registró el 1,4 % de los ataques globales a IoT, bloqueando más de 7.400 millones de transacciones maliciosas entre septiembre 2025 y agosto 2026, lo que la coloca como el décimo país más afectado y el quinto en Europa. La mayor parte de los vectores provienen de routers y cámaras conectadas sin segmentación adecuada.",
+    "url_imagen": "https://images.unsplash.com/photo-1619168145709-66767177bbab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1MDg5MzN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/espana-entre-los-diez-paises-del-mundo-mas-afectados-por-los-ciberataques-a-dispositivos-iot/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:espana entre los diez paises del mundo mas afectados por los ciberataques a dispositivos iot",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4614,
+    "fecha": "2026-12-17T10:11:20Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Scammers despliegan nuevo malware Android e iOS para robar ahorros en criptomonedas",
+    "resumen": "ESET detectó una familia de malware inédita distribuida vía la plataforma fraudulenta AuroraEx, que infecta dispositivos Android e iOS y roba claves privadas y credenciales de wallets. El vector de infección incluye enlaces de phishing y aplicaciones falsas, ampliando la superficie de ataque contra usuarios de cripto.",
+    "url_imagen": "https://images.unsplash.com/photo-1645701180165-0e94c666d643?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1MDIyODB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+    "fuente": "The Record",
+    "dedup_key": "txt:scammers deploy new android and ios malware to target victims crypto savings",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4613,
+    "fecha": "2026-12-17T10:11:17Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "RandReaper, wiper UEFI de Rusty Boots, compromete infraestructura de seguridad israelí",
+    "resumen": "El grupo iraní Rusty Boots lanzó RandReaper, un malware UEFI capaz de sobrescribir firmware y borrar datos críticos, afectando principalmente sistemas de defensa y proveedores de ciberseguridad en Israel; la ejecución parcial indica una fase de prueba y posibles vectores de infección vía actualizaciones de firmware comprometidas.",
+    "url_imagen": "https://images.unsplash.com/photo-1618060932014-4deda4932554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1MDIyNzd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:randreaper uefi wiper targets israeli security ecosystem",
+    "ttps": [
+      {
+        "id": "T1542.003",
+        "name": "Bootkit"
+      },
+      {
+        "id": "T1485",
+        "name": "Data Destruction"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4612,
+    "fecha": "2026-12-17T10:11:16Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "PHP Foundation anuncia parche crítico para todas las versiones soportadas el 17-12-2026",
+    "resumen": "La fundación PHP emitió un advisory indicando que el próximo release corregirá vulnerabilidades críticas presentes en todas las versiones activas, programado para el 17 de diciembre entre 14:00 y 14:30 UTC. Se recomienda aplicar el parche inmediatamente para mitigar riesgos de ejecución remota y escalada de privilegios.",
+    "url_imagen": "https://images.unsplash.com/photo-1494778752932-64ee27ba2a37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1MDIyNzZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:to me my php admins get ready for a critical security release coming december 17",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4611,
+    "fecha": "2026-12-17T10:11:14Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "GhostBroker, nuevo malware Android, emplea más de 100 exploits para obtener root en dispositivos",
+    "resumen": "GhostBroker se distribuye vía una plataforma de inversión fraudulenta y utiliza una cadena de más de 100 vulnerabilidades para escalar privilegios y obtener acceso root, facilitando la instalación de ransomware y espionaje. El vector de infección es la descarga de aplicaciones falsas y la explotación de CVE no divulgados, lo que eleva el riesgo de compromiso masivo en entornos móviles.",
+    "url_imagen": "https://images.unsplash.com/photo-1532522750741-628fde798c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1MDIyNzV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:new ghostbroker android malware uses 133 exploits to root devices",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4609,
     "fecha": "2026-12-17T09:01:55Z",
     "categoria": "Ciberseguridad",
@@ -74914,233 +75060,6 @@
       {
         "id": "T1559",
         "name": "Privilege Escalation"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1531,
-    "fecha": "2026-07-21T11:03:46Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad VPN de Palo Alto explotada",
-    "resumen": "La pandilla de ransomware Qilin está explotando una vulnerabilidad crítica en PAN-OS GlobalProtect para omitir la autenticación y comprometer redes de víctimas, según la empresa de ciberseguridad Arctic Wolf. Esto representa un vector de ataque significativo para las organizaciones que utilizan soluciones de VPN de Palo Alto.",
-    "url_imagen": "https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2MzE4Mjh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/critical-globalprotect-vpn-bug-now-exploited-in-ransomware-attacks/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:critical palo alto vpn bug now exploited by qilin ransomware gang",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1550",
-        "name": "Use Alternate Authentication Material"
-      },
-      {
-        "id": "T1550.002",
-        "name": "Use Alternate Authentication Material: Pass the Hash"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1133",
-        "name": "External Remote Services"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1530,
-    "fecha": "2026-07-21T08:19:39Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "IA: Pérdida de humildad intelectual",
-    "resumen": "Un estudio revela que el acceso a la IA, incluso cuando proporciona respuestas erróneas, lleva a las personas a dejar de reconocer los límites de su propio conocimiento, lo que puede tener implicaciones significativas en la toma de decisiones y la evaluación de la información. Esto se debe a la pérdida de la \"suspensión del juicio\", la capacidad de frenar antes de responder cuando no se tiene certeza.",
-    "url_imagen": "https://images.unsplash.com/photo-1674027444485-cec3da58eef4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2MjE5Nzl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/robotica-e-ia/cuando-ia-se-equivoca-nosotros-seguimos-confiando-estudio-revela-que-no-sabemos-decir-no-se",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:cuando la ia se equivoca nosotros seguimos confiando un estudio revela que ya no sabemos decir no lo sé",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "osf.io",
-        "platform.instagram.com",
-        "unsplash.com",
-        "www.theregister.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://i.blogs.es/1a17dd/50d4849ddd677b149ac0115ecb9ff6e8/375_142.jpeg",
-        "https://i.blogs.es/2bec45/qwen/375_142.jpeg",
-        "https://i.blogs.es/7a41aa/ia-debate/1024_2000.jpeg",
-        "https://osf.io/preprints/psyarxiv/5y6m4_v1",
-        "https://unsplash.com/es/@mainermedia",
-        "https://unsplash.com/es/fotos/una-persona-sosteniendo-un-telefono-celular-en-la-mano-Aj7cDaR6QXs",
-        "https://www.theregister.com/ai-and-ml/2026/07/19/using-ai-makes-people-less-likely-to-admit-they-dont-know-something/5274567"
-      ],
-      "md5": [
-        "50d4849ddd677b149ac0115ecb9ff6e8"
-      ]
-    }
-  },
-  {
-    "id": 1529,
-    "fecha": "2026-07-21T08:19:33Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Ataque a sitios WordPress",
-    "resumen": "Un exploit que combina las vulnerabilidades CVE-2026-60137 y CVE-2026-63030 está siendo utilizado para intentar tomar el control remoto de millones de sitios web que utilizan WordPress, representando una de las superficies de ataque más grandes en Internet. Los atacantes están aprovechando estas vulnerabilidades a solo tres días de su divulgación.",
-    "url_imagen": "https://images.unsplash.com/photo-1773245148692-bb4fa68e26fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2MjE5NzR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/wp2shell-millions-wordpress-sites-remote-takeover",
-    "fuente": "Dark Reading",
-    "dedup_key": "cve:cve-2026-60137,cve-2026-63030",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-60137",
-        "CVE-2026-63030"
-      ]
-    }
-  },
-  {
-    "id": 1528,
-    "fecha": "2026-07-21T05:46:07Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad por exposición",
-    "resumen": "El enfoque inicial en la cantidad de nuevas vulnerabilidades (CVE) descubiertas por Mythos de Anthropic ha desviado la atención de la ventana de exposición, que podría ser el verdadero riesgo para los programas de seguridad, ya que la velocidad de descubrimiento y explotación de vulnerabilidades puede superar la capacidad de respuesta de los equipos de seguridad. La ventana de exposición se refiere al período de tiempo durante el cual un sistema o red es vulnerable a un ataque antes de que se pueda aplicar un parche o mitigación.",
-    "url_imagen": "https://images.unsplash.com/photo-1583695477819-357b45d15825?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2MTI3Njd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/mythos-didnt-break-your-security.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:mythos didn t break your security program your exposure window could",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1527,
-    "fecha": "2026-07-21T05:46:02Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Ataque off-chain a Ostium",
-    "resumen": "Un atacante ha robado $23.75 millones en criptomonedas de la plataforma de trading Ostium, explotando una vulnerabilidad en la infraestructura off-chain utilizada para alimentar precios en el protocolo, lo que sugiere un vector de ataque dirigido a la cadena de suministro de datos. El incidente resalta la importancia de la seguridad en la infraestructura off-chain y la necesidad de proteger los sistemas que alimentan los protocolos de trading.",
-    "url_imagen": "https://images.unsplash.com/photo-1618060931775-18ed14951776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2MTI3NjJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/hackers-steal-237-million-in-crypto-from-ostium-in-off-chain-attack/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:hackers steal 23 7 million in crypto from ostium in off chain attack",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1136",
-        "name": "Create Account"
-      },
-      {
-        "id": "T1485",
-        "name": "Data Destruction"
-      },
-      {
-        "id": "T1069",
-        "name": "Permission Groups Discovery"
-      },
-      {
-        "id": "T1582",
-        "name": "Exploit Trust in External System"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1525,
-    "fecha": "2026-07-21T05:45:47Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Curso de Quantum y Post-Quantum Computing",
-    "resumen": "Se anuncia la tercera edición del Curso de Especialización en Quantum y Post-Quantum Computing para Ciberseguridad, que se llevará a cabo en noviembre de 2026 de manera online, cubriendo temas avanzados en ciberseguridad y computación cuántica. El curso, impartido por expertos en el campo, busca proporcionar una formación práctica y teórica en quantum y post-quantum computing aplicado a la ciberseguridad.",
-    "url_imagen": "https://images.unsplash.com/photo-1768839722988-91767bb82b10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2MTI3NDh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "http://www.elladodelmal.com/2026/07/iii-edicion-del-programa-de.html",
-    "fuente": "El Lado Del Mal",
-    "dedup_key": "txt:iii edición del programa de especialización de quantum y post quantum computing para ciberseguridad noviembre 2026",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "0xword.com",
-        "1.bp.blogspot.com",
-        "apps.apple.com",
-        "blogger.googleusercontent.com",
-        "elladodelmal.com",
-        "feeds.feedburner.com",
-        "mypublicinbox.com",
-        "play.google.com",
-        "www.elladodelmal.com",
-        "www.mypublicinbox.com"
-      ],
-      "url": [
-        "http://feeds.feedburner.com/ElLadoDelMal",
-        "https://0xWord.com",
-        "https://0xword.com/es/libros/248-quatum-security-tecnologia-cuantica-ciberseguridad-criptografica-cuantica-y-post-cuantica.html",
-        "https://1.bp.blogspot.com/-wPU2d-hy3rM/XiyVNgM4kGI/AAAAAAAAy70/Pk1IP6-v7bQLVUNL2iWneVOgRP494eWrACLcBGAsYHQ/s640/MPICHemaalonso.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwylhxPltfgDV588mCWF2-M0nK89j0ZyoqLlvefT1Pi6V15PCZ6E-1iHpMAvo8gxIvMf71lMcPNIV526ggSfVh48eXj618sHd4cHizzx2maa7wWCqOATlCShiFwH97xQQLv-ooKlTYqp66SXC4brXAjsCDRObDdzXmE2Rp4kVcKMG-WyIl-vMK/w640-h356/q5.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUw_-dmvGoyYQJZ-pePlrwShFAnpWUIYUUIrEylElGv7RPjCaTlTnOvS2SWGqCMK_CuOxSLozC4ZDw2Wkx4GtqV0MUhdcaYhPPzIIyOgeqf-uIEMP0tJxtM8-1ifSWfcLlLiNw_vhf7oVNT2LaJNv2jSW6WKxYZIwp3Koc51CO_r0FalBD_0sP/w640-h396/q7.png",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidE2gVKKXzJAO6a7WB1cexUgqR0Hfkj_dIMy2N7U-pq0CZXS6VnomC0HZiUWaS3lamBIUkKqKgXr_rvWxuaDMBsHxhObDHaXekmDBIabvtnP00rlTpvlG0d8tzWmWP4OG7A_5TOVOaqkSXlWHuJ76YFYQ64k4Vhyphenhyphen6UKMz2_2FFr3jrBS2iVXUj/s16000/q6.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKcoX9yllc7op3RFxRAldx0W0rr2Xb2PEJ83zoUM4MJoCInSLwkirjkPvvcC40kRRAhXee5dXIYRtmZc-gucfVZ7xKvl08PVtJ54QGpsn99hhWaDNBIZ-OC9uJIVpiQYiD_pwvfdSDvkMwil4lxgslyDZwSA4UnvhIop5GRC6sERUxQz6hRavP/w640-h432/q4.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjonM6IQev6AzSJaNGkDnrI6wKqaGJZjc1YUPaOtykxXBLNoK3DWFhpKT46843SosbJjMJ3B86qABvlxgHK3FgwN-Qp_3MpuMiOpI9L8yM5enS5xQrAgZ093V4Zb2J4X1lKLoODRcTwJipHTT_7ETpqR7Yv6acRWmGdhVovE_UCgXR3U1EgHt0Q/w640-h384/q0.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzNgeoS8bK-N-wht22IN3Z9fcjMOMuMh6f9H8bSB9a-4MxLglEcHxqPpeuw8auxDK6z1mWBzkmwxwpV_x1cgen1gWeVP9ig3bZUh2UrXc8DcD68D7ZVT7gCmkeHGu9p08QKsTN4fW0RsnEbdcSXP2xHDPbmogTUDdrsk_YmX7lGAsv-olxYX2k/w282-h400/Quantum1.jpg",
-        "https://elladodelmal.com",
-        "https://www.deusto.es/es/inicio/estudia/estudios/curso-seminario/quantum-post-quantum",
-        "https://www.elladodelmal.com/2026/07/blind-quantum-computing-1.html"
-      ]
-    }
-  },
-  {
-    "id": 1524,
-    "fecha": "2026-07-21T02:12:07Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Cámaras IP hackeadas por inteligencia rusa",
-    "resumen": "Los servicios de inteligencia rusos han comprometido cámaras de seguridad conectadas a Internet en Europa y Ucrania para espiar rutas de transporte militar, envíos de armas y ubicaciones de tropas ucranianas, según un informe de ciberseguridad publicado por los servicios de inteligencia neerlandeses AIVD y MIVD. El vector de ataque aprovecha la falta de seguridad en las cámaras IP para obtener información sensible sobre logística militar.",
-    "url_imagen": "https://images.unsplash.com/photo-1637249796683-463fcf0bc9f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1OTk5Mjd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/russian-intelligence-hacks-ip-cameras.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:russian intelligence hacks ip cameras to spy on military logistics across nato states and ukraine",
-    "ttps": [
-      {
-        "id": "T1134",
-        "name": "Access Token Manipulation no se menciona, sin embargo, se puede inferir que se utilizó:"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1213",
-        "name": "Exploitation of Remote Services"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
       }
     ],
     "iocs": {}
