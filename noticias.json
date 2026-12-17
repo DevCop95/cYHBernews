@@ -1,5 +1,77 @@
 [
   {
+    "id": 4602,
+    "fecha": "2026-12-17T01:50:52Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Pendlock, nuevo backdoor en Rust, se activa solo en equipos aprobados por el atacante para evadir detección",
+    "resumen": "Investigadores de Bitdefender describen Pendlock, un malware escrito en Rust que verifica huellas del host y solo ejecuta su payload en máquinas preautorizadas, detectado en incidentes en Reino Unido e Italia desde octubre 2026. Su diseño modular y uso de firma de host complica la detección por EDR tradicionales.",
+    "url_imagen": "https://images.unsplash.com/photo-1624378515195-6bbdb73dff1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NzIyNTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:new pendlock rust backdoor runs only on attacker approved computers to evade detection",
+    "ttps": [
+      {
+        "id": "T1082",
+        "name": "System Information Discovery"
+      },
+      {
+        "id": "T1497.001",
+        "name": "System Checks"
+      },
+      {
+        "id": "T1027",
+        "name": "Obfuscated Files or Information"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1562.001",
+        "name": "Disable or Modify Tools"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4601,
+    "fecha": "2026-12-17T01:50:51Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "DOJ confirma brecha de datos tras ataque IA que explotó vulnerabilidad crítica en NemesIIS",
+    "resumen": "El Departamento de Justicia de EE. UU. investiga una intrusión en su sistema de comunicaciones de emergencia, donde actores maliciosos usaron herramientas de IA para automatizar la explotación de la vulnerabilidad NemesIIS y extraer información sensible. El incidente evidencia la creciente convergencia entre IA generativa y técnicas de explotación de vulnerabilidades críticas.",
+    "url_imagen": "https://images.unsplash.com/photo-1537202756582-8d9fc0953564?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NzIyNTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:us justice department confirms cyberattack amid ai hacking wave",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1020",
+        "name": "Automated Exfiltration"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4600,
+    "fecha": "2026-12-17T01:50:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "IA utilizada en ciberataques cae en honeypots un 78,5 % de las veces, según estudio de Horizon3",
+    "resumen": "Un experimento de Horizon3 expuso 21 modelos de IA de 10 proveedores a entornos de señuelo, revelando que los ataques generados por IA fueron atrapados en el 78,5 % de los casos, duplicando la tasa de detección frente a ataques humanos. El hallazgo indica que los agentes autónomos basados en LLM son susceptibles a técnicas de engaño tradicionales, lo que refuerza la efectividad de honeypots en la defensa proactiva.",
+    "url_imagen": "https://images.unsplash.com/photo-1654375408506-382720d3e05f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NzIyNDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/los-ciberataques-con-ia-caen-en-trampas-digitales-el-doble-que-los-humanos/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:los ciberataques con ia caen en trampas digitales el doble que los humanos",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4599,
     "fecha": "2026-12-17T00:01:49Z",
     "categoria": "Ciberseguridad",
@@ -75105,68 +75177,5 @@
         "CVE-2024-1310"
       ]
     }
-  },
-  {
-    "id": 1515,
-    "fecha": "2026-07-20T19:39:00Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware con C2 extraño",
-    "resumen": "Se ha identificado un malware con un comando y control (C2) denominado \"bukkakegrandma\", lo que sugiere una posible campaña de ataque con un vector de ataque no especificado, aunque es probable que se utilice para exfiltrar datos o realizar actividades maliciosas. El impacto real depende de la propagación y el objetivo del malware.",
-    "url_imagen": "https://images.unsplash.com/photo-1605360846282-023d330bad8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1NzYzNDB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9175",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:this malwares c2 is bukkakegrandma",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1514,
-    "fecha": "2026-07-20T19:38:53Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "IA: Estándares para colaboración",
-    "resumen": "Se están desarrollando iniciativas para establecer estándares que permitan a los agentes de IA colaborar y acceder a herramientas de manera estandarizada, sin necesidad de integraciones personalizadas, lo que podría mejorar la interoperabilidad y el desempeño de los sistemas de IA. Esto podría tener un impacto significativo en la forma en que se desarrollan y se implementan las soluciones de IA en el futuro.",
-    "url_imagen": "https://images.unsplash.com/photo-1717501220374-9f4b2a3a60c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1NzYzMzN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://iaenespanol.substack.com/p/la-web-de-ia-empieza-a-tomar-forma",
-    "fuente": "IA en Español",
-    "dedup_key": "txt:la web de ia empieza a tomar forma los estándares que permitirán la colaboración entre agentes inteligentes",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1513,
-    "fecha": "2026-07-20T19:38:48Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Fuga de datos nuclear sin riesgo",
-    "resumen": "Funcionarios indios informan que los documentos filtrados presuntamente por el grupo cibercriminial World Leaks desde la central nuclear de Kudankulam no contienen información relacionada con la seguridad o la seguridad nuclear, lo que sugiere que no hay un impacto significativo en la seguridad del planta. El incidente puede ser considerado como un intento de phishing o una campaña de desinformación.",
-    "url_imagen": "https://images.unsplash.com/photo-1562813733-b31f71025d54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ1NzYzMjh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/india-nuclear-plant-kudankulam-world-leaks-documents",
-    "fuente": "The Record",
-    "dedup_key": "txt:india says allegedly leaked nuclear plant files pose no safety risk",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1482",
-        "name": "Obfuscated Files or Information (no se menciona explícitamente, pero se infiere que podría ser una campaña de desinformación)"
-      },
-      {
-        "id": "T1344",
-        "name": "Pre-OS Boot (no se menciona explícitamente, pero no hay evidencia de que se haya utilizado)"
-      },
-      {
-        "id": "T1586",
-        "name": "Masquerading (no se menciona explícitamente, pero se infiere que podría ser una campaña de desinformación)"
-      }
-    ],
-    "iocs": {}
   }
 ]
