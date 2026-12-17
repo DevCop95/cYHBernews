@@ -1,5 +1,69 @@
 [
   {
+    "id": 4628,
+    "fecha": "2026-12-17T18:01:45Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-147700 permite escritura de archivos con privilegios root en Lantronix EDS5000",
+    "resumen": "Un atacante no autenticado puede explotar el servicio dsrcts_server en el puerto TCP 8887 para crear o sobrescribir archivos bajo /var/run/ mediante enlaces simbólicos, obteniendo control de nivel root. Se recomienda actualizar el firmware a la versión 2.3.0.1R1 y aislar los dispositivos detrás de firewalls.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1MzA1MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-147700",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-147700"
+      ]
+    }
+  },
+  {
+    "id": 4627,
+    "fecha": "2026-12-17T18:01:39Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Agentes de IA en empresas Fortune 500 pueden recibir paquetes maliciosos sin comprometer repositorios",
+    "resumen": "Investigadores revelan un nuevo vector de ataque a la cadena de suministro que permite inyectar código malicioso en agentes de IA de grandes corporaciones sin modificar repositorios ni interacción humana, explotando habilidades de los agentes.",
+    "url_imagen": "https://images.unsplash.com/photo-1793623794326-655498bacbdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1MzA0OTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:ai agents at fortune 500 firms download researcher planted packages in supply chain experiment",
+    "ttps": [
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      },
+      {
+        "id": "T1608.001",
+        "name": "Upload Malware"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4626,
+    "fecha": "2026-12-17T18:01:35Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-154269 permite divulgación de datos en JSON:API de Drupal",
+    "resumen": "La falla de control de acceso en el módulo JSON:API del núcleo de Drupal expone información sensible a atacantes sin autenticación, con explotación activa confirmada. Se recomienda actualizar inmediatamente a las versiones corregidas (10.6.24, 11.4.15, 11.5.1, 12.0.1) o desactivar el módulo temporalmente.",
+    "url_imagen": "https://images.unsplash.com/photo-1689608170538-7cee8b22dac0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1MzA0OTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-en-el-modulo-jsonapi-del-nucleo-de-drupal",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-154269",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-154269"
+      ]
+    }
+  },
+  {
     "id": 4625,
     "fecha": "2026-12-17T17:59:37Z",
     "categoria": "Ciberseguridad",
@@ -74958,77 +75022,6 @@
         "name": "Unsecured Credentials"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1542,
-    "fecha": "2026-07-21T16:20:00Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Detección de Portal Captivo",
-    "resumen": "Se ha detectado tráfico irregular relacionado con la detección de portales captivos, específicamente a través de la URL \"http://detectportal.firefox.com\", lo que sugiere una actividad de reconocimiento de redes en lugar de un ataque directo. Este tráfico puede ser utilizado por herramientas como las de Mozilla Firefox para detectar la presencia de portales captivos, que son páginas web que se muestran cuando un dispositivo se conecta a una red Wi-Fi que requiere autenticación.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064548016-0b5c13ca2c85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2NTA4MDB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://isc.sans.edu/diary/rss/33172",
-    "fuente": "SANS ISC",
-    "dedup_key": "txt:captive portal detection tue jul 21st",
-    "ttps": [
-      {
-        "id": "T1189",
-        "name": "Network Scanning"
-      },
-      {
-        "id": "T1189.001",
-        "name": "Network Scanning: TCP Connect Scan (no se menciona explícitamente, pero se infiere que se está realizando un escaneo de red para detectar portales captivos)"
-      },
-      {
-        "id": "T1595",
-        "name": "Active Scanning"
-      },
-      {
-        "id": "T1595.002",
-        "name": "Active Scanning: Network Mapping (no se menciona explícitamente, pero se infiere que se está realizando un mapeo de la red para detectar portales captivos)"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      }
-    ],
-    "iocs": {
-      "domain": [
-        "detectportal.firefox.co",
-        "detectportal.firefox.com"
-      ],
-      "url": [
-        "http://detectportal.firefox.co&#xd;"
-      ]
-    }
-  },
-  {
-    "id": 1541,
-    "fecha": "2026-07-21T16:19:55Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Lecciones de Code Red",
-    "resumen": "El gusano Code Red, que surgió hace 25 años, ofrece lecciones valiosas sobre la seguridad en la era de la inteligencia artificial (IA), ayudando a las organizaciones a navegar los riesgos asociados con la IA. La experiencia con Code Red y otros ataques puede informar estrategias de seguridad para mitigar vulnerabilidades y ataques en entornos de IA.",
-    "url_imagen": "https://images.unsplash.com/photo-1660644807802-497b674c6ac2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2NTA3OTV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/25-years-after-code-red-what-the-worm-era-can-teach-us-about-ai-security-2",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:25 years after code red what the worm era can teach us about ai security",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1540,
-    "fecha": "2026-07-21T16:19:49Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Cierre de brechas de identidad",
-    "resumen": "Los ataques a infraestructuras críticas a menudo comienzan con credenciales robadas, dispositivos comprometidos o cuentas de confianza, por lo que es crucial implementar un enfoque de Zero Trust que verifique tanto las identidades de los usuarios como la confiabilidad de los dispositivos antes de conceder acceso a sistemas críticos. Esto puede ayudar a prevenir ataques como phishing y malware que aprovechan vulnerabilidades de autenticación.",
-    "url_imagen": "https://images.unsplash.com/photo-1650303923845-fea02ee7a52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2NTA3OTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/closing-the-identity-gaps-in-critical-infrastructure-security/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:closing the identity gaps in critical infrastructure security",
-    "ttps": [],
     "iocs": {}
   }
 ]
