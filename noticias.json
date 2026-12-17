@@ -1,5 +1,88 @@
 [
   {
+    "id": 4635,
+    "fecha": "2026-12-17T22:18:06Z",
+    "categoria": "IA",
+    "severidad": "INFO",
+    "titulo": "Criptanalista publica ataque contra ECC que podría comprometer P-256 y secp256k1 usando GPT-6.3 Astra",
+    "resumen": "El nuevo método de Eike Kiltz reduce significativamente la complejidad del ataque a curvas elípticas, superando el umbral de Pollard’s rho y amenazando la seguridad de P-256 y secp256k1; el trabajo se apoya en GPT-6.3 Astra para la generación de heurísticas y pruebas.",
+    "url_imagen": "https://images.unsplash.com/photo-1775185172785-4bbd6b0fc8f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1NDU4ODZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+    "fuente": "Schneier on Security",
+    "dedup_key": "txt:new cryptanalytic results against ecc",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4634,
+    "fecha": "2026-12-17T22:18:04Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Código chino detectado en Platform One del Ejército EE.UU. revela brecha de suministro crítico",
+    "resumen": "Análisis de inteligencia muestra inserción de componentes maliciosos de origen chino en la infraestructura de Platform One, comprometiendo la cadena de suministro de software y potencialmente permitiendo acceso no autorizado a entornos de desarrollo de la Fuerza Aérea. La vulnerabilidad subraya la necesidad de reforzar la verificación de integridad de artefactos y aplicar SAST/DAST continuo.",
+    "url_imagen": "https://images.unsplash.com/photo-1607428899307-ccc89f148912?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1NDU4ODV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:what we missed chinese code found in air force s platform one",
+    "ttps": [
+      {
+        "id": "T1195.001",
+        "name": "Compromise Software Dependencies and Development Tools"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4633,
+    "fecha": "2026-12-17T22:18:02Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Booking.com alerta sobre brecha en proveedor externo que expuso datos de verificación de identidad",
+    "resumen": "La plataforma detectó una filtración en el servicio de verificación de identidad de un tercero, comprometiendo documentos de identificación y datos personales de usuarios. El incidente aumenta el riesgo de fraude de identidad y requiere revisión de los controles de terceros.",
+    "url_imagen": "https://images.unsplash.com/photo-1618335829737-2228915674e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1NDU4ODJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:booking com warns of third party breach exposing id verification data",
+    "ttps": [],
+    "iocs": {
+      "domain": [
+        "booking.com"
+      ]
+    }
+  },
+  {
+    "id": 4632,
+    "fecha": "2026-12-17T22:18:00Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Critical CVE-2026-137554 permite modificación de certificados en 389 Directory Server de Red Hat",
+    "resumen": "Vulnerabilidad crítica en 389-ds-base permite a un atacante remoto no autenticado alterar el almacén de confianza NSS y suplantar identidades o provocar DoS mediante operaciones LDAP no autorizadas. Se requiere aplicar los parches RHSA-2026:116552 y RHSA-2026:116551 y restringir el acceso de red al servicio LDAP.",
+    "url_imagen": "https://images.unsplash.com/photo-1592609930961-219235eded71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1NDU4ODB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-389-directory-server-de-red-hat",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-137554,cve-2026-18663",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1110.001",
+        "name": "Password Guessing"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-137554",
+        "CVE-2026-18663"
+      ]
+    }
+  },
+  {
     "id": 4631,
     "fecha": "2026-12-17T21:01:52Z",
     "categoria": "Ciberseguridad",
@@ -74891,106 +74974,6 @@
     "enlace_original": "https://www.darkreading.com/application-security/finding-and-prioritizing-vulnerabilities-no-easy-task",
     "fuente": "Dark Reading",
     "dedup_key": "txt:using llms to find and prioritize vulnerabilities is no easy task",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1549,
-    "fecha": "2026-07-21T22:00:41Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidad en Hide My Email",
-    "resumen": "Apple ha corregido una vulnerabilidad en su servicio Hide My Email que permitía exponer las direcciones de correo electrónico reales de los usuarios en los registros de correo, lo que comprometía la privacidad garantizada por la función. La vulnerabilidad fue reportada por Tyler Murphy y corregida por Apple el 3 de julio de 2026.",
-    "url_imagen": "https://images.unsplash.com/photo-1761497039673-83fea602ae8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2NzEyNDN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/apple-fixes-hide-my-email-bug-that.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:apple fixes hide my email bug that exposed real addresses in mail logs",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1548,
-    "fecha": "2026-07-21T19:13:26Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "IA de Google absorbe tráfico web",
-    "resumen": "La integración de la IA de Google, específicamente con Gemini en el Modo IA, está cambiando la forma en que los usuarios interactúan con el buscador, aumentando el tiempo de permanencia en la plataforma y reduciendo la necesidad de salir de ella para visitar otros sitios web, lo que puede tener un impacto significativo en la visibilidad y el tráfico de otros sitios web. Esto se debe a que los usuarios pasan más tiempo en Modo IA y escriben consultas más largas, lo que reduce la necesidad de clics en enlaces externos.",
-    "url_imagen": "https://images.unsplash.com/photo-1696258686286-1191184126aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2NjEyMDZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/robotica-e-ia/esta-diezmando-trafico-busqueda-asi-como-ia-google-esta-absorbiendo-al-resto-internet",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:está diezmando el tráfico de búsqueda así es como la ia de google está absorbiendo al resto de internet",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "blog.cloudflare.com",
-        "platform.instagram.com",
-        "wikimediafoundation.org",
-        "www.growth-memo.com",
-        "www.nytimes.com",
-        "www.seroundtable.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://blog.google/products-and-platforms/products/search/ai-search-driving-more-queries-higher-quality-clicks/",
-        "https://i.blogs.es/64625e/clickhere/375_142.jpeg",
-        "https://i.blogs.es/941484/sub/1024_682.jpeg",
-        "https://i.blogs.es/941484/sub/500_333.jpeg",
-        "https://i.blogs.es/941484/sub/840_560.jpeg",
-        "https://i.blogs.es/d4af22/google-buscador-ai-overviews/1024_2000.jpeg",
-        "https://wikimediafoundation.org/news/2025/10/17/new-user-trends-on-wikipedia/",
-        "https://www.growth-memo.com/p/what-our-ai-mode-user-behavior-study",
-        "https://www.nytimes.com/2026/05/20/business/media/vox-media-james-murdoch-sale.html",
-        "https://www.nytimes.com/2026/07/20/technology/google-ai-open-web.html?unlocked_article_code=1.zFA.7A4y.kcG9Q_Hnu0C-&smid=bs-share",
-        "https://www.seroundtable.com/pew-google-ai-overviews-39808.html"
-      ]
-    }
-  },
-  {
-    "id": 1547,
-    "fecha": "2026-07-21T19:13:20Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Ataque AI: Jailbreaks ofensivos",
-    "resumen": "Un actor ruso, \"Trim\", ha desmantelado modelos de inteligencia artificial (IA) de vanguardia y los ha integrado con herramientas de seguridad ofensiva, creando una plataforma de ataque avanzada. Esto permite a los atacantes potencialmente explotar vulnerabilidades y lanzar ataques más sofisticados, como phishing o ataques de malware, utilizando la capacidad de procesamiento de lenguaje natural de los modelos de IA.",
-    "url_imagen": "https://images.unsplash.com/photo-1718241905673-a81786aaa609?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2NjEyMDF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyber-risk/hacker-ai-jailbreaks-offensive-attack-platform",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:hacker turns ai jailbreaks into offensive attack platform",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1583.001",
-        "name": "Acquire Infrastructure: Virtual Private Server (no se menciona explícitamente, pero se puede inferir que los atacantes necesitan infraestructura para alojar sus herramientas de ataque avanzadas, aunque no es claro si es un VPS específicamente)"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1546,
-    "fecha": "2026-07-21T19:13:15Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en AWS Kiro",
-    "resumen": "Una página web con texto oculto podía hacer que Kiro, la IDE de codificación de AWS, reescribiera su propio archivo de configuración y ejecutara código de un atacante en la máquina de un desarrollador, sin requerir aprobación, lo que permitía la ejecución remota de código. La vulnerabilidad ha sido parcheada por AWS.",
-    "url_imagen": "https://images.unsplash.com/photo-1504139969750-3244f9258fce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ2NjExOTV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/aws-kiro-flaw-let-poisoned-web-page.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:aws kiro flaw let a poisoned web page rewrite its config and run code",
     "ttps": [],
     "iocs": {}
   }
