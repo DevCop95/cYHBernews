@@ -1,5 +1,88 @@
 [
   {
+    "id": 4671,
+    "fecha": "2026-12-18T19:53:20Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-128897 permite SSRF crítico en Secomea GateManager versiones 11.9.626463021 y anteriores",
+    "resumen": "La vulnerabilidad Server-Side Request Forgery (CVSS 10.0) permite a un atacante forzar peticiones desde el servidor comprometido hacia recursos internos o externos, facilitando escalada de privilegios y exfiltración de datos. Afecta a todas las instalaciones de GateManager 11.9.626463021 y versiones previas, requiriendo parche inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1751448555253-f39c06e29d82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2MjM2MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-128897",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-128897",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-128897"
+      ]
+    }
+  },
+  {
+    "id": 4670,
+    "fecha": "2026-12-18T19:53:16Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidades críticas en dispositivos Cisco y Barracuda Edge son explotadas según catálogo CISA",
+    "resumen": "CISA incluye fallas de alta severidad en equipos de borde de Cisco y Barracuda en su lista de vulnerabilidades explotadas, obligando a organizaciones a aplicar parches o reemplazar hardware para mitigar riesgos de acceso remoto y ejecución de código.",
+    "url_imagen": "https://images.unsplash.com/photo-1583695477819-357b45d15825?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2MjM1OTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:max severity cisco barracuda edge device flaws under attack",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4669,
+    "fecha": "2026-12-18T19:53:12Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Cinco vulnerabilidades críticas, incluido CVE-2026-135904, afectan a FUEL CMS 1.4 de Daylight Studio",
+    "resumen": "INCIBE ha divulgado cuatro CVE que permiten inyección SQL, XSS almacenado y reflejado, y XSS basado en HTML en FUEL CMS 1.4; un atacante autenticado puede ejecutar código arbitrario, robar datos o secuestrar sesiones. No existe parche disponible, por lo que se recomienda aislamiento inmediato y revisión de controles de entrada.",
+    "url_imagen": "https://images.unsplash.com/photo-1596397125864-8d99cd4af8fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2MjM1OTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-fuel-cms-de-daylight-studio",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:multiples vulnerabilidades en fuel cms de daylight studio",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing Link"
+      },
+      {
+        "id": "T1566.003",
+        "name": "Spearphishing via Service"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-135904",
+        "CVE-2026-135905",
+        "CVE-2026-135906",
+        "CVE-2026-135907"
+      ]
+    }
+  },
+  {
     "id": 4668,
     "fecha": "2026-12-18T18:02:08Z",
     "categoria": "Ciberseguridad",
@@ -74948,94 +75031,6 @@
         "https://www.newscientist.com/article/2580374-ais-solution-to-87-year-old-riddle-takes-mathematicians-by-surprise/",
         "https://www.qmul.ac.uk/maths/profiles/sahaa.html",
         "https://www.york.ac.uk/maths/people/chris-bowman/"
-      ]
-    }
-  },
-  {
-    "id": 1588,
-    "fecha": "2026-07-23T08:23:17Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "Substack contra IA",
-    "resumen": "Substack incorpora herramientas para detectar contenido generado con IA, sumándose a la tendencia de empresas como Meta, YouTube y TikTok en la lucha contra la generación de contenido sintético. Esto refleja un esfuerzo por mantener la confianza digital y autenticidad en la información compartida en sus plataformas.",
-    "url_imagen": "https://images.unsplash.com/photo-1718241905439-3562f088758d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3OTQ5OTd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://iaenespanol.substack.com/p/substack-apuesta-por-detectar-contenido",
-    "fuente": "IA en Español",
-    "dedup_key": "txt:substack apuesta por detectar contenido generado con ia y abre un nuevo frente en la economía de la confianza digital",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1587,
-    "fecha": "2026-07-23T08:23:11Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Trojan Brasileño Ataca Portugal",
-    "resumen": "Un troyano bancario brasileño se está propagando activamente en Portugal, aprovechando que las empresas portuguesas comparten el mismo idioma nativo que los hackers brasileños, lo que las convierte en objetivos fáciles. El ataque puede aprovecharse de la confianza y la familiaridad con el idioma para realizar phishing y otros tipos de ataques dirigidos.",
-    "url_imagen": "https://images.unsplash.com/photo-1659274270360-eaa4475d5557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3OTQ5OTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/brazilian-banking-trojan-spreading-portugal",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:brazilian banking trojan actively spreading in portugal",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1586",
-        "name": "File Deletion (no se menciona explícitamente, pero es común en ataques de troyanos)"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1586,
-    "fecha": "2026-07-23T08:23:05Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en SmartConsole",
-    "resumen": "Check Point ha lanzado actualizaciones de seguridad para abordar múltiples vulnerabilidades en productos de gestión de seguridad y Multi-Domain Management (MDSM), incluyendo una falla crítica (CVE-2026-16232, CVSS score: 9.3) que permite un bypass de autenticación en el proceso de inicio de sesión de SmartConsole, permitiendo acceso de administrador completo. Esta vulnerabilidad está siendo explotada activamente en el wild.",
-    "url_imagen": "https://images.unsplash.com/photo-1730724620330-1751d9a4a6f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3OTQ5ODZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/check-point-patches-exploited.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-16232",
-    "ttps": [
-      {
-        "id": "T1550",
-        "name": "Use of Known Vulnerabilities"
-      },
-      {
-        "id": "T1550.002",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1110",
-        "name": "Brute Force"
-      },
-      {
-        "id": "T1133",
-        "name": "External Remote Services"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-16232"
       ]
     }
   }
