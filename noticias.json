@@ -1,5 +1,85 @@
 [
   {
+    "id": 4674,
+    "fecha": "2026-12-18T21:02:09Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-155222: SSRF en Amazon Deep Java Library permite acceso a metadata de nube",
+    "resumen": "La vulnerabilidad permite a un actor controlar una URL de artefacto y forzar peticiones a destinos internos, incluido el servicio de metadatos de instancias cloud, obteniendo información de alcance y respuestas. La mitigación consiste en actualizar a la versión 0.37.0 o superior, que bloquea destinos no públicos para HTTP/HTTPS.",
+    "url_imagen": "https://images.unsplash.com/photo-1619168145709-66767177bbab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2Mjc3Mjl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/527603",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-155222",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-155222"
+      ]
+    }
+  },
+  {
+    "id": 4673,
+    "fecha": "2026-12-18T21:02:04Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Ciberataques contra Orlen y Tauron interrumpen ventas en estaciones de servicio",
+    "resumen": "Dos grupos energéticos polacos sufrieron intrusiones que paralizaron los sistemas de punto de venta y potencialmente expusieron datos de clientes y operacionales; el incidente sugiere uso de malware de tipo ransomware o acceso no autorizado a redes internas.",
+    "url_imagen": "https://images.unsplash.com/photo-1612534526511-dd27833d6e50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2Mjc3MjR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:polish energy giants hit by cyberattacks disrupting gas station sales",
+    "ttps": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4672,
+    "fecha": "2026-12-18T21:02:00Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-143945 en Node.js permite RCE vía JSON.parse()",
+    "resumen": "Se detectó una corrupción de memoria en la función JSON.parse() del motor V8 de Node.js 26.x-26.15.0, que permite a un atacante remoto ejecutar código arbitrario o provocar denegación de servicio. La mitigación requiere actualizar a Node.js 26.15.1 o versiones alfa 27.0.0-alpha.0.4.0.",
+    "url_imagen": "https://images.unsplash.com/photo-1592609930961-219235eded71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2Mjc3MjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/corrupcion-de-memoria-en-nodejs",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-143945",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1546.001",
+        "name": "Change Default File Association"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-143945"
+      ]
+    }
+  },
+  {
     "id": 4671,
     "fecha": "2026-12-18T19:53:20Z",
     "categoria": "Ciberseguridad",
@@ -74959,79 +75039,5 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 1591,
-    "fecha": "2026-07-23T11:05:56Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad RefluXFS en Linux",
-    "resumen": "La vulnerabilidad RefluXFS (CVE-2026-64600) permite a un usuario local no privilegiado sobrescribir archivos propiedad de root en un sistema de archivos XFS y obtener acceso persistente de root, afectando instalaciones predeterminadas de Red Hat Enterprise Linux y derivados. El vector de ataque aprovecha una condición de carrera en el núcleo de Linux.",
-    "url_imagen": "https://images.unsplash.com/photo-1705579605556-c0ebe229b5f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4MDQ3NTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/nine-year-old-refluxfs-linux-flaw-gives.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-64600",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-64600"
-      ]
-    }
-  },
-  {
-    "id": 1590,
-    "fecha": "2026-07-23T11:05:48Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Ataques web crecen 32%",
-    "resumen": "Los ataques al vector web han aumentado un 32% en el primer semestre de 2026, según un informe de Transparent Edge, con un enfoque creciente hacia el sector B2B, lo que sugiere un cambio en los vectores de ataque y una mayor necesidad de medidas de seguridad en este sector. El informe se basa en datos de una red que sostiene más de 20.000 sitios y aplicaciones.",
-    "url_imagen": "https://images.unsplash.com/photo-1590865948290-0b718c33d28e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4MDQ3NDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/los-ataques-al-vector-web-crecen-un-32-en-el-primer-semestre-de-2026-y-se-redistribuyen-hacia-el-b2b/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:los ataques al vector web crecen un 32 en el primer semestre de 2026 y se redistribuyen hacia el b2b",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1589,
-    "fecha": "2026-07-23T08:23:22Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "IA refuta conjetura matemática",
-    "resumen": "Un matemático de Harvard utilizó el modelo de lenguaje Fable 5, desarrollado por Anthropic, para refutar la conjetura de Jacobi, una teoría matemática que llevaba casi 90 años sin demostrarse. La conjetura planteaba que un determinado tipo de función matemática también podría funcionar a la inversa, pero gracias a la ayuda de la IA, se ha demostrado que esto no es posible.",
-    "url_imagen": "https://images.unsplash.com/photo-1678957949479-b1e876bee3f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3OTUwMDJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/robotica-e-ia/verdad-necesitamos-matematicos-fable-5-ayuda-a-refutar-conjetura-casi-siglo",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:de verdad necesitamos tantos matemáticos fable 5 ayuda a refutar una conjetura de casi un siglo",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "es.wikipedia.org",
-        "ivanfesenko.org",
-        "platform.instagram.com",
-        "unsplash.com",
-        "www.newscientist.com",
-        "www.qmul.ac.uk",
-        "www.xataka.com",
-        "www.york.ac.uk"
-      ],
-      "url": [
-        "https://alpo.ge/",
-        "https://i.blogs.es/038305/feynman/1024_682.jpeg",
-        "https://i.blogs.es/038305/feynman/500_333.jpeg",
-        "https://i.blogs.es/038305/feynman/840_560.jpeg",
-        "https://i.blogs.es/746fde/estudiantes-matematicas/375_142.jpeg",
-        "https://i.blogs.es/ce5364/matematicas-ia/1024_2000.jpeg",
-        "https://i.blogs.es/d16027/captura-de-pantalla-2026-07-21-a-las-12.42.06/1024_2000.png",
-        "https://i.blogs.es/d16027/captura-de-pantalla-2026-07-21-a-las-12.42.06/1366_2000.png",
-        "https://i.blogs.es/d16027/captura-de-pantalla-2026-07-21-a-las-12.42.06/450_1000.png",
-        "https://i.blogs.es/d16027/captura-de-pantalla-2026-07-21-a-las-12.42.06/650_1200.png",
-        "https://ivanfesenko.org/",
-        "https://unsplash.com/es/fotos/estudiante-escribiendo-ecuaciones-complejas-en-una-pizarra-bdB7uddLq5o",
-        "https://www.newscientist.com/article/2580374-ais-solution-to-87-year-old-riddle-takes-mathematicians-by-surprise/",
-        "https://www.qmul.ac.uk/maths/profiles/sahaa.html",
-        "https://www.york.ac.uk/maths/people/chris-bowman/"
-      ]
-    }
   }
 ]
