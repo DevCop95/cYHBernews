@@ -1,5 +1,88 @@
 [
   {
+    "id": 4647,
+    "fecha": "2026-12-18T05:40:35Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "PHP corrige dos vulnerabilidades críticas de ejecución remota en Apache mod_php",
+    "resumen": "La actualización de seguridad de PHP soluciona dos fallos críticos (CVE-2026-xxxx y CVE-2026-yyyy) que permitían a atacantes no autenticados ejecutar código arbitrario en servidores Apache con mod_php habilitado. La mitigación requiere aplicar los parches en todas las instancias afectadas para evitar compromisos de integridad y disponibilidad.",
+    "url_imagen": "https://images.unsplash.com/photo-1580863651132-bc3149992f01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1NzI0MzV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:php fixes two critical rce flaws in apache mod php",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4646,
+    "fecha": "2026-12-18T05:40:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidades críticas CVE-2026-134905 y CVE-2026-146410 permiten acceso total a routers Tenda HG15",
+    "resumen": "Las credenciales codificadas y una puerta trasera pre-auth permiten a un atacante remoto obtener privilegios de administrador y modificar reglas de firewall, exponiendo un servicio Telnet con acceso root. Afecta a dispositivos de telecomunicaciones desplegados globalmente, sin mitigación disponible.",
+    "url_imagen": "https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1NzI0MzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-134905,cve-2026-146410",
+    "ttps": [],
+    "iocs": {
+      "domain": [
+        "www.tendacn.com"
+      ],
+      "url": [
+        "https://www.tendacn.com/support/office"
+      ],
+      "cve": [
+        "CVE-2026-134905",
+        "CVE-2026-146410"
+      ]
+    }
+  },
+  {
+    "id": 4645,
+    "fecha": "2026-12-18T05:40:29Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-138442 en ServiceNow AI Platform permite ejecución de código sin autenticación",
+    "resumen": "La falla de escape de sandbox (CVSS 9.3) permite a un actor no autenticado evadir las restricciones de scripts y ejecutar código arbitrario en instancias afectadas del ServiceNow AI Platform, exponiendo datos y procesos críticos. ServiceNow ha publicado parches para mitigar la vulnerabilidad y recomienda su aplicación inmediata.",
+    "url_imagen": "https://images.unsplash.com/photo-1666615435088-4865bf5ed3fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1NzI0MzB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-138442",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1497.001",
+        "name": "System Checks"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1546.003",
+        "name": "Windows Management Instrumentation Event Subscription"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-138442"
+      ]
+    }
+  },
+  {
     "id": 4644,
     "fecha": "2026-12-18T03:01:48Z",
     "categoria": "Ciberseguridad",
@@ -74923,122 +75006,5 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 1562,
-    "fecha": "2026-07-22T11:04:36Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Robo de identidad por phishing",
-    "resumen": "Un caso de robo de identidad se produjo después de que la víctima proporcionó un código de autenticación de dos factores a un estafador, lo que permitió al atacante tomar el control de su dirección de correo electrónico, destacando la importancia de la seguridad de las cuentas de correo electrónico como punto de fallo crítico en la protección de la identidad en línea. El ataque se inició con un mensaje de texto engañoso que manipuló a la víctima para que revelara información sensible.",
-    "url_imagen": "https://images.unsplash.com/photo-1618060931775-18ed14951776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3MTgyNzZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/07/first-person-identity-theft-story.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:first person identity theft story",
-    "ttps": [
-      {
-        "id": "T1626",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1626.002",
-        "name": "Spearphishing via SMS"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1556",
-        "name": "Session Hijacking"
-      },
-      {
-        "id": "T1114",
-        "name": "Email Collection"
-      }
-    ],
-    "iocs": {
-      "domain": [
-        "tech.yahoo.com"
-      ],
-      "url": [
-        "https://tech.yahoo.com/cybersecurity/articles/stranger-used-one-text-message-140003797.html"
-      ]
-    }
-  },
-  {
-    "id": 1560,
-    "fecha": "2026-07-22T08:20:25Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Breach en Chick-fil-A",
-    "resumen": "La cadena de restaurantes de comida rápida estadounidense Chick-fil-A ha sufrido una brecha de datos después de una serie de ataques de credential stuffing, lo que ha permitido a los atacantes acceder a cuentas de clientes. El ataque aprovecha la reutilización de credenciales en diferentes plataformas, resaltando la importancia de la autenticación de dos factores y la gestión de contraseñas.",
-    "url_imagen": "https://images.unsplash.com/photo-1654498770512-c9045a3b6be0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3MDg0MjV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/chick-fil-a-discloses-data-breach-after-credential-stuffing-attacks/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:chick fil a discloses data breach after credential stuffing attacks",
-    "ttps": [
-      {
-        "id": "T1110",
-        "name": "Brute Force"
-      },
-      {
-        "id": "T1557.001",
-        "name": "Use of Stolen or Fake Identity (Credential Stuffing)"
-      },
-      {
-        "id": "T1589",
-        "name": "Drive-by Compromise no se menciona, pero se puede inferir que el ataque aprovecha la reutilización de credenciales, por lo que se puede considerar:"
-      },
-      {
-        "id": "T1557",
-        "name": "Adversary-in-the-Middle"
-      },
-      {
-        "id": "T1557.001",
-        "name": "Use of Stolen or Fake Identity (Credential Stuffing)"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1558,
-    "fecha": "2026-07-22T08:20:15Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "MyPublicGPT: Huella digital en GSE",
-    "resumen": "MyPublicGPT es un servicio que proporciona a los usuarios una visión de su huella digital en los motores de búsqueda generativos basados en IA, permitiéndoles conocer qué información se encuentra disponible sobre ellos en estos sistemas. El servicio se está implementando en fases para los Perfiles Públicos en MyPublicInbox, permitiendo a los usuarios solicitar informes sobre su presencia en los Generative Search Engines (GSE).",
-    "url_imagen": "https://images.unsplash.com/photo-1567641091594-71640a68f847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3MDg0MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "http://www.elladodelmal.com/2026/07/mypublicgpt-tu-huella-digital-en-los.html",
-    "fuente": "El Lado Del Mal",
-    "dedup_key": "txt:mypublicgpt tu huella digital en los generative search engines basados en ia dentro de mypublicinbox",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "0xword.com",
-        "1.bp.blogspot.com",
-        "blogger.googleusercontent.com",
-        "elladodelmal.com",
-        "feeds.feedburner.com",
-        "mypublicinbox.com",
-        "www.elladodelmal.com",
-        "www.mypublicinbox.com"
-      ],
-      "url": [
-        "http://feeds.feedburner.com/ElLadoDelMal",
-        "https://0xWord.com",
-        "https://1.bp.blogspot.com/-wPU2d-hy3rM/XiyVNgM4kGI/AAAAAAAAy70/Pk1IP6-v7bQLVUNL2iWneVOgRP494eWrACLcBGAsYHQ/s640/MPICHemaalonso.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6sYQoZwEyNzVaUf0obxCPflIbSuhDgXLrBB5IRKeDg3w-YnCVvBug6oP06Z53y5eQUWaq10v1mtsKILspNU5KDC-UdxZsEKf9F_dWbB6c3kKvDHgb-Mynygm5A22a7FI4kb3ywjE-41sViBIcFMM77wz3RU3ZKC65D-6wa_ZLdYhlB4QSTBlO/w640-h294/Playbook7.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLFiDevcPoBWGgEEXRUKDs_owDktDRtiSZnIQ53DphEQ9FGscQ3e7iLIZWIY8qmISCyO9dGixF749Lhvi_lGNkkb14s9diPpDap3YWrRzsGhHNi54hA0gAwzoFdoz7KAHMazTwRDAjqVAvMI9EY907ev0-NtpZHTthyphenhyphen6IGRgyATCxPVPw22Xe8/w640-h352/Playbook_11.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLmNZyBupL-zUFx3zMQG0Q5qPwDJJWmb4b_KLvhfzSML-nFsrSqxYRSFnZPXXcJ5J1fYkOAEI5DQwvDEtESfv7cPqpfs2zNiPLTYTQRrHhwPyhhzlK-8CalI6lWy-XiWtZB3RfjsG5pzNKF2SIoqcGNepRFrDP6Kz5V8LxhXf1OI7aJ1nDi_fv/w640-h338/Playbook5.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhf7P_4w9BAlnoXLbp3S1_SpsJ1ZGI0lTfx_gkIZ6AmUdev0-188VPPtaQKzaAFGzzIPJu3teehZ5ctdiV3N6qLGPeUru11F3-LhX3U8HNiULLtssBsM0al2DMPJuvLlRlwoiKCZ5T_Jh7JjyY05VovQ1HO6pjo0MJG7pDNMVMu2VQXzPX7T8Lu/w393-h400/Playbook2.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqPxQgkV-OI_7pqQOxRgH5Xnm4br7epDLEiNcDLG4r-RLjbNU3dP7LzXY-Tul-TQW8T_3YJI6ub4hnKXdIl72HhkKqWQcwpqthFmHKILLhJ-u_huKOQlhO5jMaPJZJgajvZ6qvD8e9r9qUCxD1ItsIZIglwsu1R0RCwxs9B2WeuBB-NevvV0vc/w640-h484/Playbook4.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuLREUiVU5WEOjfeVjtbMNn-qo6tZCCBvtxMmV5mfAajSYaMfvLel6EgnQXly4GNXQecQGoENmChQVf66ACv0acqVMquGlxUXxc0r1eUR8guMSJABr0GMkjswENdmM1YRmbnK5rmJlPTRGj9Nj51lsNko5CmQ1De3b3FWVl5TdT8TqHynt81UF/w640-h476/Playbook6.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7JXXCMJ12NDub9ME1nH3YrZKhbu_lt80S85w5lUDzRiKPS7i58vY4gYRiXuLQ9DVJponWg0kTk-IMmLOd1wfEH_LbA_c6e-1kFgeeEVeWpG5T_n5MqvZ0AyU6PHg2k1G4wgcn43qAyyrMdBEdPKt1zKo8_GPt47W7bR2vKwYZ9HsG-kK-0eUv/w640-h488/Playbook3.jpg",
-        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTjkFBeW6FwJZaRF8t6awrTvQMjCGrM_VOI8f6L7MKOybUJqqoGU6weGBrL1uLf_fyW4_E0DXRhET4s9-6xfV5o7uBf0aNWDHWW8vTsknlCiozYeUjsC-8e3XfcSzu8n96ZqB9WTnaiFYS7o0IeU3AvMNeG0OotwOpicox7mt_YVJiRqU1bomv/w640-h410/PlayBook0.jpg",
-        "https://elladodelmal.com",
-        "https://www.elladodelmal.com/2025/07/sobre-ser-consejero-de-europa-press-y.html"
-      ]
-    }
   }
 ]
