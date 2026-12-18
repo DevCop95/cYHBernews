@@ -1,5 +1,79 @@
 [
   {
+    "id": 4652,
+    "fecha": "2026-12-18T09:02:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CISA incorpora tres CVE explotados al catálogo KEV, incluyendo CVE-2026-151754 de Barracuda Email Security Gateway",
+    "resumen": "CISA añadió tres vulnerabilidades activamente explotadas al catálogo KEV, forzando a las agencias federales a priorizar parches críticos bajo la BOD 26-04; los vectores incluyen inyección de comandos OS y autorización insuficiente.",
+    "url_imagen": "https://images.unsplash.com/photo-1664179212804-868bef932d5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1ODQ1MjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-133146,cve-2026-151754,cve-2026-154269",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      },
+      {
+        "id": "T1548",
+        "name": "Abuse Elevation Control Mechanism"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-133146",
+        "CVE-2026-151754",
+        "CVE-2026-154269"
+      ]
+    }
+  },
+  {
+    "id": 4651,
+    "fecha": "2026-12-18T09:01:58Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Ataque a 1Password mediante entrevista falsa roba datos de cuentas de clientes",
+    "resumen": "Un actor malicioso utilizó un token de desarrollador robado para inyectar código no revisado en un servicio de producción y extraer registros de cuentas de usuarios antes de que el equipo revertiera el despliegue; no se detectó acceso a los vaults cifrados ni a sus claves.",
+    "url_imagen": "https://images.unsplash.com/photo-1618060931775-18ed14951776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1ODQ1MTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:1password hack began with a fake job interview and led to customer account data theft",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1195.001",
+        "name": "Compromise Software Dependencies and Development Tools"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4650,
+    "fecha": "2026-12-18T09:01:55Z",
+    "categoria": "IA",
+    "severidad": "ALTA",
+    "titulo": "IA agente y DNS serán los principales vectores de ciberamenaza en 2027 según Infoblox",
+    "resumen": "Infoblox advierte que la proliferación de agentes de IA autónomos y su integración con DNS acelerará ataques de phishing dirigido, DDoS a agentes y el modelo BYOA, obligando a reforzar la monitorización de tráfico y controles de integridad.",
+    "url_imagen": "https://images.unsplash.com/photo-1770171323762-7b9a517a7094?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1ODQ1MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/la-ia-y-la-gestion-de-la-agentic-ai-principales-retos-ciberseguridad-2027/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:la ia y la gestion de la agentic ai principales retos ciberseguridad 2027",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4649,
     "fecha": "2026-12-18T06:02:29Z",
     "categoria": "Ciberseguridad",
@@ -74940,72 +75014,5 @@
         "https://www.nytimes.com/2026/07/21/technology/openai-attack-hugging-face.html"
       ]
     }
-  },
-  {
-    "id": 1569,
-    "fecha": "2026-07-22T16:18:00Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en Windmill",
-    "resumen": "Se ha detectado una vulnerabilidad de alta severidad (CVE-2026-29059) en la plataforma de desarrollo de código abierto Windmill, que permite a los atacantes leer archivos del servidor de forma arbitraria sin autenticación, mediante un ataque de travesía de ruta no autenticada en el endpoint \"get_log_file\". Esta vulnerabilidad tiene un puntaje CVSS de 7.5 y está siendo explotada activamente en el wild.",
-    "url_imagen": "https://images.unsplash.com/photo-1593407088324-762bb4a610e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3MzcwODB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/hackers-exploit-windmill-flaw-to-read.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-29059",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1213",
-        "name": "Exploitation for Client Execution no aplica en este caso, pero si T1204 y T1190, sin embargo, la técnica más relevante es:"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1083",
-        "name": "File and Directory Discovery"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-29059"
-      ]
-    }
-  },
-  {
-    "id": 1568,
-    "fecha": "2026-07-22T16:17:53Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Riesgo de Ransomware con GenAI",
-    "resumen": "La adopción de GenAI en empresas puede amplificar el riesgo de ataques de ransomware si los asistentes y agentes de IA heredan permisos excesivos o identidades comprometidas, por lo que es crucial implementar controles de identidad, gobernanza y acceso con privilegios mínimos para reducir el riesgo. La adopción segura de IA requiere una estrategia de seguridad que incluya la gestión de identidades y acceso para prevenir ataques de ransomware.",
-    "url_imagen": "https://images.unsplash.com/photo-1590065707046-4fde65275b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3MzcwNzR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/how-enterprise-genai-can-amplify-ransomware-risk-and-how-to-contain-it/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:how enterprise genai can amplify ransomware risk and how to contain it",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1565,
-    "fecha": "2026-07-22T13:40:46Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Brecha de datos en instituciones financieras EU",
-    "resumen": "Instituciones financieras europeas han filtrado datos de clientes a plataformas publicitarias a través de píxeles de seguimiento, lo que plantea serias preocupaciones sobre cumplimiento, seguridad y privacidad. El incidente destaca la importancia de revisar las prácticas de seguimiento y la seguridad de la información en el sector financiero.",
-    "url_imagen": "https://images.unsplash.com/photo-1542255034-288a8a58a2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3Mjc2NDZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/data-privacy/eu-financial-institutions-cookie-trackers",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:eu financial institutions leak data through cookie trackers",
-    "ttps": [],
-    "iocs": {}
   }
 ]
