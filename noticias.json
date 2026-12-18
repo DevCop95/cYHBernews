@@ -1,5 +1,144 @@
 [
   {
+    "id": 4668,
+    "fecha": "2026-12-18T18:02:08Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Operaciones de extorsión centradas en identidad usan movimiento lateral en la nube",
+    "resumen": "Amenazas vinculadas a Com comprometen credenciales de Azure AD para desplazar privilegios y cifrar datos, explotando APIs de gestión y confianza implícita en entornos multi-tenant. Detectar patrones de token abuse y tráfico de servicio a servicio es crítico para la mitigación.",
+    "url_imagen": "https://images.unsplash.com/photo-1650765815273-da496048137b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2MTY5Mjl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:the com s identity centric extortion operations are using cloud enabled lateral movement",
+    "ttps": [
+      {
+        "id": "T1078.004",
+        "name": "Cloud Accounts"
+      },
+      {
+        "id": "T1550.002",
+        "name": "Pass the Hash"
+      },
+      {
+        "id": "T1021.004",
+        "name": "SSH"
+      },
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      },
+      {
+        "id": "T1087.004",
+        "name": "Cloud Account"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4667,
+    "fecha": "2026-12-18T18:02:06Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "HMRC expuesto por no parchear CVE-2017-10271 y comprometer datos de 8,5 M de contribuyentes",
+    "resumen": "La Oficina del Comisionado de Información sancionó al HMRC por omitir el parcheo de la vulnerabilidad crítica en Oracle WebLogic, permitiendo el acceso no autorizado a información fiscal de 8,5 millones de ciudadanos.",
+    "url_imagen": "https://images.unsplash.com/photo-1542255034-288a8a58a2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2MTY5Mjd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "fuente": "The Record",
+    "dedup_key": "cve:cve-2017-10271",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2017-10271"
+      ]
+    }
+  },
+  {
+    "id": 4666,
+    "fecha": "2026-12-18T18:02:04Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Backdoor Rust SUOMIRAT con capacidades de worm se propaga vía ataques ClickFix en sitios WordPress comprometidos",
+    "resumen": "El malware SUOMIRAT, implementado como DLL loader que despliega un agente Rust en memoria, se distribuye a través del sistema de tráfico KongTuke y utiliza técnicas de ingeniería social ClickFix para comprometer sitios WordPress, permitiendo movimiento lateral y carga de payloads adicionales.",
+    "url_imagen": "https://images.unsplash.com/photo-1754039984985-ef607d80113a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2MTY5MjR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:new rust based suomirat backdoor with worming capabilities deployed via clickfix attacks",
+    "ttps": [
+      {
+        "id": "T1055.001",
+        "name": "Dynamic-link Library Injection"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1105",
+        "name": "Ingress Tool Transfer"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4665,
+    "fecha": "2026-12-18T18:02:02Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Los chatbots de IA se convierten en la primera línea de defensa y el mayor riesgo para la empresa",
+    "resumen": "Los modelos conversacionales pueden filtrar datos confidenciales y vulnerar políticas internas, creando exposición regulatoria; se recomienda implementar pruebas de seguridad automatizadas y guardrails dinámicos para controlar su comportamiento.",
+    "url_imagen": "https://images.unsplash.com/photo-1562957103-b3a2f95fceaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2MTY5MjN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:chatbots are your frontline and your biggest risk",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4664,
+    "fecha": "2026-12-18T18:02:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Samba corrige 15 vulnerabilidades, incl. CVE-2026-125632 y CVE-2026-135113 críticos",
+    "resumen": "Se publicaron parches para 15 fallos en Samba 4.23-4.25, entre ellos divulgación de memoria sin autenticación y desbordamiento de heap que permiten extracción de credenciales y ejecución de código con privilegios de root. Los vectores de ataque son RPC svcctl y el servidor LDAP de controladores AD, explotables de forma remota sin credenciales.",
+    "url_imagen": "https://images.unsplash.com/photo-1768839721176-2fa91fdce725?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2MTY5MjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-samba",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-125632,cve-2026-135113",
+    "ttps": [
+      {
+        "id": "T1003",
+        "name": "OS Credential Dumping"
+      },
+      {
+        "id": "T1003.001",
+        "name": "LSASS Memory"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      },
+      {
+        "id": "T1021.004",
+        "name": "SSH"
+      },
+      {
+        "id": "T1562.001",
+        "name": "Disable or Modify Tools"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-125632",
+        "CVE-2026-135113"
+      ]
+    }
+  },
+  {
     "id": 4663,
     "fecha": "2026-12-18T15:01:50Z",
     "categoria": "Ciberseguridad",
@@ -74897,117 +75036,6 @@
     "iocs": {
       "cve": [
         "CVE-2026-16232"
-      ]
-    }
-  },
-  {
-    "id": 1585,
-    "fecha": "2026-07-23T08:22:58Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Ransomware más efectivo con IA",
-    "resumen": "El informe \"Ransomware en la era de la IA 2026\" de Proofpoint revela que la IA aumenta significativamente la efectividad del ransomware, ayudando a los atacantes a crear campañas de phishing y ataques más precisos, lo que afecta a la mitad de los ataques de ransomware en España. La integración de la IA en el ransomware representa un vector de ataque más sofisticado y peligroso.",
-    "url_imagen": "https://images.unsplash.com/photo-1717501219008-5f436ead74d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3OTQ5Nzh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/uno-de-cada-dos-ataques-de-ransomware-en-espana-es-mas-efectivo-por-el-uso-de-ia/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:uno de cada dos ataques de ransomware en españa es más efectivo por el uso de ia",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1584,
-    "fecha": "2026-07-23T05:49:53Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "ASML sube precios de equipos EUV",
-    "resumen": "ASML, proveedor exclusivo de equipos de litografía ultravioleta extrema (EUV) para la fabricación de chips avanzados, planea aumentar los precios de sus máquinas, lo que podría impactar a clientes como TSMC, Nvidia y Apple, y afectar la producción de chips para la inteligencia artificial (IA). Los planes incluyen un aumento del 10% en el precio de los equipos DUV y una posible subida en los sistemas EUV de baja apertura numérica (Low-NA).",
-    "url_imagen": "https://images.unsplash.com/photo-1679403766665-67ed6cd2df30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3ODU3OTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/empresas-y-economia/asml-vende-maquinas-importantes-industria-chip-ahora-todo-apunta-a-que-seran-caras",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:si creías que los precios de tus componentes no podían subir más asml tiene malas noticias para ti",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "platform.instagram.com",
-        "www.bloomberg.com",
-        "www.theinformation.com",
-        "www.tomshardware.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://i.blogs.es/7137a0/memoria/375_142.jpeg",
-        "https://i.blogs.es/75e1d2/asml-destacada/1024_2000.jpeg",
-        "https://i.blogs.es/7f2489/tsmc2nm/375_142.jpeg",
-        "https://www.bloomberg.com/news/articles/2026-07-15/asml-raises-full-year-outlook-as-ai-boosts-demand-at-chipmakers",
-        "https://www.theinformation.com/articles/asml-plans-price-increases-chipmaking-equipment-despite-tsmc-resistance",
-        "https://www.tomshardware.com/tech-industry/semiconductors/asmls-planned-low-na-euv-machine-price-hikes-reportedly-frustrate-tsmc-lithography-machine-maker-comes-knocking-to-make-bank-on-tsmcs-profitable-fabs-potentially-costing-the-taiwanese-chipmaker-billions"
-      ]
-    }
-  },
-  {
-    "id": 1583,
-    "fecha": "2026-07-23T05:49:46Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware de vigilancia en app falsa",
-    "resumen": "Una aplicación maliciosa distribuye malware de espionaje de cuatro etapas para Android a través de sitios falsos de Google Play, explotando el miedo de los civiles durante ataques con misiles iraníes, utilizando técnicas de phishing para infiltrarse en dispositivos. El malware puede permitir a los atacantes acceder a información confidencial y realizar vigilancia sin el conocimiento de los usuarios.",
-    "url_imagen": "https://images.unsplash.com/photo-1537202756582-8d9fc0953564?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3ODU3ODZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/mobile-security/fake-bahrain-alert-apps-android-surveillance-malware",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:fake bahrain alert app deploys android surveillance malware",
-    "ttps": [
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1189",
-        "name": "Forced Authentication"
-      },
-      {
-        "id": "T1417",
-        "name": "Input Capture"
-      },
-      {
-        "id": "T1056",
-        "name": "Keylogging"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1582,
-    "fecha": "2026-07-23T05:49:38Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Pymes vulnerables a ciberamenazas",
-    "resumen": "Las pequeñas y medianas empresas (pymes) siguen siendo vulnerables a ciberamenazas debido a la falta de cierre de brechas de seguridad conocidas, a pesar de que la inteligencia artificial (IA) está cambiando la ciberdelincuencia. La preparación cibernética de las pymes debe enfocarse en abordar estas vulnerabilidades básicas para reducir el riesgo de ataques.",
-    "url_imagen": "https://images.unsplash.com/photo-1740560051546-bdcc3ee72def?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3ODU3Nzl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.welivesecurity.com/es/seguridad-corporativa/pymes-seguridad-empieza-por-lo-basico/",
-    "fuente": "WeLiveSecurity",
-    "dedup_key": "txt:las pymes ante las ciberamenazas empezar por lo esencial",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1581,
-    "fecha": "2026-07-23T02:21:44Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Python-Multipart",
-    "resumen": "Se ha identificado una vulnerabilidad de salto de ruta (CVE-2026-24486) en la biblioteca Python-Multipart, que permite a un atacante escribir archivos subidos en ubicaciones arbitrarias del sistema de archivos, con un CVSS Score de 8.6 (HIGH), y se puede mitigar actualizando a la versión 0.0.22 o evitando el uso de 'UPLOAD_KEEP_FILENAME=True'.",
-    "url_imagen": "https://images.unsplash.com/photo-1511376777868-611b54f68947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ3NzMzMDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-24486",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-24486",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-24486"
       ]
     }
   }
