@@ -1,5 +1,50 @@
 [
   {
+    "id": 4679,
+    "fecha": "2026-12-19T00:44:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "FreshBooks desconecta su plataforma de contabilidad tras detectar amenaza de seguridad",
+    "resumen": "El proveedor de SaaS contable cerró sus sistemas en la nube durante más de 24 horas después de identificar actividad sospechosa que podría comprometer datos de clientes; el incidente afecta a todos los usuarios y se está investigando la posible exposición de información financiera.",
+    "url_imagen": "https://images.unsplash.com/photo-1618060932014-4deda4932554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NDEwNzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:freshbooks takes accounting platform offline after security threat",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4678,
+    "fecha": "2026-12-19T00:44:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-155712 permite inyección SNMP en HPE iLO 7 y sobrescritura de archivos",
+    "resumen": "La falla en la configuración Redfish SNMP de iLO 7 permite a un usuario remoto con privilegios de administrador inyectar directivas SNMP y sobrescribir archivos accesibles al servicio SNMP, facilitando escalada de privilegios y posible ejecución de código. Se recomienda aplicar el parche de HPE y revisar configuraciones de SNMP en entornos críticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1567641091594-71640a68f847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NDEwNzB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/528811",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-155712",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1222",
+        "name": "File and Directory Permissions Modification"
+      },
+      {
+        "id": "T1565.001",
+        "name": "Stored Data Manipulation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-155712"
+      ]
+    }
+  },
+  {
     "id": 4677,
     "fecha": "2026-12-19T00:01:34Z",
     "categoria": "Ciberseguridad",
@@ -74974,55 +75019,6 @@
     "fuente": "SANS ISC",
     "dedup_key": "txt:when the autonomous attacker is your own ai model thu jul 23rd",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1596,
-    "fecha": "2026-07-23T13:46:34Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "Desafíos de la IA en la computación confidencial",
-    "resumen": "La adopción de vaults de datos seguros se ha visto frenada por problemas técnicos, pero la resolución de estos desafíos por la tecnología está siendo contrarrestada por nuevos retos planteados por la inteligencia artificial (IA), específicamente en cuanto a la protección de la confidencialidad de los datos. Expertos en el campo están trabajando en soluciones para abordar estos desafíos y garantizar la seguridad de la computación confidencial.",
-    "url_imagen": "https://images.unsplash.com/photo-1717501219291-29f30b728f86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4MTQzOTR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/endpoint-security/agentic-ai-challenges-progress-in-confidential-computing",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:agentic ai challenges progress in confidential computing",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1595,
-    "fecha": "2026-07-23T13:46:28Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Fraude de Identidad Sintética",
-    "resumen": "El fraude de identidad sintética implica la creación de identidades falsas a partir de la combinación de datos reales y fabricados, lo que dificulta su detección ya que no hay una víctima real que monitoree el uso indebido de su identidad. Este tipo de fraude puede afectar a las máquinas y sistemas, aprovechando vulnerabilidades en la autenticación y autorización.",
-    "url_imagen": "https://images.unsplash.com/photo-1563206767-5b18f218e8de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4MTQzODl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/how-synthetic-identity-fraud-is-coming.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:how synthetic identity fraud is coming for machine identities",
-    "ttps": [
-      {
-        "id": "T1192",
-        "name": "Spearphishing via Servicio (no se menciona explícitamente, pero se puede inferir que se utiliza para obtener información)"
-      },
-      {
-        "id": "T1556",
-        "name": "Modificación de la Autenticación (se menciona la explotación de vulnerabilidades en la autenticación)"
-      },
-      {
-        "id": "T1556.001",
-        "name": "Modificación de la Autenticación: Ofuscación de Contraseñas (no se menciona explícitamente, pero se puede inferir que se utiliza para obtener acceso)"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1497",
-        "name": "Explotación de Vulnerabilidades de Protocolos de Autenticación (se menciona la explotación de vulnerabilidades en la autenticación y autorización)"
-      }
-    ],
     "iocs": {}
   }
 ]
