@@ -1,5 +1,64 @@
 [
   {
+    "id": 4677,
+    "fecha": "2026-12-19T00:01:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-128899 permite control externo de nombre de archivo en Secomea GateManager con CVSS 10.0",
+    "resumen": "Vulnerabilidad crítica de path traversal en GateManager 11.9.626463021 permite a un atacante remoto manipular archivos del sistema, facilitando ejecución de código o escalada de privilegios. Se recomienda aplicar parche inmediato y revisar controles de integridad de archivos.",
+    "url_imagen": "https://images.unsplash.com/photo-1595928796398-1d0ac507eed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2Mzg0OTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-128899",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-128899",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-128899"
+      ]
+    }
+  },
+  {
+    "id": 4676,
+    "fecha": "2026-12-19T00:01:32Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Google lanza Gemini Helium, modelo de IA de bajo coste que sustituye a Gemini 4 Hydrogen en 40 % menos de tokens",
+    "resumen": "Gemini Helium, sucesor de Hydrogen, mejora el rendimiento en razonamiento y tareas empresariales mientras reduce el consumo de tokens en más de un 40 %, ofreciendo un coste por tarea 37 % inferior. La transición comienza el 18 de diciembre y se integrará progresivamente en productos Google.",
+    "url_imagen": "https://images.unsplash.com/photo-1753513291124-4f615bf1f6de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2Mzg0OTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:gemini 4 hydrogen apenas tiene un mes de vida google un sustituto que apunta directamente a claude opus 5 5",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4675,
+    "fecha": "2026-12-19T00:01:29Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Hackers comprometen dos compañías energéticas polacas y provocan interrupciones en la red",
+    "resumen": "Un grupo de atacantes explotó vulnerabilidades en sistemas de control industrial de dos operadores de energía en Polonia, causando cortes de suministro y demostrando la creciente exposición de infraestructuras críticas a ataques sofisticados. El incidente subraya la necesidad de reforzar la detección de anomalías y la segmentación de redes en entornos OT.",
+    "url_imagen": "https://images.unsplash.com/flagged/photo-1550949078-fbd850f36ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2Mzg0OTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:hackers hit 2 polish energy companies cause disruption",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4674,
     "fecha": "2026-12-18T21:02:09Z",
     "categoria": "Ciberseguridad",
@@ -74962,80 +75021,6 @@
       {
         "id": "T1497",
         "name": "Explotación de Vulnerabilidades de Protocolos de Autenticación (se menciona la explotación de vulnerabilidades en la autenticación y autorización)"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1594,
-    "fecha": "2026-07-23T11:06:12Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Pillow",
-    "resumen": "Se ha identificado una vulnerabilidad de escritura fuera de límites (CVE-2026-25990) en la librería Pillow de Python, que puede ser explotada al cargar imágenes PSD manipuladas, con un CVSS Score de 7.5, considerada como alta. La vulnerabilidad está corregida en la versión 12.1.1 de Pillow.",
-    "url_imagen": "https://images.unsplash.com/photo-1669054626218-f0b57b8ec632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4MDQ3NzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-25990",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-25990",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-25990"
-      ]
-    }
-  },
-  {
-    "id": 1593,
-    "fecha": "2026-07-23T11:06:06Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Cifrado de extremo a extremo bajo escrutinio",
-    "resumen": "Un nuevo artículo analiza la controversia actual sobre el cifrado de extremo a extremo (E2EE), destacando cinco escenarios técnicos distintos con implicaciones diferentes para el acceso legítimo, y advierte que limitar el E2EE tendría consecuencias graves para la ciberseguridad, el comercio y las operaciones gubernamentales. El artículo cuestiona las propuestas gubernamentales para restringir el E2EE, señalando que las lecciones aprendidas en el pasado sobre el problema del país menos confiable y la \"edad de oro de la vigilancia\" siguen siendo relevantes.",
-    "url_imagen": "https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4MDQ3NjZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/07/end-to-end-encryption-and-going-dark.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:end to end encryption and going dark",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "papers.ssrn.com"
-      ],
-      "url": [
-        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6959699"
-      ]
-    }
-  },
-  {
-    "id": 1592,
-    "fecha": "2026-07-23T11:06:01Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidades en Passkey",
-    "resumen": "Investigadores han encontrado fallos explotables en la implementación de passkeys por parte de Microsoft, lo que podría permitir a atacantes suplantar a usuarios con privilegios, aprovechando vulnerabilidades en el manejo de passkeys. Estos hallazgos resaltan que ataques tradicionales como el phishing o el robo de credenciales pueden seguir siendo efectivos contra sistemas que utilizan passkeys.",
-    "url_imagen": "https://images.unsplash.com/photo-1549605659-32d82da3a059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4MDQ3NjF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/identity-access-management-security/flaws-passkeys-implementation-old-attacks-work",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:flaws in passkey implementation show old attacks still work",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1110",
-        "name": "Brute Force"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1589",
-        "name": "Credentials in Files"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
       }
     ],
     "iocs": {}
