@@ -1,5 +1,56 @@
 [
   {
+    "id": 4691,
+    "fecha": "2026-12-19T09:28:59Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Cinco aplicaciones falsas de Meta Muse en la App Store roban cuentas de Facebook pese a 2FA",
+    "resumen": "Se detectaron cinco apps fraudulentas que imitan al agente de IA Meta Muse y capturan credenciales de Facebook mediante phishing, eludiendo la autenticación de dos factores y exponiendo a usuarios a accesos no autorizados.",
+    "url_imagen": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NzI1Mzl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:five fake meta muse apps on apple s app store hijack facebook accounts despite 2fa",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4690,
+    "fecha": "2026-12-19T09:28:58Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Aena confirma ciberataque que filtró documentos de clientes sin impactar operaciones aeroportuarias",
+    "resumen": "Un actor externo accedió sin autorización a los repositorios documentales de Aena, filtrando datos de clientes de Aena Parking; la infraestructura de control de vuelos permaneció intacta y no se reportaron interrupciones operativas.",
+    "url_imagen": "https://images.unsplash.com/photo-1633242817503-60e9390aee53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NzI1Mzh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/aena-sufrio-un-ciberataque-con-filtracion-de-documentos-que-no-afecto-a-sus-aeropuertos/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:aena sufrio un ciberataque con filtracion de documentos que no afecto a sus aeropuertos",
+    "ttps": [
+      {
+        "id": "T1213",
+        "name": "Data from Information Repositories"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4689,
+    "fecha": "2026-12-19T09:28:56Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "MDASH introduce detección criptográfica para reforzar código fuente y planificar migración post-cuántica",
+    "resumen": "La nueva funcionalidad de MDASH identifica implementaciones criptográficas débiles en repositorios de código, permite evaluar su impacto y priorizar la sustitución por algoritmos resistentes a la computación cuántica. Es una herramienta de análisis estático que ayuda a los equipos de desarrollo a cumplir con requisitos de seguridad y compliance.",
+    "url_imagen": "https://images.unsplash.com/photo-1593707246815-21fe48e92d61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NzI1MzZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+    "fuente": "Microsoft Security",
+    "dedup_key": "txt:mdash helps teams strengthen cryptography in source code",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4688,
     "fecha": "2026-12-19T09:01:53Z",
     "categoria": "Ciberseguridad",
@@ -74930,55 +74981,5 @@
         "b8accc6e05d956889e0282e1926a6feb"
       ]
     }
-  },
-  {
-    "id": 1609,
-    "fecha": "2026-07-24T05:45:50Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en ncurses 6.0",
-    "resumen": "Se ha identificado una vulnerabilidad de desreferencia de puntero NULL en la función _nc_parse_entry de ncurses 6.0, con un CVSS Score de 7.5, que podría permitir un ataque de denegación de servicio remoto si se procesan datos terminfo no confiables. La vulnerabilidad, catalogada como CVE-2017-11113, afecta la integridad de la librería terminfo.",
-    "url_imagen": "https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NzE5NTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2017-11113",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2017-11113",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2017-11113"
-      ]
-    }
-  },
-  {
-    "id": 1608,
-    "fecha": "2026-07-24T02:13:04Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en ncurses 6.0",
-    "resumen": "La versión 6.0 de ncurses presenta una vulnerabilidad (CVE-2017-11112) con un CVSS Score de 7.5, que podría permitir un ataque de denegación de servicio remoto si se procesan datos terminfo no seguros. El vector de ataque se encuentra en la función append_acs del archivo tinfo/parse_entry.c.",
-    "url_imagen": "https://images.unsplash.com/photo-1646215957764-f7bfe45d0c67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NTkxODV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2017-11112",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2017-11112",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2017-11112"
-      ]
-    }
-  },
-  {
-    "id": 1607,
-    "fecha": "2026-07-23T22:01:24Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware Ultra Avanzado Detectado",
-    "resumen": "Se ha identificado un malware extremadamente sofisticado y raro en el entorno wild, que ha demostrado ser muy difícil de reverse engineer debido a su complejidad. El malware presenta un desafío significativo para los analistas de seguridad, y su impacto real podría ser considerable si no se contiene adecuadamente.",
-    "url_imagen": "https://images.unsplash.com/photo-1568027762272-e4da8b386fe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NDQwODR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9190",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:a colleague of mine notified me of actual super rare mega fuck off ultra malware identified in the wild he said the",
-    "ttps": [],
-    "iocs": {}
   }
 ]
