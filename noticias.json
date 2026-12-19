@@ -1,5 +1,42 @@
 [
   {
+    "id": 4695,
+    "fecha": "2026-12-19T15:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CISA incluye dos vulnerabilidades críticas del plugin Acronis Backup para cPanel/WHM en su catálogo KEV",
+    "resumen": "Las fallas de alta severidad permiten a atacantes ejecutar código arbitrario y escalar privilegios en servidores Linux que usan Acronis Backup, comprometiendo la disponibilidad y confidencialidad de datos de hosting. CISA ha confirmado explotación activa, recomendando parche inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1590865948290-0b718c33d28e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2OTI1MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:hackers exploit two acronis backup plugin flaws threatening linux hosting servers",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4694,
+    "fecha": "2026-12-19T15:01:41Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Investigaciones internacionales se abren tras exposición masiva de datos de control fronterizo",
+    "resumen": "WIRED reveló vulnerabilidades que permitieron la filtración de registros de viajes, afectando a millones de viajeros y generando investigaciones en varios países; las víctimas aún no han sido notificadas, lo que incrementa el riesgo de suplantación y phishing.",
+    "url_imagen": "https://images.unsplash.com/photo-1669279857939-1f7762f85c64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2OTI1MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+    "fuente": "Wired Security",
+    "dedup_key": "txt:celebrities aren t the worst part of the border control data exposures",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4693,
     "fecha": "2026-12-19T12:01:50Z",
     "categoria": "Ciberseguridad",
@@ -74894,76 +74931,6 @@
     "fuente": "Dark Reading",
     "dedup_key": "txt:europe s multilingual reality exposes ai security gaps",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1612,
-    "fecha": "2026-07-24T08:19:04Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Ataque UAC-0099 con plugin falso",
-    "resumen": "El equipo de respuesta a emergencias informáticas de Ucrania (CERT-UA) ha alertado sobre una nueva campaña que utiliza un programa malicioso disfrazado como un plugin de Notepad++ para comprometer sistemas Windows, atribuyendo la actividad al grupo UAC-0099, que previamente ha explotado vulnerabilidades en software como WinRAR. El ataque entrega el malware MATCHBOIL.V2.",
-    "url_imagen": "https://images.unsplash.com/photo-1633948760408-acbd63da255b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4ODExNDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/fake-notepad-plugin-delivers.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:fake notepad plugin delivers matchboil v2 in uac 0099 attacks",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1218",
-        "name": "Signed Binary Proxy Execution"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1611,
-    "fecha": "2026-07-24T08:18:58Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Ransomware Clop ataca Windchill",
-    "resumen": "El grupo de ransomware Clop está explotando instancias expuestas a Internet de PTC Windchill y FlexPLM en una nueva campaña de extorsión por robo de datos, utilizando técnicas de phishing y ataques dirigidos para obtener acceso no autorizado. El impacto puede ser significativo, ya que puede llevar a la pérdida de datos confidenciales y la interrupción de operaciones críticas.",
-    "url_imagen": "https://images.unsplash.com/photo-1730724620330-1751d9a4a6f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4ODExMzl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/clop-ransomware-targets-windchill-flexplm-in-data-theft-attacks/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:clop ransomware targets windchill flexplm in data theft attacks",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      }
-    ],
     "iocs": {}
   }
 ]
