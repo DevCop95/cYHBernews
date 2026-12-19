@@ -1,5 +1,50 @@
 [
   {
+    "id": 4693,
+    "fecha": "2026-12-19T12:01:50Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Grav API plugin antes de 1.0.18 permite evasión de alcance de API-key (CVE-2026-80204)",
+    "resumen": "La vulnerabilidad en la función injectSecurityTab() del plugin permite a un atacante con una API-key limitada eludir la verificación de scopeAllows() y visualizar o modificar campos de permisos de página fuera del alcance autorizado. Afecta a instalaciones de Grav CMS que utilicen el plugin vulnerable.",
+    "url_imagen": "https://images.unsplash.com/photo-1591910957363-44bd276747cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2ODE3MTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/528897",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-80204",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1222",
+        "name": "File and Directory Permissions Modification"
+      },
+      {
+        "id": "T1548.001",
+        "name": "Setuid and Setgid"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-80204"
+      ]
+    }
+  },
+  {
+    "id": 4692,
+    "fecha": "2026-12-19T12:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Americano acusado de hackear Motorola desaparece en avión y es localizado en Rusia",
+    "resumen": "El sospechoso de infiltrarse en la infraestructura de Motorola, Andrew Mahn, fue rastrado tras su desaparición en un avión en New Hampshire; afirma estar en territorio ruso, lo que complica la jurisdicción y la respuesta de mitigación.",
+    "url_imagen": "https://images.unsplash.com/photo-1593407088324-762bb4a610e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2ODE3MDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+    "fuente": "Wired Security",
+    "dedup_key": "txt:an american accused of hacking motorola vanished in a plane we found it and him",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4691,
     "fecha": "2026-12-19T09:28:59Z",
     "categoria": "Ciberseguridad",
@@ -9914,25 +9959,6 @@
     "fuente": "Dark Reading",
     "dedup_key": "txt:water utilities face expertise funding drought while regulators debate fixes",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 4274,
-    "fecha": "2026-12-04T00:01:39Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Apple elimina 19 apps falsas de Meta Ads Manager que robaban cuentas de Facebook",
-    "resumen": "Se retiraron de la App Store 19 aplicaciones que se hacían pasar por Meta Ads Manager para capturar credenciales de usuarios mediante phishing, exponiendo a miles de cuentas a acceso no autorizado.",
-    "url_imagen": "https://images.unsplash.com/photo-1624378515195-6bbdb73dff1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzNDI1MDB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:fake meta ads manager apps in app store stole facebook accounts",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      }
-    ],
     "iocs": {}
   },
   {
@@ -74939,47 +74965,5 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 1610,
-    "fecha": "2026-07-24T05:45:56Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Malware con anti-VM avanzado",
-    "resumen": "Un malware recientemente analizado presenta una característica anti-VM (Máquina Virtual) sofisticada, que evita la detección por herramientas como RecordedFuture Triage, AnyRun y VirusTotal, mediante el uso de un algoritmo de entropía basado en la recopilación y procesamiento de datos. El malware logra engañar a los sistemas de detección mediante la generación de datos ficticios y decoy.",
-    "url_imagen": "https://images.unsplash.com/photo-1504139969750-3244f9258fce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NzE5NTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9191",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:this super ultra mega rare fuck off ultra malware my colleague sent me has a really fancy schmancy anti vm feature i",
-    "ttps": [
-      {
-        "id": "T1497",
-        "name": "Virtualization/Sandbox Evasion"
-      },
-      {
-        "id": "T1497.001",
-        "name": "Sandbox Evasion"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1562.001",
-        "name": "Disable or Modify Tools"
-      },
-      {
-        "id": "T1480",
-        "name": "Execution Guardrails"
-      }
-    ],
-    "iocs": {
-      "domain": [
-        "gist.github.com"
-      ],
-      "md5": [
-        "b8accc6e05d956889e0282e1926a6feb"
-      ]
-    }
   }
 ]
