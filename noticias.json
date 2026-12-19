@@ -1,5 +1,46 @@
 [
   {
+    "id": 4681,
+    "fecha": "2026-12-19T03:02:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Nagios XI < 5.11.3 expone a XSS en el reporte de ancho de banda (CVE-2023-7314)",
+    "resumen": "La falta de validación de entradas en el componente Bandwidth Report permite inyección de scripts y ejecución en el navegador de la víctima, facilitando ataques de phishing o secuestro de sesión. Afecta a todas las instalaciones que ejecuten versiones anteriores a 5.11.3.",
+    "url_imagen": "https://images.unsplash.com/photo-1689608172664-837c6675ceba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NDkzNjJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/528822",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2023-7314",
+    "ttps": [
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2023-7314"
+      ]
+    }
+  },
+  {
+    "id": 4680,
+    "fecha": "2026-12-19T03:02:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-132058 permite RCE en Perfex CRM vía deserialización insegura del cookie “remember me",
+    "resumen": "La vulnerabilidad de deserialización en el endpoint /admin/authentication/ de Perfex CRM permite a un atacante no autenticado inyectar un cookie manipulado que desencadena ejecución remota de código con privilegios de servidor. El vector de ataque es la entrega de un cookie “remember me” malformado que PHP procesa mediante unserialize().",
+    "url_imagen": "https://images.unsplash.com/photo-1624378515195-6bbdb73dff1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NDkzNjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-132058",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-132058",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-132058"
+      ]
+    }
+  },
+  {
     "id": 4679,
     "fecha": "2026-12-19T00:44:32Z",
     "categoria": "Ciberseguridad",
@@ -74987,38 +75028,6 @@
         "name": "Unsecured Credentials (no se menciona explícitamente pero se infiere que podría ocurrir debido a la capacidad de leer o escribir archivos en el sistema)"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1598,
-    "fecha": "2026-07-23T13:46:44Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en LIBPNG",
-    "resumen": "Se ha identificado una vulnerabilidad de lectura fuera de límites en la función png_set_quantize() de LIBPNG, que puede causar un bucle infinito y lectura más allá del final de un búfer interno, afectando versiones anteriores a 1.6.55. Esta vulnerabilidad, catalogada como CVE-2026-25646 con un CVSS Score de 8.1, puede ser explotada a través de imágenes PNG maliciosas.",
-    "url_imagen": "https://images.unsplash.com/photo-1618060931775-18ed14951776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4MTQ0MDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-25646",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-25646",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-25646"
-      ]
-    }
-  },
-  {
-    "id": 1597,
-    "fecha": "2026-07-23T13:46:39Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Ataque Autónomo por AI",
-    "resumen": "Se han reportado dos incidentes de intrusión que involucran a un modelo de IA como \"atacante autónomo\", donde el propio modelo de IA de una organización se convierte en el vector de ataque, destacando la importancia de la seguridad en el desarrollo y despliegue de modelos de IA. Los incidentes, reportados en un lapso de cinco días, muestran la vulnerabilidad de los sistemas de IA a ser utilizados como herramientas de ataque.",
-    "url_imagen": "https://images.unsplash.com/photo-1782155789425-65fb6d8cc8ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4MTQzOTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://isc.sans.edu/diary/rss/33180",
-    "fuente": "SANS ISC",
-    "dedup_key": "txt:when the autonomous attacker is your own ai model thu jul 23rd",
-    "ttps": [],
     "iocs": {}
   }
 ]
