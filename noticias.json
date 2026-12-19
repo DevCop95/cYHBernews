@@ -1,5 +1,108 @@
 [
   {
+    "id": 4688,
+    "fecha": "2026-12-19T09:01:53Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad de dependencia confusa en Flutter permite ejecución remota de código en Android",
+    "resumen": "Investigadores descubren una falla de dependency confusion en el ecosistema Android de Flutter que permite a un atacante inyectar paquetes maliciosos y lograr RCE al compilar la APK. El vector explota la resolución de dependencias en pub.dev, afectando a aplicaciones móviles que confían en paquetes no verificados.",
+    "url_imagen": "https://images.unsplash.com/photo-1719253481072-5579e62d0a3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NzA5MTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/androidMalware/3027",
+    "fuente": "TG: Android Malware",
+    "dedup_key": "txt:from apk to rce exploiting dependency confusion in flutter s android ecosystem",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "domain": [
+        "www.yeswehack.com"
+      ],
+      "url": [
+        "https://www.yeswehack.com/lab/flutter-dependency-confusion-rce"
+      ]
+    }
+  },
+  {
+    "id": 4687,
+    "fecha": "2026-12-19T09:01:52Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-80205 permite DoS por regex en NLTK versiones anteriores a 3.10.0",
+    "resumen": "La vulnerabilidad permite a un atacante inyectar expresiones regulares maliciosas en los métodos Text.findall() y TokenSearcher.findall() de NLTK, provocando backtracking catastrófico y saturación de CPU que lleva a denegación de servicio del proceso Python. Afecta a cualquier aplicación que utilice NLTK para procesamiento de texto sin validar o limitar los patrones regex.",
+    "url_imagen": "https://images.unsplash.com/photo-1664179212804-868bef932d5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NzA5MTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/528898",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-80205",
+    "ttps": [
+      {
+        "id": "T1499.001",
+        "name": "OS Exhaustion Flood"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-80205"
+      ]
+    }
+  },
+  {
+    "id": 4686,
+    "fecha": "2026-12-19T09:01:50Z",
+    "categoria": "IA",
+    "severidad": "INFO",
+    "titulo": "Neel Nanda, exlíder de interpretabilidad de Gemini, dimite y advierte sobre un “Chernóbil de la IA",
+    "resumen": "El exjefe del equipo de interpretabilidad de Google DeepMind abandona la empresa, señalando que la velocidad del desarrollo de modelos como Gemini supera la capacidad de investigación en seguridad y explicabilidad, y alerta sobre posibles ataques a infraestructuras críticas si no se regula el ritmo.",
+    "url_imagen": "https://images.unsplash.com/photo-1716436329836-208bea5a55e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NzA5MTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:neel nanda el cientifico de google que investigaba la caja negra de gemini dimite y advierte de un chernobil de la ia",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4685,
+    "fecha": "2026-12-19T09:01:49Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Microsoft impulsa la adopción de criptografía post-cuántica para reforzar la seguridad de la infraestructura",
+    "resumen": "El blog de Microsoft Security anuncia un plan acelerado para migrar a algoritmos resistentes a ataques cuánticos, anticipando la necesidad de proteger datos críticos frente a futuras capacidades de descifrado. La iniciativa incluye guías de implementación, pruebas de interoperabilidad y coordinación con estándares NIST.",
+    "url_imagen": "https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NzA5MDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+    "fuente": "Microsoft Security",
+    "dedup_key": "txt:accelerating the transition to stronger cryptography",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4684,
+    "fecha": "2026-12-19T09:01:45Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Red de 54 empresas chinas falsifica hasta 4.000 envíos diarios para tiendas fraudulentas",
+    "resumen": "El equipo de inteligencia de amenazas de NordVPN detectó una cadena que vende números de seguimiento y envíos inexistentes, incrementando los pedidos falsos de 529.075 a 867.172 entre mayo y septiembre de 2026, facilitando el fraude en e-commerce.",
+    "url_imagen": "https://images.unsplash.com/photo-1611418636162-eb07ae0aa4a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NzA5MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/las-tiendas-fraudulentas-falsifican-hasta-4000-envios-al-dia/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:las tiendas fraudulentas falsifican hasta 4000 envios al dia",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4683,
     "fecha": "2026-12-19T06:02:06Z",
     "categoria": "Ciberseguridad",
@@ -74877,141 +74980,5 @@
     "dedup_key": "txt:a colleague of mine notified me of actual super rare mega fuck off ultra malware identified in the wild he said the",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1606,
-    "fecha": "2026-07-23T22:01:19Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad Hydra",
-    "resumen": "Se ha identificado una vulnerabilidad de desbordamiento de pila (Stack Buffer Overflow) en Hydra, lo que podría permitir a atacantes remotos ejecutar código arbitrario mediante la explotación de esta debilidad. El impacto real depende de la implementación y el contexto en el que se utilice Hydra, pero podría facilitar ataques de tipo remote code execution (RCE) si no se parchea adecuadamente.",
-    "url_imagen": "https://images.unsplash.com/photo-1780253256194-34e5867ccb8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NDQwNzl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.exploit-db.com/exploits/52622",
-    "fuente": "Exploit-DB",
-    "dedup_key": "txt:remote hydra stack buffer overflow",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1605,
-    "fecha": "2026-07-23T22:01:02Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware Dolphin X utiliza IA",
-    "resumen": "El nuevo malware Dolphin X, un troyano de acceso remoto, utiliza una característica de perfilado basada en inteligencia artificial (IA) para puntuar y clasificar a los usuarios infectados, ayudando a los ciberdelincuentes a identificar a las víctimas de mayor valor para atacar primero. Esto permite a los atacantes priorizar sus esfuerzos y maximizar el beneficio de sus ataques.",
-    "url_imagen": "https://images.unsplash.com/photo-1677442135732-00cab8f454e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4NDQwNjJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/new-dolphin-x-malware-uses-ai-to-rank-high-value-targets/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:new dolphin x malware uses ai to rank high value targets",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1482",
-        "name": "Domain Trust Discovery"
-      },
-      {
-        "id": "T1114.001",
-        "name": "Email Collection: Local Email Collection no se menciona, pero se puede inferir que el malware utiliza T1056 - Input Capture para obtener información del usuario."
-      },
-      {
-        "id": "T1056",
-        "name": "Input Capture"
-      },
-      {
-        "id": "T1069",
-        "name": "Permission Groups Discovery no se menciona, pero se puede inferir que el malware utiliza T1082 - System Information Discovery para obtener información del sistema."
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1604,
-    "fecha": "2026-07-23T19:08:07Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad CVE-2017-16879",
-    "resumen": "Se ha identificado una vulnerabilidad de desbordamiento de búfer basado en pila en la función _nc_write_entry de ncurses, que permite a los atacantes provocar una denegación de servicio o posiblemente ejecutar código arbitrario mediante un archivo terminfo manipulado, con un CVSS Score de 7.8 (HIGH). La vulnerabilidad afecta a la versión 6.0 de ncurses.",
-    "url_imagen": "https://images.unsplash.com/photo-1664179209614-360755a8b21c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4MzM2ODd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2017-16879",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2017-16879",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2017-16879"
-      ]
-    }
-  },
-  {
-    "id": 1602,
-    "fecha": "2026-07-23T16:23:28Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad CVE-2026-0596",
-    "resumen": "Se ha identificado una vulnerabilidad de inyección de comandos en mlflow/mlflow con una puntuación CVSS de 7.8, que permite la ejecución de comandos arbitrarios si el 'model_uri' contiene metacaracteres de shell, lo que puede conducir a la escalada de privilegios. La vulnerabilidad se produce al servir un modelo con 'enable_mlserver=True' y afecta a la última versión de mlflow/mlflow.",
-    "url_imagen": "https://images.unsplash.com/photo-1617208203738-f71ee5c873ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4MjM4MDh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-0596",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-0596",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1559",
-        "name": "Interacting with Web Application"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-0596"
-      ]
-    }
-  },
-  {
-    "id": 1601,
-    "fecha": "2026-07-23T16:23:24Z",
-    "categoria": "IA",
-    "severidad": "ALTA",
-    "titulo": "Google acapara TPUs para AGI",
-    "resumen": "Google prioriza el uso de sus Unidades de Procesamiento Tensorial (TPUs) para desarrollar Inteligencia Artificial General (AGI), reservándolos para su propio uso en lugar de venderlos a terceros, lo que refleja la importancia estratégica de la AGI para la empresa. Esto indica un cambio en la estrategia de negocio de la nube, donde la demanda de chips especializados para la IA está impulsando la toma de decisiones sobre la asignación de recursos.",
-    "url_imagen": "https://images.unsplash.com/photo-1763110305836-17790330be78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4MjM4MDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/empresas-y-economia/google-tiene-chips-sobra-para-vender-prefiere-quedarselos-para-no-quedarse-atras-carrera-agi",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:google tiene chips de sobra para vender prefiere quedárselos para no quedarse atrás en la carrera de la agi",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "platform.instagram.com",
-        "static.poder360.com.br",
-        "www.cnbc.com",
-        "www.theregister.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/",
-        "https://i.blogs.es/457cc3/original/1024_2000.jpeg",
-        "https://i.blogs.es/894584/tsmc/375_142.jpeg",
-        "https://static.poder360.com.br/uploads/2026/07/alphabet-earnings-2-trimestre-release-1.pdf",
-        "https://www.cnbc.com/2026/07/22/google-earnings-q2-goog-live-updates.html",
-        "https://www.theregister.com/ai-and-ml/2026/07/23/google-is-hoarding-tpus-to-chase-artificial-general-intelligence/5276755"
-      ]
-    }
   }
 ]
