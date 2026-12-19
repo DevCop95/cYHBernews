@@ -1,5 +1,51 @@
 [
   {
+    "id": 4699,
+    "fecha": "2026-12-19T18:01:52Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hackers explotan ocho vulnerabilidades en Mitel MiCollab y MiVoice, incluido RCE crítico CVE-2026-146888",
+    "resumen": "Amenazas activas están aprovechando ocho fallos en la solución MiCollab/MiVoice Business, con CVE-2026-146888 permitiendo ejecución remota de código mediante inyección de comandos en la interfaz web. Mitel emitió un script de endurecimiento, pero la explotación ya está en curso, afectando a entornos de comunicaciones unificadas.",
+    "url_imagen": "https://images.unsplash.com/photo-1650303923845-fea02ee7a52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3MDMzMTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-146888",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059.003",
+        "name": "Windows Command Shell"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-146888"
+      ]
+    }
+  },
+  {
+    "id": 4698,
+    "fecha": "2026-12-19T18:01:47Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Brecha en Konami expone datos de 2,24 millones de cuentas desde 2003",
+    "resumen": "Hackers comprometieron el sistema de la tienda online Konami Style, accediendo a credenciales y datos personales de usuarios activos y antiguos, lo que incrementa el riesgo de credential stuffing y phishing dirigido.",
+    "url_imagen": "https://images.unsplash.com/photo-1669052700037-db884b37b2d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3MDMzMDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:konami breach impacts up to 2 24 million accounts dating back to 2003",
+    "ttps": [
+      {
+        "id": "T1110.004",
+        "name": "Credential Stuffing"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4697,
     "fecha": "2026-12-19T17:13:41Z",
     "categoria": "Ciberseguridad",
@@ -40029,29 +40075,6 @@
     "iocs": {}
   },
   {
-    "id": 3003,
-    "fecha": "2026-10-08T18:21:12Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "UAC-0099 actualiza el dropper “MatchBoil” con técnicas de evasión avanzadas",
-    "resumen": "El actor de ciberespionaje ruso UAC-0099 ha lanzado una nueva versión del malware “MatchBoil”, incorporando ofuscación de código y anti-VM para dificultar su detección en entornos de defensa ucranianos. La campaña sigue enfocada en organizaciones gubernamentales y de infraestructura crítica, elevando el riesgo de exfiltración de datos sensibles.",
-    "url_imagen": "https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTE0ODM2NzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/russian-spies-matchboil-malware-facelift",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:russian spies give matchboil malware a stealthy facelift",
-    "ttps": [
-      {
-        "id": "T1027",
-        "name": "Obfuscated Files or Information"
-      },
-      {
-        "id": "T1497.001",
-        "name": "System Checks"
-      }
-    ],
-    "iocs": {}
-  },
-  {
     "id": 3002,
     "fecha": "2026-10-08T18:21:10Z",
     "categoria": "Ciberseguridad",
@@ -73471,41 +73494,6 @@
         "CVE-2026-64530"
       ]
     }
-  },
-  {
-    "id": 1674,
-    "fecha": "2026-07-27T07:22:55Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Cl0p explota vulnerabilidades en PTC",
-    "resumen": "Afiliados a Cl0p están explotando vulnerabilidades en implementaciones expuestas a Internet de PTC Windchill y FlexPLM, permitiendo la ejecución de código remoto sin autenticación (RCE) a través de una cadena de ataques que incluye una divulgación de información pre-autenticación en el endpoint WSDL de FlexPLM y una falla en el servlet de inicio de sesión de Windchill. Esto forma parte de una campaña de extorsión de datos que aprovecha estas vulnerabilidades para acceder a sistemas y datos sensibles.",
-    "url_imagen": "https://images.unsplash.com/photo-1753545975907-dcb51efdd0d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzY5NzZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/cl0p-affiliates-target-internet-exposed.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:cl0p affiliates target internet exposed ptc windchill and flexplm with unauthenticated rce",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1190.001",
-        "name": "Exploit Public-Facing Application via RCE"
-      },
-      {
-        "id": "T1061",
-        "name": "Phishing (no se menciona explícitamente, pero se puede inferir que es parte de una campaña de extorsión de datos)"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials (no se menciona explícitamente, pero se puede inferir que la falta de autenticación es un factor)"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      }
-    ],
-    "iocs": {}
   },
   {
     "id": 1673,
