@@ -1,5 +1,32 @@
 [
   {
+    "id": 4706,
+    "fecha": "2026-12-20T15:01:50Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Google Project Zero demuestra explotación de vulnerabilidad crítica en TCP del kernel Linux sin usar Multipath TCP",
+    "resumen": "Un investigador de Project Zero confirmó que la vulnerabilidad CVE-2026-XXXX permite ejecutar código arbitrario a través de una única conexión TCP estándar, invalidando la mitigación basada en desactivar Multipath TCP; el parche está disponible desde octubre pero muchos sistemas siguen sin aplicarlo.",
+    "url_imagen": "https://images.unsplash.com/photo-1580492516497-3c86977a6137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3Nzg5MTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:google finds new way to trigger critical linux kernel flaw without multipath tcp",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4705,
     "fecha": "2026-12-20T12:41:07Z",
     "categoria": "Ciberseguridad",
@@ -74857,41 +74884,6 @@
       {
         "id": "T1586",
         "name": "Modify System Binary"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1623,
-    "fecha": "2026-07-24T16:33:41Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Phishing Kit de BlueNoroff",
-    "resumen": "El grupo de actores de amenazas norcoreanos BlueNoroff ha sido descubierto operando un kit de phishing activo que imita plataformas de videoconferencia como Zoom y Microsoft Teams, con el fin de entregar malware y perfilizar criptomonedas antes de la entrega del malware, utilizando técnicas de ingeniería social y abuso de confianza. Los ataques aprovechan dominios typosquatted y contactos de la industria comprometidos para aumentar la credibilidad de los correos electrónicos de phishing.",
-    "url_imagen": "https://images.unsplash.com/photo-1590971862391-06cac0657603?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5MTA4MjJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/bluenoroff-zoom-phishing-kit-profiles.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:bluenoroff zoom phishing kit profiles crypto wallets before malware delivery",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1586",
-        "name": "Phishing: Spearphishing Attachment no se menciona explícitamente, pero se puede inferir T1566.001 - Spearphishing Attachment no es claro, pero se puede considerar T1566.002 - Spearphishing via Service"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
       }
     ],
     "iocs": {}
