@@ -1,5 +1,32 @@
 [
   {
+    "id": 4704,
+    "fecha": "2026-12-20T03:01:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-155121 permite ejecución remota de código en Mitel MiCollab 10.3",
+    "resumen": "Vulnerabilidad de command injection en el componente NuPoint Unified Messaging de Mitel MiCollab permite a un atacante no autenticado ejecutar comandos arbitrarios y comprometer la confidencialidad, integridad y disponibilidad del sistema. El CVSS 10.0 indica riesgo crítico y requiere parche inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1594398985750-3b54ec074a0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3MzU3MDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-155121",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-155121",
+    "ttps": [
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-155121"
+      ]
+    }
+  },
+  {
     "id": 4703,
     "fecha": "2026-12-20T00:01:43Z",
     "categoria": "Ciberseguridad",
@@ -74859,39 +74886,5 @@
     "dedup_key": "txt:microsoft blames massive microsoft 365 outage on maintenance bug",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1621,
-    "fecha": "2026-07-24T13:27:10Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "EEUU acusa a China de plagiar IA",
-    "resumen": "La Administración de EEUU ha acusado a China de plagiar los modelos de lenguaje de Anthropic para desarrollar su modelo Kimi K3, lo que ha generado preocupaciones sobre la seguridad y la propiedad intelectual en el sector de la inteligencia artificial. La acusación se basa en la supuesta construcción de una plataforma interna por parte de Moonshot AI para hacer consultas masivas a modelos de EEUU y transferir sus capacidades a Kimi K3.",
-    "url_imagen": "https://images.unsplash.com/photo-1718241905462-56e7b9f722f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4OTk2MzB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/robotica-e-ia/eeuu-esta-acusando-a-china-plagiar-modelos-anthropic-tenemos-tres-problemas-esa-acusacion",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:eeuu está acusando a china de plagiar los modelos de anthropic tenemos tres problemas con esa acusación",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "platform.instagram.com",
-        "www.cnbc.com",
-        "www.lefigaro.fr",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://i.blogs.es/3d4590/mythos-rendimiento/1024_682.jpeg",
-        "https://i.blogs.es/3d4590/mythos-rendimiento/500_333.jpeg",
-        "https://i.blogs.es/3d4590/mythos-rendimiento/840_560.jpeg",
-        "https://i.blogs.es/541841/captura-de-pantalla-2026-07-24-a-las-14.48.21/1024_2000.png",
-        "https://i.blogs.es/541841/captura-de-pantalla-2026-07-24-a-las-14.48.21/1366_2000.png",
-        "https://i.blogs.es/541841/captura-de-pantalla-2026-07-24-a-las-14.48.21/450_1000.png",
-        "https://i.blogs.es/541841/captura-de-pantalla-2026-07-24-a-las-14.48.21/650_1200.png",
-        "https://i.blogs.es/78362a/casa-blanca-destilacion-kimi-k3-china-eeuu/1024_2000.jpeg",
-        "https://i.blogs.es/7b8f72/ballmer-amodei/375_142.jpeg",
-        "https://www.cnbc.com/2026/07/21/bessent-china-ai-sanctions.html",
-        "https://www.lefigaro.fr/secteur/high-tech/la-maison-blanche-accuse-l-ia-chinoise-kimi-d-avoir-siphonne-le-savoir-faire-d-anthropic-20260722"
-      ]
-    }
   }
 ]
