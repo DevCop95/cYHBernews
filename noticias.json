@@ -1,5 +1,53 @@
 [
   {
+    "id": 4703,
+    "fecha": "2026-12-20T00:01:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Malware Android con 133 perfiles de exploit para rootear dispositivos y transmitir pantalla en tiempo real",
+    "resumen": "El nuevo malware “GhostBroker” incorpora 133 exploits que logran privilegios de root en Android y habilitan streaming de pantalla y control remoto; simultáneamente, la variante iOS “DarkSwordBroker” extrae credenciales de keychain y carteras de criptomonedas, ampliando la superficie de ataque a dispositivos móviles.",
+    "url_imagen": "https://images.unsplash.com/photo-1785670831344-ede74ce198f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3MjQ5MDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/androidMalware/3026",
+    "fuente": "TG: Android Malware",
+    "dedup_key": "txt:android malware bundled with 133 exploit profiles to root devices live stream victim s screens and enable remote",
+    "ttps": [],
+    "iocs": {
+      "domain": [
+        "www.eset.com"
+      ],
+      "url": [
+        "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/"
+      ]
+    }
+  },
+  {
+    "id": 4702,
+    "fecha": "2026-12-20T00:01:39Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-155120 permite ejecución remota de código en Mitel MiCollab Unified Messaging",
+    "resumen": "Vulnerabilidad de inyección de comandos en el componente NPM de Mitel MiCollab 10.3 permite a un atacante no autenticado ejecutar comandos arbitrarios, comprometiendo la integridad y disponibilidad del sistema. El CVSS 10.0 indica riesgo crítico y requiere parcheo inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1543148898-0a32d4cf6d1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3MjQ5MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-155120",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-155120",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-155120"
+      ]
+    }
+  },
+  {
     "id": 4701,
     "fecha": "2026-12-19T21:32:09Z",
     "categoria": "Ciberseguridad",
@@ -74845,90 +74893,5 @@
         "https://www.lefigaro.fr/secteur/high-tech/la-maison-blanche-accuse-l-ia-chinoise-kimi-d-avoir-siphonne-le-savoir-faire-d-anthropic-20260722"
       ]
     }
-  },
-  {
-    "id": 1620,
-    "fecha": "2026-07-24T13:27:03Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Coeficiente Genio para IA",
-    "resumen": "Se propone un nuevo métrico, el Coeficiente Genio, para medir la capacidad de los modelos de lenguaje de IA para entender el contexto y las intenciones detrás de una solicitud, ya que la brecha entre lo que se solicita y lo que se entiende puede llevar a resultados inesperados. Esto es especialmente importante con el aumento de los agentes de IA proactivos que pueden tomar acciones en el mundo real sin supervisión.",
-    "url_imagen": "https://images.unsplash.com/photo-1694903110330-cc64b7e1d21d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4OTk2MjN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/07/why-ai-needs-a-genie-coefficient.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:why ai needs a genie coefficient",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "books.google.com",
-        "en.wikipedia.org",
-        "metarationality.com",
-        "metr.org",
-        "ourworldindata.org",
-        "simonwillison.net",
-        "spectrum.ieee.org",
-        "taubench.com",
-        "www.cna.org",
-        "www.fastly.com",
-        "www.lesswrong.com",
-        "www.schneier.com",
-        "www.theguardian.com"
-      ],
-      "url": [
-        "https://metarationality.com/purpose-of-meaning",
-        "https://metarationality.com/reasonable-reference",
-        "https://metr.org/blog/2026-06-26-gpt-5-6-sol/",
-        "https://ourworldindata.org/what-is-the-gini-coefficient",
-        "https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive/",
-        "https://spectrum.ieee.org/ai-agent-benchmark",
-        "https://spectrum.ieee.org/ai-agents-safety",
-        "https://spectrum.ieee.org/prompt-injection-attack",
-        "https://spectrum.ieee.org/tag/agentic-ai",
-        "https://spectrum.ieee.org/tag/alexa",
-        "https://spectrum.ieee.org/tag/siri",
-        "https://spectrum.ieee.org/tag/terry-winograd",
-        "https://taubench.com/",
-        "https://www.cna.org/analyses/2022/09/goodharts-law",
-        "https://www.fastly.com/blog/using-gini-coefficient-plan-edge-capacity",
-        "https://www.law.cornell.edu/wex/mens_rea",
-        "https://www.lesswrong.com/posts/qJYMbrabcQqCZ7iqm/impossiblebench-measuring-reward-hacking-in-llm-coding-1",
-        "https://www.theguardian.com/commentisfree/2026/jun/16/anthropic-fable-ai"
-      ]
-    }
-  },
-  {
-    "id": 1619,
-    "fecha": "2026-07-24T13:26:58Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Fuga de datos en app de oración vaticana",
-    "resumen": "Una API con vulnerabilidades expone información personal de más de 700.000 usuarios en todo el mundo, incluyendo nombres, direcciones de correo electrónico, ubicación y estado del sitio, lo que puede ser fácilmente accesado por cualquier persona con un navegador. El vector de ataque es un endpoint de API poroso que no requiere autenticación, lo que facilita el acceso no autorizado a la información sensible de los usuarios.",
-    "url_imagen": "https://images.unsplash.com/photo-1711411915583-d6d1d9439047?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ4OTk2MTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/vatican-official-prayer-app-leaks-700k-pii",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:vatican s official prayer app leaks 700k global users pii",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials (se infiere que las credenciales o información sensible no están adecuadamente protegidas debido a la falta de autenticación en el endpoint de API)"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
   }
 ]
