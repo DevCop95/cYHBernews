@@ -1,5 +1,32 @@
 [
   {
+    "id": 4709,
+    "fecha": "2026-12-20T21:01:33Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad Stored XSS en Quiz and Survey Master WordPress < 11.3.4 permite escalada de privilegios CVE-2026-132086",
+    "resumen": "La falta de sanitización del CSS personalizado en el renderizador legado permite a usuarios con rol de contributor inyectar scripts y ejecutar ataques Stored XSS contra administradores. La explotación compromete la integridad de sesiones y datos en sitios WordPress que usan QSM antes de la versión 11.3.4.",
+    "url_imagen": "https://images.unsplash.com/photo-1542255034-288a8a58a2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4MDA0OTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/529032",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-132086",
+    "ttps": [
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-132086"
+      ]
+    }
+  },
+  {
     "id": 4708,
     "fecha": "2026-12-20T18:01:33Z",
     "categoria": "Ciberseguridad",
@@ -74858,26 +74885,5 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 1626,
-    "fecha": "2026-07-24T16:33:58Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en jackson-databind",
-    "resumen": "Se ha identificado una vulnerabilidad (CVE-2021-20190) en versiones anteriores a 2.9.10.7 de jackson-databind, que afecta la confidencialidad, integridad y disponibilidad de los datos debido a una mala gestión de la interacción entre gadgets de serialización y escritura. Los productos afectados incluyen netapp:active_iq_unified_manager, fasterxml:jackson-databind y netapp:oncommand_api_services.",
-    "url_imagen": "https://images.unsplash.com/flagged/photo-1550949078-fbd850f36ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5MTA4Mzh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2021-20190",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2021-20190",
-    "ttps": [],
-    "iocs": {
-      "ipv4": [
-        "2.9.10.7"
-      ],
-      "cve": [
-        "CVE-2021-20190"
-      ]
-    }
   }
 ]
