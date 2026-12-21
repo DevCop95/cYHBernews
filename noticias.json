@@ -1,5 +1,46 @@
 [
   {
+    "id": 4711,
+    "fecha": "2026-12-21T00:01:50Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-156190 permite ejecución remota de comandos en Symetrix Edge Audio DSP 1.26",
+    "resumen": "La vulnerabilidad en el componente arc_mix_cgi del DSP permite inyección de comandos del sistema operativo mediante manipulación remota, alcanzando una puntuación CVSS 10.0. La falta de respuesta del fabricante aumenta el riesgo de explotación por actores maliciosos.",
+    "url_imagen": "https://images.unsplash.com/photo-1763568258439-de52f4b4e7f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4MTEzMTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-156190",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-156190",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-156190"
+      ]
+    }
+  },
+  {
+    "id": 4710,
+    "fecha": "2026-12-21T00:01:47Z",
+    "categoria": "IA",
+    "severidad": "INFO",
+    "titulo": "Experimento muestra que juegos clásicos ralentizan agentes de IA en auditorías de AWS en un 21 %",
+    "resumen": "Un equipo de ciberseguridad introdujo juegos retro como Tetris y NetHack como señuelos en un entorno vulnerable de AWS; los modelos de IA (GPT-6 Astra, Kimi K3, GLM 5.3) gastaron más tiempo y recursos, reduciendo la tasa de éxito de sus objetivos en un 21 % y multiplicando por 2,7 el tiempo de ejecución. La técnica explota el “specification gaming” de los agentes autónomos para generar defensas de bajo coste y alta efectividad.",
+    "url_imagen": "https://images.unsplash.com/photo-1660165458059-57cfb6cc87e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4MTEzMDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/robotica-e-ia/resulta-que-hay-forma-muy-humana-para-ralentizar-ataques-basados-agentes-ia-entretenerlos-videojuegos",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:resulta que hay una forma muy humana de ralentizar los ataques basados en agentes de ia entretenerlos con videojuegos",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4709,
     "fecha": "2026-12-20T21:01:33Z",
     "categoria": "Ciberseguridad",
@@ -74832,58 +74873,5 @@
         "CVE-2023-52494"
       ]
     }
-  },
-  {
-    "id": 1629,
-    "fecha": "2026-07-24T22:01:14Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en Bing Images",
-    "resumen": "Se ha descubierto una vulnerabilidad en Bing Images que permite ejecutar comandos como SYSTEM en los servidores de Microsoft mediante la subida de un archivo SVG malicioso, afectando tanto máquinas Windows como Linux en la flota de procesamiento de imágenes. La vulnerabilidad, identificada con los CVE-2026-32194, ha sido parcheada por Microsoft.",
-    "url_imagen": "https://images.unsplash.com/photo-1669279857939-1f7762f85c64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5MzA0NzV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/bing-images-flaws-let-crafted-svgs-run.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-32194",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-32194"
-      ]
-    }
-  },
-  {
-    "id": 1628,
-    "fecha": "2026-07-24T19:18:34Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Phishing Fantasma Evita Detección",
-    "resumen": "El \"Ghost Phishing\" permite que las páginas de phishing permanezcan ocultas hasta que el navegador del usuario las descifra y renderiza, evitando así la detección en análisis de seguridad estáticos. Herramientas como ANY.RUN ofrecen visibilidad a nivel de navegador para detectar contenido de phishing descifrado y cambios en el DOM en tiempo de ejecución.",
-    "url_imagen": "https://images.unsplash.com/photo-1780253256194-34e5867ccb8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5MjA3MTR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/Cyber_Security_Channel/114045",
-    "fuente": "TG: Cyber Security Channel",
-    "dedup_key": "txt:what if the phishing page that steals access never appears in the security scan you trust ghost phishing can keep",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1497",
-        "name": "Virtualization/Sandbox Evasion (se menciona evasión de detección en análisis de seguridad estáticos)"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1583",
-        "name": "Acquire Infrastructure (no se menciona explícitamente, pero se infiere que el atacante necesita infraestructura para alojar la página de phishing)"
-      }
-    ],
-    "iocs": {}
   }
 ]
