@@ -1,5 +1,55 @@
 [
   {
+    "id": 4717,
+    "fecha": "2026-12-21T06:01:59Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-86036 permite acceso no autenticado a relays de WeeChat 4.3.0-4.9.3",
+    "resumen": "La vulnerabilidad en el manejador de hash de contraseñas del relay de WeeChat omite la verificación del algoritmo plain, otorgando una sesión autenticada sin credenciales a atacantes que alcancen el relay protegido. Afecta a versiones 4.3.0 a 4.9.3; la versión 4.9.4 corrige el fallo.",
+    "url_imagen": "https://images.unsplash.com/photo-1532522750741-628fde798c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4MzI5MjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-86036",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-86036",
+    "ttps": [
+      {
+        "id": "T1212",
+        "name": "Exploitation for Credential Access"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-86036"
+      ]
+    }
+  },
+  {
+    "id": 4716,
+    "fecha": "2026-12-21T06:01:56Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica en Keycloak permite el secuestro de cuentas de administrador sin MFA",
+    "resumen": "Un bypass de autenticación en Keycloak está siendo explotado activamente, permitiendo a atacantes tomar control de cuentas, incluidas las de administradores, sin necesidad de contraseñas ni MFA. El vector implica solicitudes manipuladas al endpoint de token, comprometiendo la integridad de los sistemas de gestión de identidades.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644807802-497b674c6ac2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4MzI5MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:critical keycloak flaw reportedly exploited to hijack accounts",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1556",
+        "name": "Modify Authentication Process"
+      },
+      {
+        "id": "T1556.006",
+        "name": "Multi-Factor Authentication"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4715,
     "fecha": "2026-12-21T03:01:49Z",
     "categoria": "Ciberseguridad",
@@ -74854,42 +74904,5 @@
         "CVE-2022-29458"
       ]
     }
-  },
-  {
-    "id": 1635,
-    "fecha": "2026-07-25T08:00:35Z",
-    "categoria": "IA",
-    "severidad": "ALTA",
-    "titulo": "Empresas tecnológicas defienden IA abierta",
-    "resumen": "25 empresas tecnológicas, incluyendo Nvidia, Microsoft y Meta, han firmado una carta abierta al gobierno estadounidense para pedir que no restrinja los modelos de IA de pesos abiertos, argumentando que esto podría frenar la competencia y la innovación, y que la transparencia de los modelos abiertos es esencial para la seguridad. La carta resalta que depender exclusivamente de modelos cerrados no es seguro, ya que están sujetos a fallos o ataques que pueden pasar desapercibidos.",
-    "url_imagen": "https://images.unsplash.com/photo-1694903089438-bf28d4697d9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjY0MzV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/servicios/depender-unicamente-modelos-cerrados-no-seguro-25-empresas-tecnologicas-salen-defensa-ia-open-source",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:depender únicamente de modelos cerrados no es seguro 25 empresas tecnológicas salen en defensa de la ia abierta",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "platform.instagram.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://i.blogs.es/3e8cfb/openai-sandbox/375_142.jpeg",
-        "https://i.blogs.es/669e3b/gemini_generated_image_j3krkdj3krkdj3kr/1024_2000.jpeg"
-      ]
-    }
-  },
-  {
-    "id": 1634,
-    "fecha": "2026-07-25T08:00:24Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidades en NodeBB",
-    "resumen": "Se han descubierto ocho vulnerabilidades de seguridad en NodeBB, que podrían exponer el acceso de administrador y chats privados, y que han sido detectadas por agentes de pentesting de IA de Aikido Security. Todas las versiones anteriores a 4.14.0 están afectadas, pero NodeBB ha publicado una actualización de seguridad en la versión 4.14.2.",
-    "url_imagen": "https://images.unsplash.com/photo-1633242817503-60e9390aee53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NjY0MjV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/nodebb-patches-eight-ai-found-flaws.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:nodebb patches eight ai found flaws exposing admin access and private chats",
-    "ttps": [],
-    "iocs": {}
   }
 ]
