@@ -1,5 +1,55 @@
 [
   {
+    "id": 4715,
+    "fecha": "2026-12-21T03:01:49Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2027-20594 permite escalada de privilegios sin interacción en WLAN",
+    "resumen": "Un error lógico en la gestión de permisos de la pila WLAN permite a un atacante remoto o cercano obtener privilegios de administrador sin requerir ejecución previa ni interacción del usuario. El fallo, catalogado como CVE-2027-20594, será corregido mediante el parche WCNCR00560216 (Issue ID: MSV-14608).",
+    "url_imagen": "https://images.unsplash.com/photo-1624718666169-674e3779c524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4MjIxMDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/529653",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2027-20594",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2027-20594"
+      ]
+    }
+  },
+  {
+    "id": 4714,
+    "fecha": "2026-12-21T03:01:47Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-156192 permite bypass de autenticación remota en Symetrix Edge Audio DSP 1.26",
+    "resumen": "La vulnerabilidad crítica (CVSS 10.0) afecta la función IsUserAuthenticated del módulo arc_mix_cgi, posibilitando que un atacante remoto eluda la autenticación y tome control del DSP. El fallo se descubrió en la versión 1.26 y el proveedor no ha emitido parche ni respuesta oficial.",
+    "url_imagen": "https://images.unsplash.com/photo-1583743493454-f122b10f8920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4MjIxMDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-156192",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-156192",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1556.006",
+        "name": "Multi-Factor Authentication"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-156192"
+      ]
+    }
+  },
+  {
     "id": 4713,
     "fecha": "2026-12-21T00:32:32Z",
     "categoria": "Ciberseguridad",
@@ -74839,55 +74889,6 @@
     "enlace_original": "https://thehackernews.com/2026/07/nodebb-patches-eight-ai-found-flaws.html",
     "fuente": "The Hacker News",
     "dedup_key": "txt:nodebb patches eight ai found flaws exposing admin access and private chats",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1633,
-    "fecha": "2026-07-25T05:39:43Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Golden Chickens: Nuevas Familias Malware",
-    "resumen": "Los actores detrás del ecosistema de malware-as-a-service (MaaS) Golden Chickens han resurgido con cuatro nuevas familias de malware, incluyendo TinyEgg, ChonkyChicken y variantes, lo que indica una continua evolución y persistencia de la amenaza a pesar de las revelaciones públicas sobre su funcionamiento interno. Estas nuevas familias de malware pueden ser utilizadas para ataques dirigidos y campañas de phishing, representando un riesgo significativo para la seguridad de la información.",
-    "url_imagen": "https://images.unsplash.com/photo-1680008863630-42f34973707b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NTc5ODR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/golden-chickens-resurfaces-with-four.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:golden chickens resurfaces with four new malware families and modular implants",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1588",
-        "name": "Obtain Capabilities"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1189",
-        "name": "Drive-by Compromise"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1632,
-    "fecha": "2026-07-25T02:11:56Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "Seguridad de Agentes AI",
-    "resumen": "La seguridad de agentes de inteligencia artificial (AI) está avanzando a través de una curva de madurez conocida, desde la adopción hasta la visibilidad y finalmente el control, pero se ha descubierto que aplicar el principio de privilegios mínimos a estos agentes es más difícil de lo imaginado, lo que ha llevado a diversas aproximaciones como el filtrado de comandos y controles de acceso a nivel de identidad.",
-    "url_imagen": "https://images.unsplash.com/photo-1782330389090-3df48ad9c975?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NDU1MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/seeing-ai-agents-is-not-enough-security.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:seeing ai agents is not enough security teams must enforce what they can do",
     "ttps": [],
     "iocs": {}
   }
