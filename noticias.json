@@ -1,5 +1,54 @@
 [
   {
+    "id": 4713,
+    "fecha": "2026-12-21T00:32:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "España registra 33 brechas de datos en 18 días, con 7.090 notificaciones a la AEPD en 2026",
+    "resumen": "El incremento de incidentes muestra fallos en capas de defensa perimetral y de autenticación, con vectores que van desde formularios vulnerables hasta exposición de datos de tarjetas y expedientes clínicos. La tendencia sugiere una necesidad urgente de reforzar la segmentación, MFA y monitorización de accesos en entornos críticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4MTMxNTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "http://www.elladodelmal.com/2026/12/diciembre-2026-33-brechas-en-18-dias.html",
+    "fuente": "El Lado Del Mal",
+    "dedup_key": "txt:diciembre 2026 33 brechas en 18 dias que sucede en espana este mes y como pararlo por capas",
+    "ttps": [],
+    "iocs": {
+      "domain": [
+        "booking.com"
+      ]
+    }
+  },
+  {
+    "id": 4712,
+    "fecha": "2026-12-21T00:32:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-97700 permite escape de sandbox JavaScript en delight-rhino-sandbox antes de la v0.2.5",
+    "resumen": "La vulnerabilidad permite a un atacante que suministre código JavaScript evadir las restricciones del sandbox y acceder a clases Java del classpath, comprometiendo la integridad del entorno. Fue corregida en la versión 0.2.5.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064643087-96ce7f0737c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4MTMxNTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/529654",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-97700",
+    "ttps": [
+      {
+        "id": "T1497.001",
+        "name": "System Checks"
+      },
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-97700"
+      ]
+    }
+  },
+  {
     "id": 4711,
     "fecha": "2026-12-21T00:01:50Z",
     "categoria": "Ciberseguridad",
@@ -74841,37 +74890,5 @@
     "dedup_key": "txt:seeing ai agents is not enough security teams must enforce what they can do",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1631,
-    "fecha": "2026-07-25T02:11:50Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Brecha de datos en OnTrac",
-    "resumen": "La empresa de entrega de paquetes OnTrac informa a sus clientes sobre una brecha de datos después de que hackers accedieron a su red corporativa, pudiendo haber obtenido detalles personales de los clientes, lo que supone un incidente de seguridad con potencial impacto en la privacidad digital de los afectados.",
-    "url_imagen": "https://images.unsplash.com/photo-1494778752932-64ee27ba2a37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NDU1MTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/ontrac-notifies-customers-of-data-breach-after-network-hack/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:ontrac notifies customers of data breach after network hack",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1630,
-    "fecha": "2026-07-24T22:01:49Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad Linux CVE-2023-52494",
-    "resumen": "Se ha identificado una vulnerabilidad de alto riesgo (CVSS 7.8) en el kernel de Linux, específicamente en el módulo MHI, que podría permitir ataques de denegación de servicio (DoS) o corrupción de memoria debido a un puntero de lectura no alineado en el anillo de eventos. La vulnerabilidad afecta versiones del kernel de Linux y se ha resuelto con la adición de una verificación de alineación para el puntero de lectura.",
-    "url_imagen": "https://images.unsplash.com/photo-1719253481072-5579e62d0a3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5MzA1MDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2023-52494",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2023-52494",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2023-52494"
-      ]
-    }
   }
 ]
