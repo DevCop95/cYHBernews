@@ -1,5 +1,98 @@
 [
   {
+    "id": 4723,
+    "fecha": "2026-12-21T10:56:27Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-115258 permite eliminación arbitraria de archivos en plugin Chat AI de WordPress antes de v2.3",
+    "resumen": "La vulnerabilidad de path traversal en el plugin Chat AI with Dispatcher (≤ 2.3) permite a usuarios no autenticados borrar archivos del servidor mediante el widget público de chat, facilitando denegación de servicio o toma completa del sitio. La explotación requiere que el widget esté activo y no hay mitigación en versiones anteriores.",
+    "url_imagen": "https://images.unsplash.com/photo-1585835301403-3046a2509a12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4NTA1ODd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-115258",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-115258",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1107",
+        "name": "File Deletion"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-115258"
+      ]
+    }
+  },
+  {
+    "id": 4722,
+    "fecha": "2026-12-21T10:56:25Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CEOs contratan negociadores de rescate por adelantado ante la explosión de ransomware impulsado por IA",
+    "resumen": "Ante el aumento de ataques de ransomware que utilizan IA para automatizar el descubrimiento de vulnerabilidades y la extorsión, altos ejecutivos están pagando retenciones a negociadores especializados para garantizar respuesta inmediata y validar pagos en bitcoin. La medida refleja la saturación de los equipos de respuesta a incidentes y la falta de cobertura completa de los ciberseguros.",
+    "url_imagen": "https://images.unsplash.com/photo-1581397867212-e05b3692d16b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4NTA1ODV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/empresas-y-economia/algunos-ceos-no-confian-frenar-ciberataques-ahora-pagan-negociadores-rescates-adelantado",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:algunos ceos ya no confian en frenar los ciberataques ahora pagan negociadores de rescates por adelantado",
+    "ttps": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      },
+      {
+        "id": "T1588.006",
+        "name": "Vulnerabilities"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4721,
+    "fecha": "2026-12-21T10:56:20Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "HPE iLO y Cray EX expuestos a 14 vulnerabilidades críticas, incluido CVE-2026-155706",
+    "resumen": "Se identificaron 14 fallos en los módulos iLO (versions 5-7) y en la plataforma Cray EX, con dos vulnerabilidades críticas que permiten eludir autenticación IPMI y ejecutar código arbitrario en el arranque UEFI PXE. La explotación remota sin autenticación afecta a entornos de servidores y supercomputadoras, requiriendo actualización inmediata del firmware.",
+    "url_imagen": "https://images.unsplash.com/photo-1494778752932-64ee27ba2a37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4NTA1ODB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-hpe-6",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-155706,cve-2026-97631",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1542.003",
+        "name": "Bootkit"
+      },
+      {
+        "id": "T1546.003",
+        "name": "Windows Management Instrumentation Event Subscription"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      }
+    ],
+    "iocs": {
+      "ipv4": [
+        "2.6.6.0"
+      ],
+      "cve": [
+        "CVE-2026-155706",
+        "CVE-2026-97631"
+      ]
+    }
+  },
+  {
     "id": 4720,
     "fecha": "2026-12-21T09:01:52Z",
     "categoria": "Ciberseguridad",
@@ -74773,103 +74866,6 @@
     "fuente": "Wired Security",
     "dedup_key": "txt:the openai models that hacked hugging face were active on the internet for days",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1642,
-    "fecha": "2026-07-25T13:14:31Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Phishing de seguros evoluciona a secuestro de cuentas",
-    "resumen": "Investigaciones recientes sobre operaciones de phishing enfocadas en seguros revelan un enfoque más inmediato, donde los atacantes utilizan técnicas de phishing para secuestrar cuentas de forma real-time, en lugar de recopilar credenciales para usarlas más tarde. Esto representa un cambio en el modelo tradicional de phishing, donde los atacantes ahora buscan explotar las credenciales de forma instantánea.",
-    "url_imagen": "https://images.unsplash.com/photo-1719255417989-b6858e87359e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5ODUyNzF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/ctm360-research-reveals-how-insurance.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:ctm360 research reveals how insurance phishing has evolved into real time account hijacking",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1110",
-        "name": "Brute Force"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1640,
-    "fecha": "2026-07-25T10:23:44Z",
-    "categoria": "IA",
-    "severidad": "CRITICA",
-    "titulo": "España apuesta por IA soberana",
-    "resumen": "El Estado español ha invertido en Sherpa.ai, una empresa vasca especializada en IA y privacidad de datos, con el objetivo de desarrollar una inteligencia artificial \"soberana\" que permita entrenar y utilizar grandes modelos de lenguaje sin comprometer la seguridad de los datos de los clientes. La ronda de financiación de 18 millones de dólares también contó con la participación de fondos de capital riesgo como Forgepoint Capital y Mundi Ventures.",
-    "url_imagen": "https://images.unsplash.com/photo-1782338937633-890b1429bc4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NzUwMjR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/empresas-y-economia/espana-quiere-tener-su-propia-ia-soberana-primer-paso-se-llama-sherpa-ai-estado-accionista",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:españa quiere tener su propia ia soberana el primer paso se llama sherpa ai y el estado ya es accionista",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "platform.instagram.com",
-        "www.expansion.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://i.blogs.es/a92f8d/samsung-mistral/375_142.jpeg",
-        "https://i.blogs.es/d33514/sherpa/1024_2000.jpeg",
-        "https://www.eleconomista.es/tecnologia/noticias/13995353/07/26/la-sepi-digital-invierte-en-sherpaai-para-reforzar-la-soberania-en-ia.html",
-        "https://www.elmundo.es/economia/empresas/2026/07/06/6a47e30cfc6c8398728b45c8.html",
-        "https://www.expansion.com/expansion-empleo/emprendedores/2026/07/06/6a4b3b78468aeb854d8b457c.html"
-      ]
-    }
-  },
-  {
-    "id": 1639,
-    "fecha": "2026-07-25T10:23:37Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad RCE en GitLab",
-    "resumen": "Un investigador de seguridad ha publicado un proof-of-concept (PoC) que explota una vulnerabilidad de ejecución de comandos remotos (RCE) en servidores GitLab 18.11.3 no parcheados, permitiendo a usuarios autenticados ejecutar comandos como git sin necesidad de derechos de administrador. La explotación se logra mediante la creación de dos notebooks Jupyter personalizados y la solicitud de su diff.",
-    "url_imagen": "https://images.unsplash.com/photo-1583695477819-357b45d15825?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5NzUwMTd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/researcher-publishes-gitlab-rce-poc.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:researcher publishes gitlab rce poc letting authenticated users run commands as git",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1555",
-        "name": "Credentials from Password Stores"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
     "iocs": {}
   }
 ]
