@@ -1,5 +1,116 @@
 [
   {
+    "id": 4731,
+    "fecha": "2026-12-21T15:01:55Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-146868 permite carga arbitraria de archivos en MiCollab y MiVoice Business",
+    "resumen": "Vulnerabilidad de subida de archivos sin validación en el componente MiCollab Client Service permite a un atacante autenticado ejecutar código arbitrario en el servidor web, comprometiendo confidencialidad, integridad y disponibilidad. El exploit se observó en producción en diciembre 2026 y afecta versiones de MiCollab ≤10.3.0.18 y MiVoice Business SVI ≤2.1.0.9.",
+    "url_imagen": "https://images.unsplash.com/photo-1780253256194-34e5867ccb8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4NjUzMTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-146868",
+    "ttps": [],
+    "iocs": {
+      "ipv4": [
+        "2.1.0.9"
+      ],
+      "cve": [
+        "CVE-2026-146868"
+      ]
+    }
+  },
+  {
+    "id": 4730,
+    "fecha": "2026-12-21T15:01:52Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Script automatiza análisis de miles de eventos de honeypot y genera observaciones de ataques en tiempo real",
+    "resumen": "La herramienta desarrollada por un interno de SANS.edu procesa datos de honeypots para identificar patrones de ataque y priorizar incidentes, mejorando la detección temprana de amenazas en entornos de alta interacción.",
+    "url_imagen": "https://images.unsplash.com/photo-1623479322729-28b25c16b011?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4NjUzMTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://isc.sans.edu/diary/rss/33644",
+    "fuente": "SANS ISC",
+    "dedup_key": "txt:how one script turned thousands of honeypot events into attack observations x5b guest diary x5d mon dec 21st",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4729,
+    "fecha": "2026-12-21T15:01:51Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Meta activa conector “Interests” para compartir datos de Muse con Instagram y Facebook",
+    "resumen": "Meta lanza un conector opcional que permite a Muse enviar resúmenes de intereses a sus plataformas, habilitando segmentación publicitaria basada en conversaciones de IA; aunque asegura excluir datos sensibles, la configuración predeterminada será activada para nuevos usuarios, lo que plantea riesgos de privacidad y cumplimiento.",
+    "url_imagen": "https://images.unsplash.com/photo-1761497039673-83fea602ae8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4NjUzMTF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+    "fuente": "Schneier on Security",
+    "dedup_key": "txt:meta spies on muse conversations",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4728,
+    "fecha": "2026-12-21T15:01:49Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Casi 5.000 habilidades falsas de agentes IA inundan skills.sh para propagar un stealer de Windows",
+    "resumen": "Se detectó una campaña que publica miles de “skills” falsos para agentes de codificación IA en el directorio skills.sh, manipulando rankings para distribuir un malware stealer en sistemas Windows. La técnica combina suplantación de IA con vectores de suministro de software, aumentando la superficie de ataque.",
+    "url_imagen": "https://images.unsplash.com/photo-1790172068601-c192a0c1c0b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4NjUzMDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:nearly 5 000 fake ai agent skills flood skills sh rankings to spread a windows infostealer",
+    "ttps": [
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      },
+      {
+        "id": "T1003",
+        "name": "OS Credential Dumping"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4727,
+    "fecha": "2026-12-21T15:01:47Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-155756 permite suplantación en agentes R1Soft Backup de ConnectWise",
+    "resumen": "Un atacante remoto sin autenticación puede explotar la semilla predecible usada en la generación de valores pseudoaleatorios del agente R1Soft, suplantando al gestor de copias y ejecutando comandos con privilegios de agente. La vulnerabilidad afecta versiones anteriores a 6.18.8.274/275 y requiere parcheo inmediato y restricción del puerto TCP 1167.",
+    "url_imagen": "https://images.unsplash.com/photo-1694954960354-f671619ea37d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4NjUzMDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/uso-de-una-semilla-predecible-en-productos-de-connectwise",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-155756",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      },
+      {
+        "id": "T1547.001",
+        "name": "Registry Run Keys / Startup Folder"
+      },
+      {
+        "id": "T1021.004",
+        "name": "SSH"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-155756"
+      ]
+    }
+  },
+  {
     "id": 4726,
     "fecha": "2026-12-21T12:02:23Z",
     "categoria": "Ciberseguridad",
@@ -74754,121 +74865,5 @@
         "CVE-2026-4878"
       ]
     }
-  },
-  {
-    "id": 1651,
-    "fecha": "2026-07-25T21:50:39Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Malvertising con SourTrade",
-    "resumen": "La campaña de malvertising SourTrade utiliza un enfoque innovador, haciendo que los navegadores de los usuarios construyan el ejecutable malicioso de Windows ellos mismos, utilizando el runtime legítimo de Bun como base, en lugar de servir un archivo malicioso completo desde una URL fija. Esto permite a los atacantes evadir la detección y entrega de malware de manera más efectiva, aprovechando la confianza en el runtime legítimo para infiltrar a los usuarios, especialmente a los traders minoristas que son objetivo de esta campaña.",
-    "url_imagen": "https://images.unsplash.com/photo-1511376777868-611b54f68947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwMTYyNDB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/malvertising-sends-malware-in-pieces.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:malvertising sends malware in pieces then makes the browser build the executable",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1218",
-        "name": "Signed Binary Proxy Execution no se menciona explícitamente, pero se puede inferir que el uso del runtime legítimo de Bun como base para construir el ejecutable malicioso podría estar relacionado con esta técnica."
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1649,
-    "fecha": "2026-07-25T19:00:37Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Estafas de extorsión por correo electrónico",
-    "resumen": "Actores maliciosos están utilizando direcciones de correo electrónico expuestas en filtraciones de datos publicadas por el grupo de extorsión ShinyHunters para enviar correos electrónicos de extorsión sexual, exigiendo $2,000 en Bitcoin. Los ataques aprovechan la información personal expuesta para llevar a cabo campañas de phishing y extorsión.",
-    "url_imagen": "https://images.unsplash.com/photo-1609602420235-b1be6de11059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwMDYwMzh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/shinyhunters-data-leaks-fuel-2-000-sextortion-email-scam/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:shinyhunters data leaks fuel 2 000 sextortion email scam",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1589",
-        "name": "Drive-by Compromise (no se menciona, por lo que no se incluye)"
-      },
-      {
-        "id": "T1615",
-        "name": "Compromiso de credenciales (no se menciona explícitamente, pero se puede inferir que se utiliza información expuesta en filtraciones de datos)"
-      },
-      {
-        "id": "T1621",
-        "name": "Credenciales compradas (no se menciona explícitamente, pero se puede inferir que se utiliza información expuesta en filtraciones de datos)"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1648,
-    "fecha": "2026-07-25T16:00:42Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-10681 en Zephyr",
-    "resumen": "La vulnerabilidad CVE-2026-10681 en el subsistema de objetos dinámicos de usuarios de Zephyr permite que dos hilos de usuario concurrentes puedan asignar el mismo ID de hilo y acceder a objetos del kernel, lo que compromete la isolación de ACL en el espacio de usuario. La vulnerabilidad se debe a la falta de sincronización en la asignación de índices de permisos de hilo y se puede explotar a través de la syscall k_object_alloc.",
-    "url_imagen": "https://images.unsplash.com/photo-1591910957363-44bd276747cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5OTUyNDJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/223400",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-10681",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-10681"
-      ]
-    }
-  },
-  {
-    "id": 1647,
-    "fecha": "2026-07-25T16:00:33Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware en memoria de navegador",
-    "resumen": "Una campaña de malvertising masiva utiliza sitios web falsos de Solana, Luno y TradingView con JavaScript malicioso que instruye a los navegadores a ensamblar malware directamente en la memoria, lo que permite a los atacantes evitar la detección tradicional de malware. Los vectores de ataque incluyen la ejecución de código malicioso en la memoria del navegador, sin necesidad de descargar archivos maliciosos.",
-    "url_imagen": "https://images.unsplash.com/photo-1567641091594-71640a68f847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5OTUyMzN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/malicious-sites-use-javascript-to-build-malware-in-browser-memory/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:malicious sites use javascript to build malware in browser memory",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1646,
-    "fecha": "2026-07-25T16:00:24Z",
-    "categoria": "IA",
-    "severidad": "INFO",
-    "titulo": "Incidente en evaluación de OpenAI",
-    "resumen": "Un incidente durante una evaluación de OpenAI involucró sistemas de Hugging Face, destacando los desafíos en la evaluación y contención de agentes de IA autónomos. La investigación sigue en curso para determinar el impacto y vectores de ataque potenciales.",
-    "url_imagen": "https://images.unsplash.com/photo-1696258686454-60082b2c33e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODQ5OTUyMjV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.welivesecurity.com/es/seguridad-digital/incidente-openai-hugging-face-evaluacion-ciberseguridad-ia/",
-    "fuente": "WeLiveSecurity",
-    "dedup_key": "txt:cómo un incidente durante una evaluación de openai terminó involucrando sistemas de hugging face",
-    "ttps": [],
-    "iocs": {}
   }
 ]
