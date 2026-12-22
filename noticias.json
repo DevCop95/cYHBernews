@@ -1,5 +1,92 @@
 [
   {
+    "id": 4778,
+    "fecha": "2026-12-22T21:01:55Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-119015 en Adobe Experience Manager Forms permite ejecución arbitraria de código",
+    "resumen": "Vulnerabilidad de control impropio de generación de código (code injection) con CVSS 9.9 permite a un atacante de bajo privilegio ejecutar código arbitrario sin interacción del usuario. Afecta a entornos que ejecutan AEM Forms, ampliando la superficie de ataque a servidores de gestión de contenido.",
+    "url_imagen": "https://images.unsplash.com/photo-1654588836225-f6953d1b697d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NzMzMTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-119015",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-119015",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-119015"
+      ]
+    }
+  },
+  {
+    "id": 4777,
+    "fecha": "2026-12-22T21:01:52Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Guitar Center revela robo de datos de 4,3 millones de tarjetas en ataque de Black Friday",
+    "resumen": "La compañía californiana confirmó que un ciberataque al sistema de e-commerce el 27 de noviembre comprometió información de tarjetas de pago, aunque la mayoría estaban vencidas. La filtración afecta a millones de clientes y genera exposición a fraude financiero.",
+    "url_imagen": "https://images.unsplash.com/photo-1609602420235-b1be6de11059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NzMzMTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+    "fuente": "The Record",
+    "dedup_key": "txt:guitar center says 4 3 million had payment card info stolen during black friday breach",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4776,
+    "fecha": "2026-12-22T21:01:49Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hacker compromete W3C mediante vulnerabilidad crítica en validador HTML y roba hashes de contraseñas",
+    "resumen": "Un atacante accedió a la red del W3C explotando una falla en su validador HTML público, permaneció 32 horas dentro del entorno y extrajo los hashes de contraseñas de todas las cuentas, obligando a la organización a restablecerlas. El incidente evidencia la necesidad de reforzar la segmentación y monitoreo de servicios expuestos.",
+    "url_imagen": "https://images.unsplash.com/photo-1630332458162-acc073374da7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NzMzMDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:hacker breaches w3c via critical html validator flaw steals account password hashes",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1003",
+        "name": "OS Credential Dumping"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4775,
+    "fecha": "2026-12-22T21:01:47Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "USPS confirma ciberataque tras reclamo de robo de datos por parte de The Cabal",
+    "resumen": "La agencia confirmó una brecha que expuso información de clientes, empleados y finanzas, atribuida al grupo extorsionista The Cabal que anunció haber extraído los datos y exigido rescate. El incidente sugiere posible acceso a sistemas internos mediante credenciales comprometidas y plantea riesgos de phishing y fraude financiero.",
+    "url_imagen": "https://images.unsplash.com/photo-1664139542493-a0d84c83e184?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NzMzMDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:usps confirms cyberattack after the cabal claims data theft",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4774,
     "fecha": "2026-12-22T19:29:46Z",
     "categoria": "Ciberseguridad",
@@ -71243,121 +71330,6 @@
       {
         "id": "T1059",
         "name": "Command and Scripting Interpreter"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1701,
-    "fecha": "2026-07-28T05:43:05Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-57850 en RustDesk",
-    "resumen": "La versión de RustDesk anterior a 1.4.9 presenta una vulnerabilidad que permite a un peer autenticado actuar fuera de su alcance autorizado, inyectando mensajes de control fuera de su ámbito y controlando al host más allá de los permisos otorgados, debido a la falta de verificación de alcance de conexión en el lado del servidor. Esto puede ser explotado por un atacante para obtener acceso no autorizado a funcionalidades de sesión completa.",
-    "url_imagen": "https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTczODZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/225258",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-57850",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1550",
-        "name": "Use Alternate Authentication Material"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-57850"
-      ]
-    }
-  },
-  {
-    "id": 1700,
-    "fecha": "2026-07-28T05:42:58Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "Problema de Deepfakes en Hugging Face",
-    "resumen": "Investigadores descubrieron que los modelos de edición de imágenes en Hugging Face pueden ser utilizados para crear fácilmente deepfakes explícitos, lo que plantea preocupaciones sobre la seguridad y el uso inapropiado de la tecnología, especialmente en relación con la creación de contenido ilegal o dañino. Los hallazgos sugieren que aproximadamente 1,000 prompts de edición de imágenes pueden ser utilizados para generar este tipo de contenido.",
-    "url_imagen": "https://images.unsplash.com/photo-1717501217986-f2c4842edfd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTczNzl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.wired.com/story/hugging-face-has-a-nonconsensual-deepfakes-problem/",
-    "fuente": "Wired Security",
-    "dedup_key": "txt:hugging face has a deepfake nudes problem",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1699,
-    "fecha": "2026-07-28T02:05:53Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad zero-day en VeloCloud",
-    "resumen": "Arista ha parcheado una vulnerabilidad de inyección de comandos de gravedad máxima en despliegues locales de VeloCloud Orchestrator que está siendo explotada activamente en ataques, lo que permite a los atacantes ejecutar comandos arbitrarios en el sistema. La vulnerabilidad es especialmente crítica debido a su naturaleza de zero-day y su explotación activa en el wild.",
-    "url_imagen": "https://images.unsplash.com/photo-1608452964553-9b4d97b2752f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMDQzNTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/arista-patches-velocloud-orchestrator-zero-day-exploited-in-attacks/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:arista patches velocloud orchestrator zero day exploited in attacks",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1698,
-    "fecha": "2026-07-28T02:05:46Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Ataque de malware en sistema de salud",
-    "resumen": "Un sistema de salud en Carolina del Sur y Georgia ha cerrado oficinas después de ser afectado por un ataque de malware que ha comprometido sus redes, lo que ha llevado a una interrupción en la prestación de servicios. El vector de ataque no ha sido especificado, pero se está trabajando para restaurar los sistemas y determinar el alcance del incidente.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064642261-3ccbfafa481b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMDQzNDZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/health-system-south-carolina-georgia-disruptions-malware",
-    "fuente": "The Record",
-    "dedup_key": "txt:health system in south carolina georgia closes offices after malware affects networks",
-    "ttps": [
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1562",
-        "name": "Impair Defenses"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
       }
     ],
     "iocs": {}
