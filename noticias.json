@@ -1,5 +1,73 @@
 [
   {
+    "id": 4747,
+    "fecha": "2026-12-22T02:46:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad remota CVE-2026-156594 en SGLang permite agotamiento de recursos hasta la versión 1.0.0",
+    "resumen": "La falla en la función build_cosmos3_action_sampling_params de sgl-project SGLang permite a un atacante remoto provocar una asignación excesiva de recursos, potencialmente causando denegación de servicio. El exploit está publicado y la corrección está pendiente de revisión.",
+    "url_imagen": "https://images.unsplash.com/photo-1740560051546-bdcc3ee72def?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5MDc2MDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/532397",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-156594",
+    "ttps": [
+      {
+        "id": "T1499.001",
+        "name": "OS Exhaustion Flood"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-156594"
+      ]
+    }
+  },
+  {
+    "id": 4746,
+    "fecha": "2026-12-22T02:46:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Brecha en 1Password expone riesgo de entrevistas falsas que comprometen dispositivos personales",
+    "resumen": "Un atacante utilizó un desafío de codificación falsificado para engañar a un desarrollador, logrando acceso a su dispositivo y pivotar a la red corporativa en pocos pasos, evidenciando la vulnerabilidad de procesos de reclutamiento.",
+    "url_imagen": "https://images.unsplash.com/photo-1753545975907-dcb51efdd0d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5MDc2MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:1password breach illustrates the dangers of fake interviews",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1204",
+        "name": "User Execution"
+      },
+      {
+        "id": "T1021",
+        "name": "Remote Services"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4745,
+    "fecha": "2026-12-22T02:46:37Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "INFO",
+    "titulo": "PQC reemplaza RSA y ECC: guía para validar la migración postcuántica en entornos corporativos",
+    "resumen": "La adopción de criptografía postcuántica (PQC) según los estándares NIST implica despliegues híbridos TLS y pruebas de integridad de claves; se describen métricas de evidencia para confirmar que la transición no introduce debilidades operativas.",
+    "url_imagen": "https://images.unsplash.com/photo-1794908471673-651c8f9048ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5MDc1OTd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.dragonjar.org/que-es-pqc-criptografia-postcuantica.xhtml",
+    "fuente": "DragonJAR",
+    "dedup_key": "txt:que es pqc criptografia postcuantica y como validar que tu empresa migro bien",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4744,
     "fecha": "2026-12-22T00:02:13Z",
     "categoria": "Ciberseguridad",
@@ -74673,94 +74741,6 @@
     "fuente": "Dark Reading",
     "dedup_key": "txt:escape artists incorrigible ai models resist rehabilitation",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1668,
-    "fecha": "2026-07-27T02:30:32Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Ransomware CL0P ataca gobierno",
-    "resumen": "El grupo de ransomware CL0P ha extorsionado al gobierno de los Estados Unidos por $50,000,000 después de explotar una vulnerabilidad zero-day. Este incidente destaca la gravedad de las amenazas de seguridad cibernética que enfrentan las entidades gubernamentales y la importancia de protegerse contra exploits de día cero.",
-    "url_imagen": "https://images.unsplash.com/photo-1768839722988-91767bb82b10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMTk0MzN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9205",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:dawg i don t want to sound like a hater but you need to chill out your goopies just got attention because it was",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
-      },
-      {
-        "id": "T1588",
-        "name": "Obtain Capabilities"
-      },
-      {
-        "id": "T1071",
-        "name": "Application Layer Protocol"
-      },
-      {
-        "id": "T1529",
-        "name": "System Shutdown/Reboot"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1667,
-    "fecha": "2026-07-27T02:30:26Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad RCE en Fastjson 1.x",
-    "resumen": "Se ha detectado una vulnerabilidad crítica de ejecución de código remoto (RCE) en la biblioteca Fastjson 1.x de Alibaba, que permite a atacantes ejecutar código sin autenticación con los privilegios del proceso Java, afectando aplicaciones Spring Boot. La vulnerabilidad, identificada como CVE-2026-16723, tiene una puntuación CVSS de 9.0 y no hay parche disponible.",
-    "url_imagen": "https://images.unsplash.com/photo-1537202756582-8d9fc0953564?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMTk0Mjd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/fastjson-1x-rce-vulnerability-targeted.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-16723",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-16723"
-      ]
-    }
-  },
-  {
-    "id": 1666,
-    "fecha": "2026-07-26T21:55:16Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Ataque DNS en hoteles",
-    "resumen": "Los hackers están modificando la configuración DNS en dispositivos Wi-Fi de hoteles y centros de conferencias para redirigir a los usuarios a páginas de inicio de sesión falsas de Microsoft 365, lo que puede llevar a la pérdida de credenciales y acceso no autorizado a cuentas. El vector de ataque se basa en el phishing y la manipulación de DNS, aprovechando la confianza de los usuarios en la conexión Wi-Fi pública.",
-    "url_imagen": "https://images.unsplash.com/photo-1624718666169-674e3779c524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMDI5MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/hackers-hijack-hotel-wi-fi-dns-to-steal-microsoft-365-accounts/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:hackers hijack hotel wi fi dns to steal microsoft 365 accounts",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1498",
-        "name": "Network Denial of Service"
-      },
-      {
-        "id": "T1189",
-        "name": "Forced Authentication"
-      },
-      {
-        "id": "T1557.001",
-        "name": "Phishing: Spearphishing via Service"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
     "iocs": {}
   }
 ]
