@@ -1,5 +1,59 @@
 [
   {
+    "id": 4754,
+    "fecha": "2026-12-22T09:02:10Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad de Blind SQL Injection (CVE-2026-157002) afecta a Participants Database versión <2.7.9",
+    "resumen": "La base de datos de participantes de xnau webdesign permite inyección SQL ciega, posibilitando extracción de datos y ejecución de comandos arbitrarios en servidores vulnerables. Se recomienda aplicar el parche a la versión 2.7.9 o superior y reforzar la sanitización de entradas.",
+    "url_imagen": "https://images.unsplash.com/photo-1733590626196-c0935181a07a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5MzAxMzB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/532563",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-157002",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-157002"
+      ]
+    }
+  },
+  {
+    "id": 4753,
+    "fecha": "2026-12-22T09:02:05Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "EE.UU. desvela acusación contra miembros de ShinyHunters por comprometer más de 60 empresas",
+    "resumen": "El Departamento de Justicia de EE.UU. reveló una acusación contra Adel Zohair El Mainy y Rafael Lenoir, presuntos integrantes de la célula ShinyHunters, por actividades de acceso no autorizado, robo de datos y extorsión contra más de sesenta organizaciones. El caso destaca la continuidad de operaciones de grupos de ransomware y su impacto transversal en múltiples sectores.",
+    "url_imagen": "https://images.unsplash.com/photo-1585816193150-a7538a4b2a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5MzAxMjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:u s unseals shinyhunters indictment over alleged hacks of more than 60 companies",
+    "ttps": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      },
+      {
+        "id": "T1020",
+        "name": "Automated Exfiltration"
+      },
+      {
+        "id": "T1005",
+        "name": "Data from Local System"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4752,
     "fecha": "2026-12-22T06:02:07Z",
     "categoria": "Ciberseguridad",
@@ -71398,47 +71452,6 @@
       ],
       "url": [
         "https://www.forbes.com/sites/thomasbrewster/2026/07/13/israels-palantir-rival-is-selling-1-million-spy-vans-to-us-cops/"
-      ]
-    }
-  },
-  {
-    "id": 1677,
-    "fecha": "2026-07-27T12:17:06Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Cruciferra Crypter Evita Detección",
-    "resumen": "El grupo de ciberdelincuencia vinculado a China, conocido por utilizar señuelos de phishing relacionados con impuestos, ha sido observado utilizando un servicio de crypter sofisticado llamado Cruciferra, que emplea técnicas de BYOVD (Bring Your Own Vulnerable Driver) y Process Ghosting para ocultar malware Windows. Esto permite a los atacantes entregar una variedad de payloads remotos sin ser detectados.",
-    "url_imagen": "https://images.unsplash.com/photo-1689608172664-837c6675ceba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxNTQ2Mjd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/cruciferra-crypter-uses-byovd-and.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:cruciferra crypter uses byovd and process ghosting to hide windows malware",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1675,
-    "fecha": "2026-07-27T07:23:01Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-64530 en Linux",
-    "resumen": "Se ha resuelto una vulnerabilidad en el núcleo de Linux (CVE-2026-64530) relacionada con el manejo de paquetes en la clase de scheduling de red, lo que podría provocar un uso después de la liberación (UAF) cuando se utiliza el disco de cola RED con eventos de qdisc. El problema se produce cuando el skb es consumido por el motor de desfragmentación y luego se intenta acceder a él nuevamente.",
-    "url_imagen": "https://images.unsplash.com/flagged/photo-1550949078-fbd850f36ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMzY5ODF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/223613",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-64530",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-64530"
       ]
     }
   }
