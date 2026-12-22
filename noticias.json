@@ -1,5 +1,88 @@
 [
   {
+    "id": 4770,
+    "fecha": "2026-12-22T18:02:50Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Tanium corrige vulnerabilidad de path traversal en TanOS (CVE-2026-156290)",
+    "resumen": "Se ha parcheado una vulnerabilidad de recorrido de rutas que permite a un atacante con acceso local escalar privilegios y ejecutar código arbitrario en sistemas TanOS. El CVE-2026-156290 afecta a versiones anteriores y requiere actualización inmediata.",
+    "url_imagen": "https://images.unsplash.com/photo-1593707246815-21fe48e92d61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NjI1NzB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/534209",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-156290",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-156290"
+      ]
+    }
+  },
+  {
+    "id": 4769,
+    "fecha": "2026-12-22T18:02:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Partido Laborista del Reino Unido confirma acceso no autorizado a datos de afiliados en incidente cibernético",
+    "resumen": "El partido informó que datos personales de miembros y simpatizantes fueron comprometidos, indicando una brecha de confidencialidad que podría derivar en phishing dirigido y exposición de información sensible. SECTOR: Gobierno",
+    "url_imagen": "https://images.unsplash.com/photo-1606606767399-01e271823a2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NjI1NjZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/uk-labor-party-data-breach",
+    "fuente": "The Record",
+    "dedup_key": "txt:uk labour party confirms member data accessed in cyber incident",
+    "ttps": [
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing Link"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4768,
+    "fecha": "2026-12-22T18:02:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hackers comprometen la cadena de suministro de PyMilvus y roban credenciales de desarrolladores de IA en la nube",
+    "resumen": "Investigadores detectaron que la versión 3.0.6 del SDK Python de Milvus incluye un stealer de credenciales insertado en el pipeline de lanzamiento, afectando entornos de desarrollo y despliegue en la nube. El vector de ataque es la manipulación del paquete PyPI, lo que permite la extracción de claves API y tokens de acceso.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NjI1NjR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:hackers abuse pymilvus release pipeline to target cloud and ai developer credentials",
+    "ttps": [
+      {
+        "id": "T1195.001",
+        "name": "Compromise Software Dependencies and Development Tools"
+      },
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4767,
+    "fecha": "2026-12-22T18:02:41Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vercel elimina 9 100 skills de IA maliciosas que robaban credenciales de Windows",
+    "resumen": "Se detectó una campaña que inundó el ranking de skills.sh de Vercel con agentes de IA diseñados para desplegar malware Windows capaz de extraer datos de navegadores, carteras de criptomonedas y sesiones de Steam y Roblox. La eliminación masiva de 9 100 skills mitigó la exposición inmediata, pero evidencia la creciente convergencia de agentes autónomos y vectores de robo de credenciales.",
+    "url_imagen": "https://images.unsplash.com/photo-1717802019159-74496e3ee504?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NjI1NjJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:vercel removes 9 100 malicious ai skills stealing windows credentials",
+    "ttps": [
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4766,
     "fecha": "2026-12-22T15:01:47Z",
     "categoria": "Ciberseguridad",
@@ -71296,84 +71379,6 @@
       {
         "id": "T1499",
         "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1693,
-    "fecha": "2026-07-27T22:02:06Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "VPNs obsoletas en agencias federales",
-    "resumen": "El senador Ron Wyden, miembro del Comité de Inteligencia, solicita a CISA, OMB y NIST que lideren un esfuerzo federal para eliminar VPNs obsoletas de las agencias gubernamentales de EE. UU., lo que podría mitigar vulnerabilidades de seguridad como ataques de phishing y exploits de zero-day. Esto se debe a que las VPNs desactualizadas pueden ser un vector de ataque significativo para la ciberseguridad de la administración pública.",
-    "url_imagen": "https://images.unsplash.com/photo-1689608170538-7cee8b22dac0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxODk3MjZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/federal-purge-outdated-vpns-wyden-letter",
-    "fuente": "The Record",
-    "dedup_key": "txt:outdated vpns should be purged from federal agencies senator says",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1692,
-    "fecha": "2026-07-27T22:02:00Z",
-    "categoria": "IA",
-    "severidad": "ALTA",
-    "titulo": "Alianza de IA Segura de NVIDIA",
-    "resumen": "NVIDIA ha formado la Open Secure AI Alliance con 36 organizaciones para desarrollar y compartir tecnologías, técnicas y herramientas abiertas para garantizar la seguridad de software y agentes de inteligencia artificial (IA), incluyendo el marco NOOA open-source. La alianza abarca empresas de nube, seguridad, software empresarial y AI, con el objetivo de mejorar la seguridad de la IA y reducir los riesgos asociados.",
-    "url_imagen": "https://images.unsplash.com/photo-1781643565886-31cb0e88084d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxODk3MjB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/nvidia-forms-37-member-open-secure-ai.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:nvidia forms 37 member open secure ai alliance and open sources nooa framework",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1691,
-    "fecha": "2026-07-27T22:01:55Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Botnet Dysphoria ataca 200k dispositivos",
-    "resumen": "La botnet Dysphoria ha comprometido alrededor de 200,000 dispositivos en todo el mundo, utilizandolos para lanzar ataques de denegación de servicio distribuidos (DDoS) y operaciones de retransmisión de tráfico. Los dispositivos comprometidos pueden ser utilizados para realizar ataques de gran escala, afectando la disponibilidad de servicios en línea.",
-    "url_imagen": "https://images.unsplash.com/photo-1602529710584-458a995c8785?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxODk3MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/new-dysphoria-ddos-botnet-spreads-to-200k-devices-worldwide/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:new dysphoria ddos botnet spreads to 200k devices worldwide",
-    "ttps": [
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1690,
-    "fecha": "2026-07-27T19:20:32Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware ClickLock ataca macOS",
-    "resumen": "El malware ClickLock, documentado por Group-IB, secuestra a los usuarios de macOS hasta que ingresan su contraseña, utilizando un diálogo de contraseña falso y matando el Finder y Terminal cada 210 ms hasta obtener la información solicitada, afectando alrededor de 100 usuarios en 33 países desde mayo. El malware se propaga a través de un engaño de \"verificación humana de Cloudflare\" llamado ClickFix, que ejecuta un comando de Terminal malicioso.",
-    "url_imagen": "https://images.unsplash.com/photo-1773245148692-bb4fa68e26fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxODAwMzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/Cyber_Security_Channel/114047",
-    "fuente": "TG: Cyber Security Channel",
-    "dedup_key": "txt:clicklock macos malware hostage takes users until they type their password group ib documented clicklock a macos ste",
-    "ttps": [
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1005",
-        "name": "Data from Local System"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
       }
     ],
     "iocs": {}
