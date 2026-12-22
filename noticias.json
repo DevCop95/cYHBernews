@@ -1,5 +1,110 @@
 [
   {
+    "id": 4759,
+    "fecha": "2026-12-22T10:32:05Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Cloudflare suspende respuestas de 1.1.1.1 a IP belgas, afectando dispositivos IoT críticos",
+    "resumen": "A partir del 9 enero 2027, el resolvedor público 1.1.1.1 dejará de resolver consultas DNS para direcciones belgas, obligando a reconfigurar o actualizar firmware de IoT que dependen exclusivamente de este DNS, lo que genera riesgo de pérdida de conectividad y exposición a ataques de suplantación.",
+    "url_imagen": "https://images.unsplash.com/photo-1532522750741-628fde798c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5MzU1MjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://isc.sans.edu/diary/rss/33648",
+    "fuente": "SANS ISC",
+    "dedup_key": "txt:1 1 1 1 leaves belgium what about your iot devices x3f tue dec 22nd",
+    "ttps": [],
+    "iocs": {
+      "ipv4": [
+        "1.1.1.1"
+      ]
+    }
+  },
+  {
+    "id": 4758,
+    "fecha": "2026-12-22T10:32:03Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "OpenWrt corrige vulnerabilidad crítica en uhttpd que permite acceso root sin autenticación",
+    "resumen": "La versión 25.12.7 de OpenWrt soluciona una falla en el servidor web uhttpd que permitía ejecutar comandos como root a través de la interfaz LuCI sin necesidad de iniciar sesión; aunque el firewall predeterminado bloquea el acceso externo, la vulnerabilidad afecta a miles de routers desplegados globalmente.",
+    "url_imagen": "https://images.unsplash.com/photo-1592609930961-219235eded71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5MzU1MjN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:openwrt patches 13 year old router web interface flaw that can give attackers root access",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4757,
+    "fecha": "2026-12-22T10:32:02Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Apple corrige vulnerabilidad zero-day CVE-2026-XXXX en MobileBackup explotada en ataques dirigidos a iOS",
+    "resumen": "La actualización de seguridad soluciona una falla crítica en el componente MobileBackup que permitía ejecución remota de código y extracción de datos en dispositivos iOS, utilizada en campañas de espionaje avanzadas. Se recomienda aplicar el parche inmediatamente en todos los dispositivos gestionados.",
+    "url_imagen": "https://images.unsplash.com/photo-1561328275-2cfb67933607?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5MzU1MjJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:apple patches mobilebackup zero day flaw exploited in attacks",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1005",
+        "name": "Data from Local System"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4756,
+    "fecha": "2026-12-22T10:32:00Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Synology corrige cinco vulnerabilidades críticas en paquetes PHP, incluido CVE-2026-151070",
+    "resumen": "Se han parcheado cinco CVE críticos que afectan a PHP en DSM, destacando una inyección SQL vía charset gb18030 (CVE-2026-151070) y varios bugs de memoria que permiten ejecución de código arbitrario. Se recomienda actualizar inmediatamente los paquetes PHP y desactivar el charset gb18030 hasta aplicar el parche.",
+    "url_imagen": "https://images.unsplash.com/photo-1633242817503-60e9390aee53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5MzU1MjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-paquete-php-de-synology",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "txt:multiples vulnerabilidades en el paquete php de synology",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-151070"
+      ]
+    }
+  },
+  {
+    "id": 4755,
+    "fecha": "2026-12-22T10:31:58Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Milanuncios informa acceso no autorizado que expuso correos y direcciones postales de usuarios",
+    "resumen": "El 7 de diciembre de 2026 se detectó una intrusión en los sistemas de Milanuncios que comprometió datos de contacto (correo electrónico y dirección postal) de sus usuarios, sin afectar contraseñas ni información bancaria. La compañía ha contenido el incidente y está notificando a los afectados para mitigar riesgos de phishing y spam.",
+    "url_imagen": "https://images.unsplash.com/photo-1669052700037-db884b37b2d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5MzU1MTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/milanuncios-notifica-a-sus-usuarios-un-acceso-no-autorizado-que-expuso-correos-y-direcciones-postales/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:milanuncios notifica a sus usuarios un acceso no autorizado que expuso correos y direcciones postales",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4754,
     "fecha": "2026-12-22T09:02:10Z",
     "categoria": "Ciberseguridad",
@@ -71326,133 +71431,5 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 1682,
-    "fecha": "2026-07-27T16:54:53Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Exploit público para vBulletin",
-    "resumen": "Se ha publicado un exploit que permite la ejecución de código en servidores de foros vBulletin sin autenticación, afectando versiones 6.2.1 y anteriores, y 6.1.6 y anteriores, lo que permite a un atacante ejecutar código en el servidor sin necesidad de cuenta, acceso administrativo o interacción de otro usuario. El vector de ataque se basa en la ejecución de código en la función eval() de PHP a través de una solicitud no autenticada.",
-    "url_imagen": "https://images.unsplash.com/photo-1580492516497-3c86977a6137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxNzEyOTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/public-exploit-released-for-patched.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:public exploit released for patched vbulletin pre auth code execution flaw",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1681,
-    "fecha": "2026-07-27T16:54:46Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Ataque Ransomware en Fairlife",
-    "resumen": "La empresa The Coca-Cola Company ha confirmado el robo de datos en su filial láctea Fairlife debido a un ataque de ransomware ocurrido a principios de este mes, lo que pone de relieve la importancia de la ciberseguridad en la protección de datos sensibles. El ataque demuestra cómo el ransomware puede ser utilizado como vector de ataque para el robo de datos.",
-    "url_imagen": "https://images.unsplash.com/photo-1583743493454-f122b10f8920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxNzEyODd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/coca-cola-confirms-data-theft-in-fairlife-ransomware-attack/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:coca cola confirms data theft in fairlife ransomware attack",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1680,
-    "fecha": "2026-07-27T12:17:22Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Ataque AI a Ministerio de Finanzas",
-    "resumen": "Investigadores descubrieron que hackers utilizaron un agente autónomo de inteligencia artificial (AI) para llevar a cabo una campaña de ciber-espionaje contra el Ministerio de Finanzas de Tailandia, lo que supone un nuevo vector de ataque que aprovecha la autonomía de la IA para infiltrarse en sistemas gubernamentales. El uso de agentes autónomos de IA en ataques cibernéticos plantea un desafío significativo para la ciberseguridad.",
-    "url_imagen": "https://images.unsplash.com/photo-1660644807804-ffacfd7a4137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxNTQ2NDJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/thailand-hackers-ai-finance-ministry",
-    "fuente": "The Record",
-    "dedup_key": "txt:hackers used autonomous ai agent to spy on thailand s finance ministry",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1679,
-    "fecha": "2026-07-27T12:17:17Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Spring Boot",
-    "resumen": "La exposición del endpoint \"/actuator/heapdump\" en Spring Boot puede permitir a atacantes obtener información de depuración que incluye datos sensibles como API keys y contraseñas de bases de datos, lo que representa un riesgo significativo de seguridad. Esto puede ser explotado mediante ataques de tipo \"information disclosure\" o \"data exposure\" para obtener acceso no autorizado a sistemas backend.",
-    "url_imagen": "https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxNTQ2Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://isc.sans.edu/diary/rss/33188",
-    "fuente": "SANS ISC",
-    "dedup_key": "txt:java spring boot heapdump scans mon jul 27th",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      },
-      {
-        "id": "T1005",
-        "name": "Data from Local System"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1678,
-    "fecha": "2026-07-27T12:17:12Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Van de vigilancia móvil",
-    "resumen": "La empresa israelí Cognyte vende un vehículo de vigilancia móvil equipado con tecnología de simulación de torre de telefonía móvil, conocida como FalcoNet, que permite a las autoridades policiales rastrear y monitorear teléfonos móviles en un área determinada, similar a la tecnología Stingray. Esta tecnología puede ser utilizada para la vigilancia masiva y el seguimiento de sospechosos, así como de personas inocentes en el área de cobertura.",
-    "url_imagen": "https://images.unsplash.com/photo-1549605659-32d82da3a059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxNTQ2MzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/07/cognyte-sells-a-mobile-cell-surveillance-van.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:cognyte sells a mobile cell surveillance van",
-    "ttps": [
-      {
-        "id": "T1021",
-        "name": "Remote Services"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1005",
-        "name": "Data from Local System"
-      }
-    ],
-    "iocs": {
-      "domain": [
-        "www.forbes.com"
-      ],
-      "url": [
-        "https://www.forbes.com/sites/thomasbrewster/2026/07/13/israels-palantir-rival-is-selling-1-million-spy-vans-to-us-cops/"
-      ]
-    }
   }
 ]
