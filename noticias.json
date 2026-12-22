@@ -1,5 +1,93 @@
 [
   {
+    "id": 4744,
+    "fecha": "2026-12-22T00:02:13Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-152749 permite escalada de privilegios en Security Profiles Operator de OLMv0 con CVSS 9.9",
+    "resumen": "La vulnerabilidad permite a usuarios con permisos edit o admin en un namespace crear perfiles RawSelinuxProfile o AppArmorProfile no validados, que el daemon SPO instala en todos los nodos, posibilitando escape de contenedores y obtención de privilegios a nivel de nodo; en la versión 1.0.1 también permite sobrescribir SeccompProfile o SelinuxProfile a través de ProfileRecording.",
+    "url_imagen": "https://images.unsplash.com/photo-1494778752932-64ee27ba2a37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4OTc3MzN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-152749",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-152749",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-133354",
+        "CVE-2026-152749"
+      ]
+    }
+  },
+  {
+    "id": 4743,
+    "fecha": "2026-12-22T00:02:10Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Defensa táctica contra marcos ofensivos agenticos que aceleran el ciclo de ataque",
+    "resumen": "Los atacantes emplean Agentic Offensive Frameworks (AOF) para automatizar y acelerar fases críticas del kill chain, explotando agentes autónomos y técnicas de RAG. Se describen vectores de compromiso, persistencia y exfiltración, y se proponen contramedidas de detección y aislamiento en entornos EDR y SIEM.",
+    "url_imagen": "https://images.unsplash.com/photo-1581397867212-e05b3692d16b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4OTc3MzF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:breaking the agentic attack lifecycle tactical defense against agentic offensive frameworks",
+    "ttps": [
+      {
+        "id": "T1547",
+        "name": "Boot or Logon Autostart Execution"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4742,
+    "fecha": "2026-12-22T00:02:09Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "INFO",
+    "titulo": "EE. UU. presenta acusación contra dos presuntos miembros de la banda ShinyHunters vinculada a BreachForums",
+    "resumen": "La acusación revela la participación de los sospechosos en actividades de venta de datos robados y explotación de vulnerabilidades, ampliando el alcance de la investigación internacional sobre el grupo.",
+    "url_imagen": "https://images.unsplash.com/photo-1590971862391-06cac0657603?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4OTc3Mjl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+    "fuente": "The Record",
+    "dedup_key": "txt:us unseals indictment of two alleged members of shinyhunters cybercrime group",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4741,
+    "fecha": "2026-12-22T00:02:06Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Brecha de datos en Yazio expone información personal de 26,5 millones de usuarios",
+    "resumen": "Un atacante accedió al entorno interno de análisis de datos de la app de seguimiento de calorías Yazio, comprometiendo datos personales de más de 26 millones de usuarios, lo que incrementa el riesgo de phishing y fraude de identidad.",
+    "url_imagen": "https://images.unsplash.com/photo-1602529710584-458a995c8785?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4OTc3Mjd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:yazio data breach exposes personal data of 26 5 million users",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1213",
+        "name": "Data from Information Repositories"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4740,
     "fecha": "2026-12-21T21:12:01Z",
     "categoria": "Ciberseguridad",
@@ -74671,112 +74759,6 @@
       {
         "id": "T1204",
         "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1665,
-    "fecha": "2026-07-26T21:55:10Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en Microsoft Edge",
-    "resumen": "Se ha identificado la vulnerabilidad CVE-2026-57990 en Microsoft Edge basado en Chromium, que permite a un atacante no autorizado acceder a archivos o directorios y divulgar información a través de la red. El vector de ataque aprovecha la configuración de acceso a archivos y directorios, permitiendo a los atacantes externos obtener información confidencial.",
-    "url_imagen": "https://images.unsplash.com/photo-1623018035782-b269248df916?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxMDI5MTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/223447",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-57990",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1083",
-        "name": "File and Directory Discovery"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1061",
-        "name": "Credential Access no se menciona explícitamente, pero se puede inferir que el atacante puede obtener información confidencial, por lo que se puede considerar T1189 - Forced Authentication, pero como no hay suficiente información se puede considerar"
-      },
-      {
-        "id": "T1189",
-        "name": "Forced Authentication no es la técnica correcta, se puede considerar T1213 - Exploitation for Credential Access no es la técnica correcta, se puede considerar"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-57990"
-      ]
-    }
-  },
-  {
-    "id": 1664,
-    "fecha": "2026-07-26T19:03:37Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Análisis de malware",
-    "resumen": "Un experto en malware ha cambiado temporalmente su enfoque de desarrollo de malware a defensa contra malware, estudiando herramientas como YARA y analizando muestras de malware encontradas en la wild para mejorar su comprensión de las tácticas ofensivas. Esto le permite abordar el análisis de malware de manera ciega, sin influencia de investigaciones previas.",
-    "url_imagen": "https://images.unsplash.com/photo-1750108534790-213f65d792d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwOTI2MTd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9197",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:the reason many of you are seeing me discuss malware reverse engineering lately is because i ve temporarily shifted m",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1663,
-    "fecha": "2026-07-26T19:03:32Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en HBS 3 Hybrid Backup Sync",
-    "resumen": "Se ha identificado una vulnerabilidad de control externo de nombre o ruta de archivo (CVE-2025-62842) en HBS 3 Hybrid Backup Sync con un CVSS Score de 7.8, permitiendo a un atacante leer o modificar archivos si tiene acceso a la red local. La vulnerabilidad ha sido corregida en la versión 26.2.0.938 y posteriores de HBS 3 Hybrid Backup Sync.",
-    "url_imagen": "https://images.unsplash.com/photo-1752069005653-d6ffdf06a0ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwOTI2MTJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2025-62842",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2025-62842",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2025-62842"
-      ]
-    }
-  },
-  {
-    "id": 1661,
-    "fecha": "2026-07-26T15:58:26Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Phishing con enlace malicioso",
-    "resumen": "Se ha detectado un intento de phishing mediante un mensaje directo (DM) que incluye un enlace a un sitio web de torrents, que a su vez ofrece un archivo ejecutable (EXE) disfrazado de un archivo de video, lo que podría contener malware o ransomware. El vector de ataque es clásico, similar a los utilizados en plataformas como LimeWire en el pasado, y aprovecha la curiosidad del usuario para infectar su sistema.",
-    "url_imagen": "https://images.unsplash.com/photo-1620825937374-87fc7d6bddc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUwODE1MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9195",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:get dm hey smelly look at this sends link look inside torrent website the odyssey 2160phd 2026 engsub",
-    "ttps": [
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1204.002",
-        "name": "Malicious File"
-      },
-      {
-        "id": "T1189",
-        "name": "Drive-by Compromise"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
       }
     ],
     "iocs": {}
