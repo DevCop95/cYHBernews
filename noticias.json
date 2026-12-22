@@ -1,5 +1,88 @@
 [
   {
+    "id": 4766,
+    "fecha": "2026-12-22T15:01:47Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-11599 permite escalada a cluster-admin en Red Hat OpenShift AI mediante URL maliciosa",
+    "resumen": "La vulnerabilidad en odh-model-controller de OpenShift AI procesa anotaciones de URL sin validación, permitiendo a usuarios con permisos de edición enviar el token del Service Account a un atacante y obtener privilegios de cluster-admin. Impacto crítico (CVSS 9.9) afecta a todos los clústeres que ejecuten RHOAI.",
+    "url_imagen": "https://images.unsplash.com/photo-1567641091594-71640a68f847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NTE3MDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-11599",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-11599",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-11599"
+      ]
+    }
+  },
+  {
+    "id": 4765,
+    "fecha": "2026-12-22T15:01:45Z",
+    "categoria": "IA",
+    "severidad": "INFO",
+    "titulo": "China adapta sus modelos de IA a chips domésticos ante la restricción de Nvidia",
+    "resumen": "Empresas chinas como MiniMax y DeepSeek están diseñando modelos optimizados para los ASIC Ascend de Huawei, usando técnicas de atención reducida y caché KV en SSD para compensar la menor capacidad de HBM frente a los GPUs de Nvidia. La medida responde a los controles de exportación estadounidenses que limitan el acceso a chips de IA de alto rendimiento.",
+    "url_imagen": "https://images.unsplash.com/photo-1736430043488-0c369959a5c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NTE3MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:china ya no puede comprar los mejores chips de nvidia asi que esta adaptando su ia a los que fabrica en casa",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4764,
+    "fecha": "2026-12-22T15:01:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Ciberataque sospechoso obliga a cerrar operaciones de cuatro cadenas farmacéuticas rusas",
+    "resumen": "Un ataque informático ha forzado la suspensión de tiendas y plataformas online de importantes cadenas de farmacias en Moscú y San Petersburgo, impidiendo la compra de medicamentos y potencialmente comprometiendo datos de pacientes.",
+    "url_imagen": "https://images.unsplash.com/photo-1623479322729-28b25c16b011?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NTE3MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+    "fuente": "The Record",
+    "dedup_key": "txt:suspected cyberattack disrupts major russian pharmacy chains",
+    "ttps": [
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4763,
+    "fecha": "2026-12-22T15:01:40Z",
+    "categoria": "IA",
+    "severidad": "MEDIA",
+    "titulo": "Anthropic y OpenAI presentan Claude Opus 5.6 y Sonnet 5.6 con capacidades ofensivas de ciberseguridad",
+    "resumen": "Los nuevos modelos de lenguaje amplían la generación de código malicioso, evasión de detección y simulación de ataques, lo que eleva el riesgo de uso por actores amenazantes y requiere ajustes en las defensas de detección de IA.",
+    "url_imagen": "https://images.unsplash.com/photo-1782338938900-a15304523070?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NTE3MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:anthropic and openai launch new ai models with stronger offensive cyber capabilities",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4762,
+    "fecha": "2026-12-22T15:01:38Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-154392 permite reutilización de tokens en Nexus Repository 3",
+    "resumen": "La falta de revocación de bearer tokens al eliminar una cuenta local permite que un atacante con un token antiguo acceda con los permisos de una nueva cuenta recreada, pudiendo leer, modificar o publicar paquetes. Afecta a Nexus Repository 3 CE y Pro versiones 3.0.0-3.98.x; la mitigación requiere actualización a 3.99.0 y revisión de cuentas reutilizadas.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064548016-0b5c13ca2c85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NTE2OTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/invalidacion-incorrecta-de-sesion-en-nexus-repository-3-de-sonatype",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-154392",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-154392"
+      ]
+    }
+  },
+  {
     "id": 4761,
     "fecha": "2026-12-22T12:03:13Z",
     "categoria": "Ciberseguridad",
@@ -71291,119 +71374,6 @@
       {
         "id": "T1490",
         "name": "Inhibit System Recovery"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1689,
-    "fecha": "2026-07-27T19:20:24Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Espionaje con spyware",
-    "resumen": "Un tribunal del Reino Unido rechazó la solicitud de inmunidad de funcionarios de Bahrein acusados de utilizar spyware para acceder a información confidencial, interceptar comunicaciones y realizar vigilancia a través de micrófonos y cámaras de computadoras. El caso implica un ataque cibernético con técnicas de espionaje avanzadas, destacando la importancia de la ciberseguridad en la protección de la privacidad digital.",
-    "url_imagen": "https://images.unsplash.com/photo-1733590626196-c0935181a07a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxODAwMjR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/uk-court-rejects-bahrain-immunity-claim-spyware-case",
-    "fuente": "The Record",
-    "dedup_key": "txt:uk court rejects bahrain immunity claim in spyware case",
-    "ttps": [
-      {
-        "id": "T1056",
-        "name": "Input Capture"
-      },
-      {
-        "id": "T1120",
-        "name": "Peripheral Device Discovery"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1688,
-    "fecha": "2026-07-27T19:20:18Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Herramientas de seguridad autónomas en duda",
-    "resumen": "La confianza en las herramientas de seguridad autónomas está disminuyendo, ya que los adversarios pueden aprovecharse de las reglas y configuraciones preestablecidas para evadir la detección, lo que cuestiona la efectividad de estas soluciones de seguridad. Esto sugiere que los atacantes no necesitan exploits de zero-day para infiltrarse, sino que pueden utilizar la información pública y la configuración de las herramientas de seguridad para su beneficio.",
-    "url_imagen": "https://images.unsplash.com/photo-1594398985750-3b54ec074a0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxODAwMTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/threat-intelligence/adversaries-do-not-need-zero-day-they-read-your-rulebook",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:adversaries don t need a zero day they read your rulebook",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1687,
-    "fecha": "2026-07-27T19:20:13Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Botnet Dysphoria adopta C2 blockchain",
-    "resumen": "La botnet Dysphoria, que afecta dispositivos IoT, ha incorporado servicios de nombres basados en blockchain y relés de dispositivos infectados para dificultar su interrupción, después de una operación policial contra la infraestructura de JackSkid en marzo. Esta nueva arquitectura hace que la botnet sea más resistente a los intentos de desmantelamiento.",
-    "url_imagen": "https://images.unsplash.com/photo-1591910957363-44bd276747cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxODAwMTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/dysphoria-iot-botnet-adds-blockchain-c2.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:dysphoria iot botnet adds blockchain c2 and victim relays after jackskid disruption",
-    "ttps": [
-      {
-        "id": "T1498",
-        "name": "Network Denial of Service"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1686,
-    "fecha": "2026-07-27T19:20:07Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Estafa en App Store: $1.8M en Bitcoin",
-    "resumen": "Tres personas demandan a Apple después de perder aproximadamente $1.8 millones en Bitcoin debido a una aplicación de billetera de criptomonedas falsa llamada Sparrow Wallet, que fue descargada desde la App Store, lo que sugiere una posible falla en la verificación de aplicaciones y un vector de ataque de phishing o malware. El incidente destaca la importancia de la seguridad en las tiendas de aplicaciones y la necesidad de una verificación más estricta de las aplicaciones antes de su publicación.",
-    "url_imagen": "https://images.unsplash.com/photo-1585816193150-a7538a4b2a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxODAwMDh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/apple/apple-sued-over-fake-app-store-crypto-wallet-app-stealing-18m-in-bitcoin/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:apple sued over fake app store crypto wallet app stealing 1 8m in bitcoin",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1685,
-    "fecha": "2026-07-27T16:55:09Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "AgentBaiting: Malware AI",
-    "resumen": "Investigadores descubrieron aproximadamente 7,600 repositorios maliciosos que utilizan perfiles falsos, incluyendo 800 que se hacen pasar por habilidades de IA o servidores MCP, para distribuir el malware SmartLoader, que inyecta StealC para robar sesiones de navegador, tokens y credenciales de API. El malware se disfrazaba en archivos ZIP como instaladores y logró más de 14 millones de descargas antes de ser retirado.",
-    "url_imagen": "https://images.unsplash.com/photo-1609602420235-b1be6de11059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUxNzEzMDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/Cyber_Security_Channel/114048",
-    "fuente": "TG: Cyber Security Channel",
-    "dedup_key": "txt:agentbaiting 800 fake ai skills and mcp servers seed smartloader malware island researchers uncovered 7 600 malicio",
-    "ttps": [
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1110",
-        "name": "Brute Force"
       }
     ],
     "iocs": {}
