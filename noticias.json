@@ -1,5 +1,65 @@
 [
   {
+    "id": 4784,
+    "fecha": "2026-12-23T01:30:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-102738 permite lectura de archivos críticos en NPMplus antes de 2026-07-23",
+    "resumen": "La vulnerabilidad de ruta transversal en NPMplus (fork de Nginx Proxy Manager) permite a un atacante no autenticado leer archivos fuera del caché, incluyendo claves JWT, bases de usuarios y credenciales DNS, explotando alias con barras finales inconsistentes. Se corrige en la versión 2026-07-23-r1.",
+    "url_imagen": "https://images.unsplash.com/photo-1618335829737-2228915674e0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5ODk0MzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-102738",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-102738",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1083",
+        "name": "File and Directory Discovery"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-102738"
+      ]
+    }
+  },
+  {
+    "id": 4783,
+    "fecha": "2026-12-23T01:30:27Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Dos ciudadanos franceses acusados de liderar extorsiones de ShinyHunters y fundar BreachForums serán juzgados",
+    "resumen": "La Fiscalía francesa ha presentado cargos contra dos nacionales por su presunta participación en esquemas de extorsión de datos y la gestión del mercado negro BreachForums, que facilitó la venta de credenciales robadas y ransomware. El caso destaca la continuidad de operaciones criminales organizadas y el riesgo de exposición masiva de datos para víctimas corporativas y gubernamentales.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644808226-a5b2e691fc51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5ODk0Mjd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:alleged shinyhunters members breachforums founders indicted",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4782,
+    "fecha": "2026-12-23T01:30:25Z",
+    "categoria": "IA",
+    "severidad": "INFO",
+    "titulo": "Tophant lanza MopMonk-DS-1.0-Preview, LLM especializado que mejora 58 % la puntuación en ExploitGym",
+    "resumen": "El modelo de lenguaje de dominio específico de Tophant, MopMonk-DS-1.0-Preview, está diseñado para red-team autorizado y pruebas de penetración, ofreciendo generación automática de exploits y validación de vulnerabilidades en binarios y aplicaciones web, con controles de uso dual para evitar abuso.",
+    "url_imagen": "https://images.unsplash.com/photo-1763568258235-f40425a94af9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5ODk0MjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:tophant s mopmonk security llm lifts deepseek score by 58 on exploitgym",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4781,
     "fecha": "2026-12-23T00:01:55Z",
     "categoria": "Ciberseguridad",
@@ -71250,71 +71310,5 @@
         "https://i.blogs.es/e7bd3a/estadisticas-de-escucha/375_142.jpeg"
       ]
     }
-  },
-  {
-    "id": 1707,
-    "fecha": "2026-07-28T11:13:16Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vigilancia de matrículas con Axon",
-    "resumen": "Los gobiernos están reemplazando sistemas de vigilancia de matrículas como Flock por Axon, pero esto no necesariamente reduce la pérdida de privacidad de los ciudadanos, ya que Axon también puede recopilar detalles personales más allá de los números de matrícula. El cambio de proveedor no mitiga el riesgo de vigilancia masiva y potencial infracción de la privacidad digital.",
-    "url_imagen": "https://images.unsplash.com/photo-1624718666169-674e3779c524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMzcxOTd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/07/axon-is-another-license-plate-surveillance-company.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:axon is another license plate surveillance company",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "www.jalopnik.com"
-      ],
-      "url": [
-        "https://www.jalopnik.com/2215173/flock-cameras-replaced-by-axon-difference/"
-      ]
-    }
-  },
-  {
-    "id": 1706,
-    "fecha": "2026-07-28T08:26:16Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "Agentes AI en la sombra",
-    "resumen": "Los agentes AI en la sombra se están propagando rápidamente en plataformas empresariales, a menudo sin visibilidad para IT o seguridad, lo que puede crear riesgos de seguridad debido a permisos no gestionados y acciones autónomas. Es crucial descubrir, evaluar y gobernar estos agentes AI para mitigar posibles amenazas.",
-    "url_imagen": "https://images.unsplash.com/photo-1739054729970-45f867e65aee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMjcxNzZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/shadow-ai-agents-are-multiplying-heres-how-to-find-and-secure-them/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:shadow ai agents are multiplying here s how to find and secure them",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1705,
-    "fecha": "2026-07-28T08:26:12Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad SQL en Chaty Pro",
-    "resumen": "La versión 3.5.5 del plugin Chaty Pro para WordPress presenta una vulnerabilidad de inyección SQL ciega basada en tiempo autenticada (Authenticated Time-Based Blind SQL Injection) debido a la concatenación directa de parámetros en consultas SQL sin validación adecuada, permitiendo a atacantes autenticados con acceso de nivel suscriptor o superior inyectar comandos SQL arbitrarios y potencialmente extraer contenido sensible de la base de datos. La verificación de nonce se realiza después de la ejecución de la consulta SQL, lo que no ofrece protección contra la inyección.",
-    "url_imagen": "https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMjcxNzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/225373",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-6251",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1210",
-        "name": "Exploitation of Remote Services"
-      }
-    ],
-    "iocs": {}
   }
 ]
