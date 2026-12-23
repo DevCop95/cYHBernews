@@ -1,5 +1,64 @@
 [
   {
+    "id": 4792,
+    "fecha": "2026-12-23T09:01:38Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-158614 en HAProxy permite DoS vía listener QUIC antes de 3.5.2",
+    "resumen": "Un cliente remoto no autenticado puede explotar una condición de carrera en el listener QUIC de HAProxy, forzando la creación de un contexto TLS nulo y provocando un crash del proceso, lo que genera denegación de servicio. Afecta a versiones 2.8-2.8.35, 3.0-3.0.34, 3.2-3.2.30, 3.3-3.3.21, 3.4-3.4.11 y 3.5-3.5.2.",
+    "url_imagen": "https://images.unsplash.com/photo-1594398985750-3b54ec074a0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwMTY0OTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/535383",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-158614",
+    "ttps": [
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1499.003",
+        "name": "Application Exhaustion Flood"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-158614"
+      ]
+    }
+  },
+  {
+    "id": 4791,
+    "fecha": "2026-12-23T09:01:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "WhatsApp despliega cifrado híbrido post-cuántico para chats uno a uno en móviles y web",
+    "resumen": "Meta implementa una capa de cifrado post-cuántico que complementa el algoritmo actual de E2EE, mitigando el riesgo de descifrado futuro mediante computación cuántica. La actualización afecta a todos los usuarios de WhatsApp en dispositivos móviles y la versión web.",
+    "url_imagen": "https://images.unsplash.com/photo-1607971584791-aca00eb17fd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwMTY0OTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:whatsapp begins rolling out hybrid post quantum encryption for one on one chats",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4790,
+    "fecha": "2026-12-23T09:01:33Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Ciudadano israelí-ruso se declara culpable de lavar $3 M robados en el hack de Nomad Bridge",
+    "resumen": "El acusado admitió haber blanqueado casi 3 millones de dólares obtenidos en el mayor robo DeFi de 2022, vulnerando la infraestructura del puente de cripto Nomad y facilitando el movimiento ilícito de fondos a través de mixers.",
+    "url_imagen": "https://images.unsplash.com/photo-1602529710584-458a995c8785?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwMTY0OTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:man pleads guilty to laundering crypto stolen in 190 million heist",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4789,
     "fecha": "2026-12-23T06:01:56Z",
     "categoria": "Ciberseguridad",
@@ -71182,91 +71241,6 @@
     "fuente": "Bleeping Computer",
     "dedup_key": "txt:cisa shares advice on isolating vital systems during cyberattacks",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1716,
-    "fecha": "2026-07-28T16:38:18Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-8164",
-    "resumen": "Se ha identificado una vulnerabilidad de \"Uncontrolled Search Path Element\" en el cliente de escritorio ArkSigner, que permite el secuestro del orden de búsqueda, afectando versiones desde v2.2.16.10 hasta 17062026. Esta vulnerabilidad puede ser explotada para realizar ataques de Search Order Hijacking.",
-    "url_imagen": "https://images.unsplash.com/photo-1568027762272-e4da8b386fe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyNTY2OTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/225882",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-8164",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-8164"
-      ]
-    }
-  },
-  {
-    "id": 1715,
-    "fecha": "2026-07-28T16:38:12Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Incidente cibernético en Bank of Baroda",
-    "resumen": "El Bank of Baroda de la India ha confirmado un incidente cibernético después de que hackers reclamaron el robo de datos, lo que ocurrió tras la comprometición de la cuenta de correo electrónico de un empleado, permitiendo el acceso no autorizado a \"ciertos datos\". El incidente puede tener implicaciones de seguridad significativas, especialmente si se trata de información sensible de clientes.",
-    "url_imagen": "https://images.unsplash.com/photo-1731781916225-03a9107a0cbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyNTY2OTJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/india-bank-of-baroda-reports-cybersecurity-incident",
-    "fuente": "The Record",
-    "dedup_key": "txt:india s bank of baroda confirms cyber incident after hackers claim data theft",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1212",
-        "name": "Exploitation for Credential Access"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      },
-      {
-        "id": "T1005",
-        "name": "Data from Local System"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1714,
-    "fecha": "2026-07-28T16:38:06Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Tengu Botnet: Reboot por Watchdog",
-    "resumen": "El botnet Tengu, derivado de Mirai, utiliza el watchdog de hardware de dispositivos Linux comprometidos para reiniciar el sistema cuando se elimina su proceso principal, permitiéndole relanzarse a través de otros mecanismos de persistencia. Los atacantes utilizan fuerza bruta de credenciales Telnet para infectar los dispositivos.",
-    "url_imagen": "https://images.unsplash.com/photo-1666875758412-5957b60d7969?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyNTY2ODZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/tengu-botnet-reboots-compromised-linux.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:tengu botnet reboots compromised linux devices when defenders kill its process",
-    "ttps": [
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1110",
-        "name": "Brute Force"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
     "iocs": {}
   }
 ]
