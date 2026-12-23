@@ -1,5 +1,51 @@
 [
   {
+    "id": 4781,
+    "fecha": "2026-12-23T00:01:55Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-158330 en Shannon 0.0.2 permite falsificar MAC con 16 bits menos de entropía",
+    "resumen": "La versión anterior a 0.0.2 de la librería Shannon contiene un error de cálculo en finish() de main.js que genera etiquetas MAC con longitud no múltiplo de 4, duplicando el byte bajo y reduciendo la entropía en 16 bits, facilitando la falsificación de mensajes autenticados.",
+    "url_imagen": "https://images.unsplash.com/photo-1585816193150-a7538a4b2a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5ODQxMTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/535067",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-158330",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-158330"
+      ]
+    }
+  },
+  {
+    "id": 4780,
+    "fecha": "2026-12-23T00:01:53Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Vulnerabilidad en DNSSEC permite falsificar respuestas validadas y afecta a resolvers principales",
+    "resumen": "Investigaciones combinadas de RFCs de DNSSEC revelan fallos de caché que habilitan a atacantes a forjar respuestas DNS firmadas, obligando a parchear los principales resolvers.",
+    "url_imagen": "https://images.unsplash.com/photo-1585835301403-3046a2509a12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5ODQxMTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:a valid signature in the wrong zone dnssec insights from acm ccs 2026 dns oarc 47 and ietf 127",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4779,
+    "fecha": "2026-12-23T00:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Demon Cookies Phishing Kit permite toma de control de cuentas Microsoft 365 pese a MFA",
+    "resumen": "Investigadores de ZeroBEC revelan un kit AitM que intercepta credenciales y tokens de sesión de Microsoft 365, eludiendo MFA mediante inyección de cookies falsas. La campaña, detectada el 11-de-dic-2026, apunta a organizaciones que dependen de Azure AD para autenticación.",
+    "url_imagen": "https://images.unsplash.com/photo-1719253481072-5579e62d0a3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5ODQxMDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:new demon cookies phishing kit enables microsoft 365 account takeover despite mfa",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4778,
     "fecha": "2026-12-22T21:01:55Z",
     "categoria": "Ciberseguridad",
@@ -71267,69 +71313,6 @@
       {
         "id": "T1210",
         "name": "Exploitation of Remote Services"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1704,
-    "fecha": "2026-07-28T08:26:06Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Injector de Payload AutoIT",
-    "resumen": "El lenguaje AutoIT sigue siendo ampliamente utilizado en el ecosistema de malware debido a su facilidad de uso y potencia, permitiendo a actores maliciosos inyectar payloads en procesos remotos con facilidad. Esto representa un vector de ataque significativo para la ciberseguridad, ya que puede ser utilizado para distribuir malware y ransomware.",
-    "url_imagen": "https://images.unsplash.com/photo-1664139542493-a0d84c83e184?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMjcxNjZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://isc.sans.edu/diary/rss/33192",
-    "fuente": "SANS ISC",
-    "dedup_key": "txt:autoit payload injector tue jul 28th",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1703,
-    "fecha": "2026-07-28T08:25:59Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Microsoft Lanza Modelo AI de Ciberseguridad",
-    "resumen": "Microsoft ha lanzado un nuevo modelo de inteligencia artificial (IA) de ciberseguridad dentro de MDASH, su plataforma de identificación y remediación de vulnerabilidades, logrando una precisión del 95,95% en CyberGym con un costo 50% menor que su configuración anterior. El modelo MAI-Cyber-1-Flash, combinado con GPT-5.4, ofrece una solución más eficiente y efectiva para la detección de vulnerabilidades.",
-    "url_imagen": "https://images.unsplash.com/photo-1637249796683-463fcf0bc9f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMjcxNjB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/microsoft-says-new-cybersecurity-ai.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:microsoft says new cybersecurity ai model helps mdash hit 95 95 at half the cost",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1702,
-    "fecha": "2026-07-28T05:43:11Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Brecha de datos en Ernst & Young",
-    "resumen": "El grupo de extorsión ShinyHunters ha reclamado la responsabilidad de una reciente brecha de datos en Ernst & Young, afirmando que obtuvo credenciales para algunos de los sistemas de la empresa a través de un ataque de cadena de suministro. El impacto real incluye el acceso no autorizado a sistemas y posibles filtraciones de datos sensibles.",
-    "url_imagen": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyMTczOTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/ernst-and-young-data-breach-claimed-by-shinyhunters-extortion-gang/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:ernst young data breach claimed by shinyhunters extortion gang",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1136",
-        "name": "Create Account"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1059",
-        "name": "Command and Scripting Interpreter"
       }
     ],
     "iocs": {}
