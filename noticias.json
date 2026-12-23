@@ -1,5 +1,63 @@
 [
   {
+    "id": 4794,
+    "fecha": "2026-12-23T10:31:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Microsoft lanza defensas basadas en IA contra ataques agente ARTEX con Perception y Defender",
+    "resumen": "La solución integra análisis de comportamiento y respuesta automatizada para mitigar vectores de ataque de agentes autónomos que explotan vulnerabilidades en aplicaciones web. Se enfoca en detección temprana y remediación sin intervención humana, reforzando la postura de seguridad frente a amenazas impulsadas por IA.",
+    "url_imagen": "https://images.unsplash.com/photo-1606167497835-b905197ed54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwMjE5MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+    "fuente": "Microsoft Security",
+    "dedup_key": "txt:meeting the pace of ai powered attacks new agentic defenses against artex",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4793,
+    "fecha": "2026-12-23T10:31:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "NVIDIA Dynamo para Linux expone 13 CVE, incluido crítico CVE-2026-67467 que permite RCE remoto sin autenticación",
+    "resumen": "La serie Dynamo 1.x contiene 13 vulnerabilidades (1 crítica, 5 altas) que afectan deserialización, escritura fuera de límites y cadena de suministro; el CVE-2026-67467 permite ejecución de código arbitrario y denegación de servicio. Se recomienda actualizar a la versión 1.6.2 o superior para mitigar el riesgo.",
+    "url_imagen": "https://images.unsplash.com/photo-1590065707046-4fde65275b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwMjE4OTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-dynamo-de-nvidia",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-47474,cve-2026-67467,cve-2026-67470",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1649",
+        "name": "Steal or Forge Authentication Certificates"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-67467"
+      ]
+    }
+  },
+  {
     "id": 4792,
     "fecha": "2026-12-23T09:01:38Z",
     "categoria": "Ciberseguridad",
@@ -71201,46 +71259,5 @@
         "CVE-2026-64733"
       ]
     }
-  },
-  {
-    "id": 1719,
-    "fecha": "2026-07-28T19:16:10Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Active Directory",
-    "resumen": "Se ha identificado una vulnerabilidad de alta gravedad en los certificados de Microsoft Active Directory, conocida como \"Certighost\", que permite a un actor malicioso escalar privilegios y comprometer el entorno de AD, lo que podría tener un impacto significativo en la seguridad de la infraestructura. La vulnerabilidad ha sido parcheada por Microsoft, pero es crucial aplicar el parche para evitar ataques de escalada de privilegios.",
-    "url_imagen": "https://images.unsplash.com/photo-1509479200622-4503f27f12ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyNjYxNzB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/certighost-flaw-microsoft-active-directory-certificates",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:certighost flaw haunts microsoft active directory certificates",
-    "ttps": [
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1558",
-        "name": "Steal or Forge Kerberos Tickets"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1717,
-    "fecha": "2026-07-28T19:15:57Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Guía para aislar sistemas críticos",
-    "resumen": "El gobierno de EE. UU. y Australia han publicado una guía que recomienda a las organizaciones de infraestructura crítica prepararse para aislar sistemas de tecnología operacional vitales en caso de un ciberataque o otras interrupciones importantes, con el fin de minimizar el impacto y prevenir la propagación de amenazas como malware o ransomware a través de vectores de ataque como phishing o exploits de vulnerabilidades.",
-    "url_imagen": "https://images.unsplash.com/photo-1562957103-b3a2f95fceaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyNjYxNTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/cisa-shares-advice-on-isolating-vital-systems-during-cyberattacks/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:cisa shares advice on isolating vital systems during cyberattacks",
-    "ttps": [],
-    "iocs": {}
   }
 ]
