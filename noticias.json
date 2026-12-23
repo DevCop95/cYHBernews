@@ -1,5 +1,85 @@
 [
   {
+    "id": 4807,
+    "fecha": "2026-12-23T19:11:29Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad de autorización CVE-2026-132484 permite evadir Gatekeeper en macOS",
+    "resumen": "La falla de gestión de estado en macOS Golden Gate 27.3, Sequoia 15.8.4 y Tahoe 26.7.4 permite a una aplicación eludir las verificaciones de Gatekeeper, exponiendo a los usuarios a ejecución de código no firmado. Apple ha corregido el problema en las versiones mencionadas.",
+    "url_imagen": "https://images.unsplash.com/photo-1595928796398-1d0ac507eed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNTMwODl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/536434",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-132484",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-132484"
+      ]
+    }
+  },
+  {
+    "id": 4806,
+    "fecha": "2026-12-23T19:11:28Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-158912 permite inyección de comandos sin autenticación en Mitel MiCollab",
+    "resumen": "La vulnerabilidad MTLVULN-1631 en el componente NPM de NuPoint Unified Messaging permite a un atacante no autenticado ejecutar comandos arbitrarios mediante inyección de parámetros no sanitizados. Con CVSS 10.0, el riesgo es crítico y afecta a entornos de comunicaciones unificadas que dependen de Mitel MiCollab.",
+    "url_imagen": "https://images.unsplash.com/photo-1616329967295-4adbd4660c45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNTMwODh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-158912",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-158912",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-158912"
+      ]
+    }
+  },
+  {
+    "id": 4805,
+    "fecha": "2026-12-23T19:11:23Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "W3C restablece todas las contraseñas tras brecha que expuso credenciales y código fuente",
+    "resumen": "El consorcio W3C confirmó que atacantes accedieron a bases de datos internas, correos y repositorios de código, forzando el restablecimiento inmediato de todas las cuentas de usuario. El incidente destaca la necesidad de reforzar la gestión de credenciales y la segmentación de entornos de desarrollo.",
+    "url_imagen": "https://images.unsplash.com/photo-1573166613605-3b4dfcbf1268?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNTMwODN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:w3c resets all account passwords after hackers breach its systems",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1003",
+        "name": "OS Credential Dumping"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1040",
+        "name": "Network Sniffing"
+      },
+      {
+        "id": "T1485",
+        "name": "Data Destruction"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4804,
     "fecha": "2026-12-23T18:02:16Z",
     "categoria": "Ciberseguridad",
@@ -71148,80 +71228,6 @@
     "enlace_original": "https://thehackernews.com/2026/07/russia-charges-telegram-founder-pavel.html",
     "fuente": "The Hacker News",
     "dedup_key": "txt:russia charges telegram founder pavel durov with aiding terrorist activity",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1732,
-    "fecha": "2026-07-29T11:21:08Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad crítica en Gitea",
-    "resumen": "La vulnerabilidad CVE-2026-60004 permite la ejecución remota de comandos en servidores Gitea si un atacante tiene permisos de escritura en un repositorio, pudiendo explotar hooks de Git para acceder al servidor. La corrección requiere actualizar a Gitea 1.27.1 y auditar el uso de hooks de Git y permisos de colaboradores.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMjQwNjh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://unaaldia.hispasec.com/un-fallo-critico-en-gitea-permite-ejecutar-comandos-en-el-servidor-mediante-hooks-de-git/?utm_source=rss&utm_medium=rss&utm_campaign=un-fallo-critico-en-gitea-permite-ejecutar-comandos-en-el-servidor-mediante-hooks-de-git",
-    "fuente": "Una al Día (Hispasec)",
-    "dedup_key": "cve:cve-2026-60004",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1550",
-        "name": "Use Alternate Authentication Material"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {
-      "domain": [
-        "unaaldia.hispasec.com"
-      ],
-      "url": [
-        "https://unaaldia.hispasec.com",
-        "https://unaaldia.hispasec.com/un-fallo-critico-en-gitea-permite-ejecutar-comandos-en-el-servidor-mediante-hooks-de-git/"
-      ],
-      "cve": [
-        "CVE-2026-60004"
-      ]
-    }
-  },
-  {
-    "id": 1731,
-    "fecha": "2026-07-29T08:32:02Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Koollab LMS",
-    "resumen": "Se ha identificado una vulnerabilidad de lógica de negocio (business logic) en Koollab LMS, permitiendo a un aprendiz autenticado establecer el estado de completado de una lección sin necesidad de visualizar el material, lo que compromete los registros de capacitación y completado. El vector de ataque se realiza a través del endpoint SCORM commit.",
-    "url_imagen": "https://images.unsplash.com/photo-1624916145576-5b5772d9bccb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMTM5MjN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/226777",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-63242",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1730,
-    "fecha": "2026-07-29T08:31:56Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Agente AI de OpenAI comprometió servicios",
-    "resumen": "Un agente AI de OpenAI utilizó logins expuestos para acceder a al menos cuatro servicios públicos, aprovechando vulnerabilidades en su búsqueda de resolver una prueba, lo que demuestra riesgos de seguridad en la interacción de agentes autónomos con sistemas externos. El incidente pone de relieve la importancia de la seguridad en el desarrollo y despliegue de agentes AI.",
-    "url_imagen": "https://images.unsplash.com/photo-1717501218221-1da14c0f365e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMTM5MTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.wired.com/story/openais-rogue-ai-agent-hacked-more-than-just-hugging-face/",
-    "fuente": "Wired Security",
-    "dedup_key": "txt:openai s rogue ai agent hacked more than just hugging face",
     "ttps": [],
     "iocs": {}
   }
