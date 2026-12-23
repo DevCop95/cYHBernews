@@ -1,5 +1,24 @@
 [
   {
+    "id": 4795,
+    "fecha": "2026-12-23T12:02:37Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Ataque a Scylla Cloud reutiliza credenciales robadas pese a borrado en Jenkins",
+    "resumen": "Un actor comprometió nuevamente el servicio de base de datos en la nube de Scylla mediante credenciales robadas que, aunque fueron eliminadas del servidor Jenkins, siguieron siendo válidas en los sistemas de autenticación. El incidente, detectado por NebuSec, evidencia fallos en la revocación de tokens y la gestión de credenciales en entornos CI/CD.",
+    "url_imagen": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwMjczNTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:scylla attacker got back in using stolen credentials scylladb had already deleted from jenkins",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4794,
     "fecha": "2026-12-23T10:31:42Z",
     "categoria": "Ciberseguridad",
@@ -71236,28 +71255,5 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 1720,
-    "fecha": "2026-07-28T19:16:17Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad iOS CVE-2026-64733",
-    "resumen": "Se ha identificado una vulnerabilidad (CVE-2026-64733) en iOS y otros sistemas operativos de Apple que permite a una aplicación realizar un \"fingerprinting\" del usuario, lo que ha sido solucionado con mejoras en la protección de datos en las versiones iOS 26.6, iPadOS 26.6, macOS Tahoe 26.6, tvOS 26.6, visionOS 26.6 y watchOS 26.6. El vector de ataque implica la capacidad de una aplicación para recopilar datos del usuario sin su consentimiento.",
-    "url_imagen": "https://images.unsplash.com/photo-1623479322729-28b25c16b011?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUyNjYxNzh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/226373",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-64733",
-    "ttps": [
-      {
-        "id": "T1056",
-        "name": "Input Capture"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-64733"
-      ]
-    }
   }
 ]
