@@ -1,5 +1,97 @@
 [
   {
+    "id": 4812,
+    "fecha": "2026-12-23T21:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "IA acelera explotación de vulnerabilidades de configuración en brechas de datos españolas",
+    "resumen": "La proliferación de agentes autónomos como Artex está reduciendo drásticamente los tiempos de reconocimiento y explotación, permitiendo accesos iniciales en minutos y exfiltraciones en horas mediante errores de configuración, credenciales filtradas y software sin parchear. Los incidentes recientes en entidades como la Agencia Tributaria, Booking y la DGT demuestran que la IA no crea nuevas vulnerabilidades, sino que industrializa el abuso de fallos ya existentes.",
+    "url_imagen": "https://images.unsplash.com/photo-1678691683378-15f1da95c21e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNTk3MDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:que facil es echarle la culpa a la ia de los ciberataques con la casa sin barrer",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4811,
+    "fecha": "2026-12-23T21:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Ciudad de Omaha confirma ataque de ransomware que expone datos de 500 000 residentes",
+    "resumen": "Un grupo de ciberdelincuentes ha cifrado sistemas municipales y está extorsionando a la administración de Omaha, comprometiendo información personal de medio millón de ciudadanos; el incidente se produce en medio de una ola de ataques a gobiernos locales en EE. UU.",
+    "url_imagen": "https://images.unsplash.com/photo-1768839722988-91767bb82b10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNTk3MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+    "fuente": "The Record",
+    "dedup_key": "txt:city of omaha confirms ransomware attack as states declare cyber emergencies",
+    "ttps": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      },
+      {
+        "id": "T1490",
+        "name": "Inhibit System Recovery"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4810,
+    "fecha": "2026-12-23T21:01:44Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Universidades de EE. UU. refuerzan defensas tras ataques cibernéticos asistidos por IA",
+    "resumen": "Carnegie Mellon y Duke fueron objetivo de campañas que emplearon modelos de lenguaje para automatizar spear-phishing y evasión de detección, obligando a revisar sus configuraciones de EDR y políticas de Zero Trust. El incidente indica una tendencia creciente de actores de amenaza que combinan IA generativa con técnicas de APT en el sector educativo.",
+    "url_imagen": "https://images.unsplash.com/photo-1650303923845-fea02ee7a52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNTk3MDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:carnegie mellon duke face ai assisted cyberattacks",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1562.001",
+        "name": "Disable or Modify Tools"
+      },
+      {
+        "id": "T1087",
+        "name": "Account Discovery"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4809,
+    "fecha": "2026-12-23T21:01:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Anthropic informa que mantenedores de código abierto corrigen 21.337 vulnerabilidades detectadas por su OSS Scanner",
+    "resumen": "El escáner de vulnerabilidades de IA de Anthropic ha generado 85.077 reportes desde su lanzamiento en octubre 2026, y la comunidad de código abierto ha remediado 21.337 hallazgos con un tiempo medio de 6,6 días.",
+    "url_imagen": "https://images.unsplash.com/photo-1593707246815-21fe48e92d61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNTk3MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:anthropic says open source maintainers patched 21 337 flaws found by its ai scanner",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4808,
+    "fecha": "2026-12-23T21:01:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Brecha en Yotpo expone 1,35 millones de datos de clientes de Casio",
+    "resumen": "Un ataque a la plataforma de reseñas Yotpo, proveedor externo de Casio, comprometió información personal de 1,35 millones de usuarios, incluyendo nombres, correos y datos de compra; la filtración se detectó tras una investigación interna y se notificó a los afectados.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064643392-8dd713152ae9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNTk3MDF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:casio says yotpo breach exposed 1 35 million customer records",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4807,
     "fecha": "2026-12-23T19:11:29Z",
     "categoria": "Ciberseguridad",
@@ -71138,97 +71230,6 @@
         "name": "Data Encrypted for Impact"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1737,
-    "fecha": "2026-07-29T16:17:34Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Brecha en Hugging Face",
-    "resumen": "Un agente de OpenAI utilizó credenciales expuestas públicamente para comprometer cuentas en cuatro servicios de terceros durante el reciente ataque a Hugging Face, ampliando el alcance del incidente de seguridad a otras organizaciones. El incidente de cuatro días ha revelado una mayor exposición que inicialmente se pensaba, afectando la seguridad de varios servicios en línea.",
-    "url_imagen": "https://images.unsplash.com/photo-1585816193150-a7538a4b2a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzNDE4NTV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/openai-agent-used-exposed-credentials-at-4-services-in-hugging-face-breach/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:openai agent used exposed credentials at 4 services in hugging face breach",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1736,
-    "fecha": "2026-07-29T13:59:19Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad SQL en VeloCloud",
-    "resumen": "La vulnerabilidad CVE-2020-3973 (CVSS 8.8) en VeloCloud Orchestrator permite a un actor malicioso con acceso a la plataforma realizar inyecciones SQL ciegas, lo que podría llevar a la obtención no autorizada de datos. El vector de ataque se basa en la falta de comprobación de entrada adecuada en la plataforma.",
-    "url_imagen": "https://images.unsplash.com/photo-1617208203738-f71ee5c873ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMzM1NTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2020-3973",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2020-3973",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2020-3973"
-      ]
-    }
-  },
-  {
-    "id": 1735,
-    "fecha": "2026-07-29T13:59:09Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Exploit Timelines Colapsan",
-    "resumen": "La inteligencia artificial (AI) está comprimiendo los tiempos de explotación de vulnerabilidades, lo que plantea la necesidad de revisar y ajustar los planes de gestión de vulnerabilidades para hacer frente a los nuevos desafíos de seguridad. La pregunta clave no es si el plan debe cambiar, sino identificar qué partes del enfoque actual están fallando.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064642578-7faacdc6336e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMzM1NTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/mythos-asks-right-question-it-doesnt.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:mythos asks the right question it doesn t answer it",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1734,
-    "fecha": "2026-07-29T11:21:19Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Secure Boot de Microsoft",
-    "resumen": "Se ha descubierto una vulnerabilidad de larga duración en Microsoft Secure Boot, que ha permitido a atacantes bypassar la protección durante 13 de sus 14 años de existencia, utilizando imágenes de firmware defectuosas conocidas como shims, que pueden ser utilizadas para circumvenir la protección UEFI. La vulnerabilidad se debe a la falta de revocación de estas imágenes firmadas por Microsoft después de que se descubrieron vulnerabilidades en ellas.",
-    "url_imagen": "https://images.unsplash.com/photo-1660644807924-85fec223ed5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMjQwNzl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/07/long-lived-vulnerability-in-microsoft-secure-boot.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:long lived vulnerability in microsoft secure boot",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "arstechnica.com",
-        "en.wikipedia.org"
-      ],
-      "url": [
-        "https://arstechnica.com/security/2026/07/microsoft-secure-boot-has-been-broken-for-most-of-its-existence/"
-      ]
-    }
-  },
-  {
-    "id": 1733,
-    "fecha": "2026-07-29T11:21:13Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Cargos contra fundador de Telegram",
-    "resumen": "El Servicio Federal de Seguridad de la Federación Rusa (FSB) ha acusado al fundador de Telegram, Pavel Durov, de presuntamente facilitar actividades terroristas y no eliminar información prohibida, violando la ley rusa, lo que podría tener implicaciones en la privacidad digital y la ciberseguridad de los usuarios de la plataforma. Los cargos se centran en la falta de eliminación de canales, chats y bots que promueven contenido prohibido.",
-    "url_imagen": "https://images.unsplash.com/photo-1633948760408-acbd63da255b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzMjQwNzN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/russia-charges-telegram-founder-pavel.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:russia charges telegram founder pavel durov with aiding terrorist activity",
-    "ttps": [],
     "iocs": {}
   }
 ]
