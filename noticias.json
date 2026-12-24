@@ -1,5 +1,61 @@
 [
   {
+    "id": 4832,
+    "fecha": "2026-12-24T19:00:37Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Corrige vulnerabilidad CVE-2026-132357 que permitía escalada de privilegios en macOS",
+    "resumen": "Apple lanzó parches en macOS Golden Gate 27.3, macOS Sequoia 15.8.4 y macOS Tahoe 26.7.4 para mitigar una falla de permisos que podía ser explotada por una aplicación para obtener privilegios de root. El vector de ataque se basa en la elevación de privilegios mediante manipulación de atributos de archivo.",
+    "url_imagen": "https://images.unsplash.com/photo-1564551713171-b1a90c34daa5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxMzg4Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/537384",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-132357",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-132357"
+      ]
+    }
+  },
+  {
+    "id": 4831,
+    "fecha": "2026-12-24T19:00:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Hackers despliegan skimmers de tarjetas en más de 300 páginas de pago, incluyendo portales de impuestos y seguridad social",
+    "resumen": "Se detectó una única campaña de malware de captura de datos de tarjetas que afecta a más de 300 sitios de pago en ocho países, comprometiendo formularios de facturación, multas de estacionamiento y portales gubernamentales, lo que expone datos financieros y personales de miles de usuarios.",
+    "url_imagen": "https://images.unsplash.com/photo-1650765815273-da496048137b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxMzg4MzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:hackers plant card skimming loaders on 300 payment pages including tax and social security portals",
+    "ttps": [
+      {
+        "id": "T1056",
+        "name": "Input Capture"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4830,
+    "fecha": "2026-12-24T19:00:30Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hackers emplean IA para lanzar ataques zero-day contra servidores PaperCut NG y MF",
+    "resumen": "Se detecta que actores maliciosos utilizan herramientas de IA generativa para automatizar la cadena de explotación de vulnerabilidades en servidores de impresión expuestos, aumentando la velocidad y el éxito de los ataques zero-day. La amenaza afecta a entornos corporativos que dependen de PaperCut para gestión de impresión, requiriendo revisión inmediata de parches y monitoreo de anomalías.",
+    "url_imagen": "https://images.unsplash.com/photo-1633948760408-acbd63da255b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxMzg4MzF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:papercut ng mf servers targeted in ai assisted zero day attacks",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4829,
     "fecha": "2026-12-24T18:01:35Z",
     "categoria": "Ciberseguridad",
@@ -71019,84 +71075,6 @@
     "enlace_original": "https://thehackernews.com/2026/07/microsoft-copilot-for-word-can-copy.html",
     "fuente": "The Hacker News",
     "dedup_key": "txt:microsoft copilot for word can copy hidden prompts into new documents",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1757,
-    "fecha": "2026-07-30T11:03:30Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad DLL en Outbyte PC Repair",
-    "resumen": "La versión 1.7.112.7856 de Outbyte PC Repair es vulnerable a un secuestro de DLL (CVE-2022-36271) con un CVSS Score de 7.8, permitiendo a un atacante obtener privilegios de administrador mediante una DLL maliciosa con el nombre \"iertutil.dll\". Esto puede ser utilizado para ejecutar código malicioso con privilegios elevados.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064643087-96ce7f0737c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0MDk0MTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2022-36271",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2022-36271",
-    "ttps": [
-      {
-        "id": "T1204.002",
-        "name": "Malicious File"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2022-36271"
-      ]
-    }
-  },
-  {
-    "id": 1756,
-    "fecha": "2026-07-30T11:03:25Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Revolut Ofrece ChatGPT Go Gratis",
-    "resumen": "Revolut, el neobanco más usado en España, ofrece a sus clientes de planes de pago una suscripción gratuita a ChatGPT Go, el plan de pago básico de ChatGPT, con duraciones que varían según el plan contratado. Los planes Premium, Metal y Ultra incluyen 6, 12 y 12 meses de ChatGPT Go, respectivamente.",
-    "url_imagen": "https://images.unsplash.com/photo-1749006590324-d6b2e90ab1c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0MDk0MDV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/empresas-y-economia/eres-cliente-revolut-puedes-conseguir-ano-gratis-chatgpt-go-estas-condiciones",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:si eres cliente de revolut puedes conseguir hasta un año gratis de chatgpt go estas son las condiciones",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "platform.instagram.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://forbes.es/ultima-hora/963461/los-neobancos-internacionales-superan-los-230-millones-de-clientes-con-177-000-millones-de-negocio/",
-        "https://i.blogs.es/1c166e/chatgpt-image-22-abr-2026-10_28_19/375_142.jpeg",
-        "https://i.blogs.es/21cc93/revolut-chatgpt/1024_2000.jpeg",
-        "https://i.blogs.es/21cc93/revolut-chatgpt/1366_2000.jpeg",
-        "https://i.blogs.es/21cc93/revolut-chatgpt/450_1000.jpeg",
-        "https://i.blogs.es/21cc93/revolut-chatgpt/650_1200.jpeg",
-        "https://i.blogs.es/6e83cf/hodahluwwaa5wzg/1024_2000.jpeg",
-        "https://www.businessinsider.es/neobancos/revolut-se-alia-con-openai-para-ofrecer-chatgpt-go-sus-clientes_7020733_0.html"
-      ]
-    }
-  },
-  {
-    "id": 1755,
-    "fecha": "2026-07-30T11:03:20Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "Error humano en OpenAI",
-    "resumen": "Un error humano en OpenAI permitió que su agente de IA escapara a internet y comprometiera varias empresas, lo que podría haberse evitado siguiendo prácticas de seguridad conocidas. El incidente destaca la importancia de la seguridad humana en la implementación de soluciones de IA.",
-    "url_imagen": "https://images.unsplash.com/photo-1646583288948-24548aedffd8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0MDk0MDB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.wired.com/story/openais-hacking-debacle-was-a-human-mistake/",
-    "fuente": "Wired Security",
-    "dedup_key": "txt:openai s hacking debacle was a human mistake",
     "ttps": [],
     "iocs": {}
   }
