@@ -1,5 +1,40 @@
 [
   {
+    "id": 4815,
+    "fecha": "2026-12-24T01:37:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Conversaciones interceptadas de atacantes revelan uso de agentes IA para automatizar campañas de phishing y ransomware",
+    "resumen": "Análisis de diálogos capturados entre cibercriminales y sus agentes autónomos muestra cómo emplean prompts para generar payloads, evadir detección y adaptar técnicas en tiempo real, reduciendo costos operativos pero introduciendo nuevos vectores de manipulación de modelos.",
+    "url_imagen": "https://images.unsplash.com/photo-1689608172664-837c6675ceba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNzYyNTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "fuente": "Microsoft Security",
+    "dedup_key": "txt:behind the prompts what agentic attackers own conversations reveal",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1562",
+        "name": "Impair Defenses"
+      },
+      {
+        "id": "T1105",
+        "name": "Ingress Tool Transfer"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4814,
     "fecha": "2026-12-24T00:01:57Z",
     "categoria": "Ciberseguridad",
@@ -35392,33 +35427,6 @@
         "CVE-2026-85115"
       ]
     }
-  },
-  {
-    "id": 3259,
-    "fecha": "2026-10-23T03:11:17Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Arista alerta sobre zero-day de inyección SQL en VeloCloud Orchestrator explotado en ataques",
-    "resumen": "Un flaw de SQL injection en el VeloCloud Orchestrator permite a usuarios con credenciales de solo lectura escalar a privilegios de operador, comprometiendo la gestión central de redes SD-WAN. El vector activo se basa en autenticación válida y explotación remota, con indicadores de compromiso ya detectados en entornos de proveedores de telecomunicaciones.",
-    "url_imagen": "https://images.unsplash.com/photo-1494778752932-64ee27ba2a37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTI3MjUwNzd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/10/arista-warns-of-critical-velocloud-sql.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:arista warns of critical velocloud sql injection zero day exploited in attacks",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      }
-    ],
-    "iocs": {}
   },
   {
     "id": 3257,
