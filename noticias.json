@@ -1,5 +1,37 @@
 [
   {
+    "id": 4826,
+    "fecha": "2026-12-24T15:02:04Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-159443 permite inyección SQL sin autenticación en facileManager <6.0.11 y exposición de hashes y claves SSH",
+    "resumen": "La vulnerabilidad crítica (CVSS 10.0) en facileManager permite a atacantes no autenticados inyectar SQL mediante nombres de parámetros POST en admin-servers.php, accediendo a hashes de contraseñas y claves privadas SSH a través de buildconf.php.",
+    "url_imagen": "https://images.unsplash.com/photo-1590971862391-06cac0657603?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxMjQ1MjV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-159443",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-159443",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-159443"
+      ]
+    }
+  },
+  {
+    "id": 4825,
+    "fecha": "2026-12-24T15:02:00Z",
+    "categoria": "IA",
+    "severidad": "INFO",
+    "titulo": "Anthropic publica 222 notas de investigación criptográfica con pruebas asistidas por IA que presentan fallas",
+    "resumen": "El repositorio de Anthropic contiene trabajos que demuestran la utilidad de la prueba de teoremas asistida por IA, pero varios resultados presentan construcciones impracticables, supuestos rotos y vulnerabilidades potenciales en implementaciones como ML-KEM en Apple M2. La divulgación masiva dificulta la verificación de la validez real de los esquemas criptográficos.",
+    "url_imagen": "https://images.unsplash.com/photo-1770210217380-d78a69acdc77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxMjQ1MjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+    "fuente": "Schneier on Security",
+    "dedup_key": "txt:anthropic s 222 cryptography research results",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4824,
     "fecha": "2026-12-24T12:02:31Z",
     "categoria": "Ciberseguridad",
@@ -71062,79 +71094,6 @@
       ],
       "cve": [
         "CVE-2022-1055"
-      ]
-    }
-  },
-  {
-    "id": 1751,
-    "fecha": "2026-07-30T08:17:03Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Hackers rusos explotan fallo OWA",
-    "resumen": "Actores de amenaza rusos están explotando una vulnerabilidad en Microsoft Outlook Web Access (OWA) para mantener acceso a buzones de correo electrónico después de la rotación de credenciales, afectando a entidades gubernamentales y sectores como telecomunicaciones, finanzas y aerospacial. La actividad, iniciada el 22 de julio de 2026, permite a los atacantes mantener acceso no autorizado a pesar de los esfuerzos de seguridad.",
-    "url_imagen": "https://images.unsplash.com/photo-1664139542493-a0d84c83e184?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzOTk0MjN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/russian-hackers-exploit-microsoft-owa.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:russian hackers exploit microsoft owa flaw to keep mailbox access after credential rotation",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1550",
-        "name": "Use Alternate Authentication Material"
-      },
-      {
-        "id": "T1021",
-        "name": "Remote Services"
-      },
-      {
-        "id": "T1133",
-        "name": "External Remote Services"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1750,
-    "fecha": "2026-07-30T08:16:58Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Zero-day en Cisco Secure FMC",
-    "resumen": "Se ha identificado y explotado activamente el CVE-2026-20316 en Cisco Secure Firewall Management Center, permitiendo accesos no autenticados mediante credenciales estáticas de una cuenta de bajo privilegio. Cisco ha distribuido hotfixes y recomienda revisar logs y reducir la exposición del interfaz de gestión para mitigar el riesgo.",
-    "url_imagen": "https://images.unsplash.com/photo-1543148898-0a32d4cf6d1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzOTk0MTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://unaaldia.hispasec.com/un-zero-day-en-cisco-secure-fmc-abre-la-puerta-a-accesos-con-credenciales-estaticas/?utm_source=rss&utm_medium=rss&utm_campaign=un-zero-day-en-cisco-secure-fmc-abre-la-puerta-a-accesos-con-credenciales-estaticas",
-    "fuente": "Una al Día (Hispasec)",
-    "dedup_key": "cve:cve-2026-20316",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1550",
-        "name": "Use Alternate Authentication Material"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      }
-    ],
-    "iocs": {
-      "domain": [
-        "unaaldia.hispasec.com"
-      ],
-      "url": [
-        "https://unaaldia.hispasec.com",
-        "https://unaaldia.hispasec.com/un-zero-day-en-cisco-secure-fmc-abre-la-puerta-a-accesos-con-credenciales-estaticas/"
-      ],
-      "cve": [
-        "CVE-2026-20316"
       ]
     }
   }
