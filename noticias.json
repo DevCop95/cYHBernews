@@ -1,5 +1,38 @@
 [
   {
+    "id": 4822,
+    "fecha": "2026-12-24T10:44:07Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Malware generado por LLM muestra fallos de codificación UTF y uso inconsistente de syscalls",
+    "resumen": "Análisis de muestras de malware creadas con modelos de lenguaje revela errores recurrentes en la gestión de codificaciones UTF-8/UTF-16 y llamadas al sistema, así como ausencia de técnicas avanzadas como el uso del PEB. A pesar de su mala calidad, el código logra ejecutarse en entornos reales, incrementando la superficie de ataque.",
+    "url_imagen": "https://images.unsplash.com/photo-1669279857939-1f7762f85c64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxMDkwNDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/vxunderground/9725",
+    "fuente": "TG: vx-underground",
+    "dedup_key": "txt:based off of the literally hundreds of thousands of malware i see a day here is what i ve personally witnessed in",
+    "ttps": [
+      {
+        "id": "T1106",
+        "name": "Native API"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4821,
+    "fecha": "2026-12-24T10:44:02Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Investigadores detectan más de 40 repositorios de Hugging Face usados para ataques a infraestructuras de IA",
+    "resumen": "Se identificó una campaña coordinada que aloja payloads maliciosos en repositorios de Hugging Face, incluyendo pickles, archivos de modelo manipulados y objetos SafeTensors corruptos, dirigidos a comprometer pipelines de entrenamiento y despliegue de modelos. El vector de ataque explota la confianza en paquetes de código abierto y la ejecución automática de artefactos en entornos de CI/CD.",
+    "url_imagen": "https://images.unsplash.com/photo-1770171323762-7b9a517a7094?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxMDkwNDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:researchers uncover 40 hugging face repositories used to test attacks on ai infrastructure",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4820,
     "fecha": "2026-12-24T09:02:01Z",
     "categoria": "Ciberseguridad",
@@ -71164,71 +71197,5 @@
         "https://www.theguardian.com/technology/2026/jul/22/openai-says-its-models-went-rogue-and-hacked-startup-in-unprecedented-incident"
       ]
     }
-  },
-  {
-    "id": 1747,
-    "fecha": "2026-07-30T05:35:48Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidades Críticas en VMware",
-    "resumen": "Se han descubierto tres vulnerabilidades críticas en productos de VMware, incluyendo una que permite el bypass de autenticación (CVE-2026-59309) con una puntuación CVSS de 9.8, lo que permite a un actor malicioso con acceso a la red ejecutar código y escapar de máquinas virtuales. Estas vulnerabilidades afectan productos como vCenter, ESX, Workstation y Fusion.",
-    "url_imagen": "https://images.unsplash.com/photo-1494778752932-64ee27ba2a37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzODk3NDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/three-critical-vmware-flaws-allow-auth.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-59309",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1210",
-        "name": "Exploitation of Remote Services"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-59309"
-      ]
-    }
-  },
-  {
-    "id": 1746,
-    "fecha": "2026-07-30T01:58:29Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Bot de SSH para minería",
-    "resumen": "Un bot de SSH realiza reconocimiento de hardware antes de desplegar un miner para optimizar su rendimiento, lo que sugiere un enfoque sofisticado en la explotación de recursos de cómputo, posiblemente a través de técnicas de phishing o ataques de fuerza bruta para obtener acceso inicial. El vector de ataque implica el uso de vulnerabilidades en protocolos de acceso remoto para infectar sistemas y desplegar malware de minería.",
-    "url_imagen": "https://images.unsplash.com/photo-1759662011366-8a743eae9649?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzNzY3MDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://isc.sans.edu/diary/rss/33198",
-    "fuente": "SANS ISC",
-    "dedup_key": "txt:reconnaissance first an ssh bot that sizes up your hardware before deploying a miner x5b guest diary x5d thu jul 30th",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1496",
-        "name": "Resource Hijacking"
-      }
-    ],
-    "iocs": {}
   }
 ]
