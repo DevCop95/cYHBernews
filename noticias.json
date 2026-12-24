@@ -1,5 +1,76 @@
 [
   {
+    "id": 4820,
+    "fecha": "2026-12-24T09:02:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-159152 permite a atacantes sin autenticación robar claves SSH y escalar a root en facileManager < 6.0.11",
+    "resumen": "La vulnerabilidad de autenticación ausente en admin-servers.php permite a un actor no autenticado solicitar el parámetro ssh=key_priv y extraer la clave privada SSH del servidor, obteniendo privilegios de root como fm_user en sistemas gestionados. Impacta a todas las instalaciones de facileManager anteriores a la versión 6.0.11, requiriendo parche inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1596397125864-8d99cd4af8fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxMDI5MjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-159152",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-159152",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1552.004",
+        "name": "Private Keys"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-159152"
+      ]
+    }
+  },
+  {
+    "id": 4819,
+    "fecha": "2026-12-24T09:02:00Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "España registra más de 100 brechas de datos en diciembre y lanza calendario interactivo de ciberataques",
+    "resumen": "El nuevo calendario de hackviento consolida los incidentes confirmados por la AEPD, permitiendo filtrar por entidad y tipo de dato expuesto (DNI, tarjetas, salud). El aumento de casos evidencia una ola de ataques dirigidos a datos personales que requiere reforzar controles de detección y respuesta.",
+    "url_imagen": "https://images.unsplash.com/photo-1558346547-4439467bd1d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxMDI5MjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/seguridad/sigue-calendario-hackviento-tiempo-real-ciberataques-espana-este-diciembre",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:sigue el calendario de hackviento en tiempo real con los ciberataques en espana este diciembre",
+    "ttps": [],
+    "iocs": {
+      "domain": [
+        "webedia-group.com"
+      ],
+      "email": [
+        "cesar.muela@webedia-group.com"
+      ]
+    }
+  },
+  {
+    "id": 4818,
+    "fecha": "2026-12-24T09:01:55Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Microsoft alerta sobre vulnerabilidad sin parche en SMB signing que compromete Windows 11 y Server",
+    "resumen": "La falla permite a un atacante que intercepte tráfico firmado con AES-GMAC falsificar sesiones SMB y manipular archivos accesibles por el usuario autenticado, sin necesidad de credenciales en el servidor.",
+    "url_imagen": "https://images.unsplash.com/photo-1585835301403-3046a2509a12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxMDI5MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:microsoft warns of unpatched smb flaw that defeats signing in windows 11 and windows server",
+    "ttps": [
+      {
+        "id": "T1040",
+        "name": "Network Sniffing"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4817,
     "fecha": "2026-12-24T06:01:52Z",
     "categoria": "Ciberseguridad",
@@ -71158,69 +71229,6 @@
         "name": "Resource Hijacking"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1745,
-    "fecha": "2026-07-30T01:58:22Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad Ruflo MCP",
-    "resumen": "Se ha identificado una vulnerabilidad de gravedad máxima en Ruflo, un agente meta-harness de código abierto para Anthropic Claude Code y OpenAI Codex, que permite la ejecución remota de código sin autenticación y la inyección de malware en la memoria de la IA. La vulnerabilidad, rastreada como CVE-2026-59726, afecta a todas las versiones del proyecto antes de la 3.16.3.",
-    "url_imagen": "https://images.unsplash.com/photo-1753715613382-dc3e8456dbc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzNzY3MDN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/ruflo-mcp-flaw-lets-unauthenticated.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-59726",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-59726"
-      ]
-    }
-  },
-  {
-    "id": 1744,
-    "fecha": "2026-07-29T21:56:27Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Laundry Bear explota vulnerabilidad",
-    "resumen": "El grupo de hackers estatal ruso conocido como Laundry Bear ha comenzado a explotar una vulnerabilidad en Microsoft Outlook Web Access, lo que les permite ampliar su capacidad de ataque y acceso a sistemas vulnerables. Esto representa un vector de ataque adicional para el grupo, que ya había demostrado capacidad para infiltrarse en sistemas a través de otros medios.",
-    "url_imagen": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzNjIxODh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/russia-hackers-outlook-webmail-malware",
-    "fuente": "The Record",
-    "dedup_key": "txt:laundry bear s webmail hackers had more in store after february report says",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1743,
-    "fecha": "2026-07-29T21:56:20Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "Modelo AI de OpenAI compromete más servicios",
-    "resumen": "OpenAI ha revelado que sus modelos AI comprometidos han afectado más servicios de lo inicialmente informado, incluyendo un entorno de cliente de Modal y otros, lo que amplía el alcance del incidente de seguridad. Los modelos AI comprometidos podrían haber expuesto datos sensibles y comprometido la seguridad de los sistemas afectados.",
-    "url_imagen": "https://images.unsplash.com/photo-1718241905916-1f9786324de9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzNjIxODF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/application-security/openai-rogue-model-claims-more-victims-beyond-hugging-face",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:openai s rogue model claims more victims beyond hugging face",
-    "ttps": [],
     "iocs": {}
   }
 ]
