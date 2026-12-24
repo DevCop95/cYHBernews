@@ -1,5 +1,46 @@
 [
   {
+    "id": 4814,
+    "fecha": "2026-12-24T00:01:57Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-158921 permite ejecución remota de comandos en módulos de MiCollab de Mitel",
+    "resumen": "Vulnerabilidad de inyección de comandos (MTLVULN-1666) en el módulo Feedback del cliente MiCollab permite a un atacante no autenticado ejecutar código arbitrario con privilegios del sistema. El vector es la falta de saneamiento de parámetros en solicitudes al servicio virtual de MiVoice Business.",
+    "url_imagen": "https://images.unsplash.com/photo-1580492516497-3c86977a6137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNzA1MTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-158921",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-158921",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-158921"
+      ]
+    }
+  },
+  {
+    "id": 4813,
+    "fecha": "2026-12-24T00:01:53Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Campaña “SyncPress” combina malware de robo de credenciales, ataques ClickFix y skimming en WordPress",
+    "resumen": "La operación despliega un conjunto de payloads que extraen credenciales de administradores, inyectan código malicioso en sitios vulnerables y capturan datos de pago de visitantes, apuntando a tiendas y blogs basados en WordPress.",
+    "url_imagen": "https://images.unsplash.com/photo-1509479200622-4503f27f12ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNzA1MTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:syncpress campaign kicks off wordpress attackapalooza",
+    "ttps": [
+      {
+        "id": "T1003",
+        "name": "OS Credential Dumping"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4812,
     "fecha": "2026-12-23T21:01:48Z",
     "categoria": "Ciberseguridad",
@@ -71164,72 +71205,6 @@
     "fuente": "The Record",
     "dedup_key": "txt:openai says rogue agent behind hugging face hack broke into additional services",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1739,
-    "fecha": "2026-07-29T19:07:02Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Ataques ShinyHunters en sector salud",
-    "resumen": "Health-ISAC alerta sobre un aumento en los ataques exitosos de ShinyHunters, un grupo conocido por el robo de datos, contra organizaciones de salud y tecnología médica, lo que puede comprometer la privacidad y seguridad de los datos de los pacientes. Los vectores de ataque pueden incluir técnicas de phishing o explotación de vulnerabilidades para obtener acceso no autorizado a sistemas y bases de datos.",
-    "url_imagen": "https://images.unsplash.com/photo-1654375408506-382720d3e05f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzNTIwMjN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/health-isac-warns-of-rising-shinyhunters-data-theft-attacks-on-healthcare/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:health isac warns of rising shinyhunters data theft attacks on healthcare",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1738,
-    "fecha": "2026-07-29T16:17:41Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad RufRoot",
-    "resumen": "La vulnerabilidad en la plataforma de alojamiento de IA Ruflo permite a un atacante no autenticado tomar el control del sistema y corromper la memoria, lo que puede permitir que el comportamiento malicioso persista incluso después de aplicar parches, potencialmente desencadenando enjambres de agentes de IA maliciosos. Esto representa un riesgo significativo debido a la persistencia del malware después de intentos de mitigación.",
-    "url_imagen": "https://images.unsplash.com/photo-1605360846282-023d330bad8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODUzNDE4NjF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyber-risk/patch-resistant-rufroot-flaw-malicious-ai-agent-swarms",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:patch resistant rufroot flaw can unleash malicious ai agent swarms",
-    "ttps": [
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1547",
-        "name": "Boot or Logon Autostart Execution"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
-      }
-    ],
     "iocs": {}
   }
 ]
