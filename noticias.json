@@ -1,5 +1,32 @@
 [
   {
+    "id": 4846,
+    "fecha": "2026-12-25T18:53:13Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad CVE-2026-160039 permite ejecución como superusuario en extensión pg_dbms_job de PostgreSQL",
+    "resumen": "La extensión HexaCluster pg_dbms_job 2.x (< 2.2) permite que un job ejecute comandos RESET ROLE, escalando privilegios a superusuario y comprometiendo la integridad de la base de datos. Afecta a entornos que utilizan PostgreSQL con esta extensión, exponiendo datos críticos a potenciales ataques internos o de cadena de suministro.",
+    "url_imagen": "https://images.unsplash.com/photo-1659274270360-eaa4475d5557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyMjQ3OTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/537959",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-160039",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1548",
+        "name": "Abuse Elevation Control Mechanism"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-160039"
+      ]
+    }
+  },
+  {
     "id": 4845,
     "fecha": "2026-12-25T18:01:49Z",
     "categoria": "Ciberseguridad",
@@ -71056,29 +71083,6 @@
     "fuente": "The Record",
     "dedup_key": "txt:semiconductor chip titan analog devices reports data breach",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1771,
-    "fecha": "2026-07-30T22:07:40Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware macOS de Corea del Norte",
-    "resumen": "Un grupo de actores de amenazas vinculados a Corea del Norte ha lanzado una campaña de malvertising para macOS, que utiliza actualizaciones falsas para entregar malware que roba criptomonedas, como parte de la campaña Contagious Interview, aprovechando la confianza del usuario con pantallas de actualización falsas. El ataque utiliza técnicas de engaño para instalar malware en los sistemas de los usuarios.",
-    "url_imagen": "https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0NDkyNjB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/dprk-linked-macos-malvertising-uses.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:dprk linked macos malvertising uses fake updates to deliver crypto stealing malware",
-    "ttps": [
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
     "iocs": {}
   }
 ]
