@@ -1,5 +1,23 @@
 [
   {
+    "id": 4839,
+    "fecha": "2026-12-25T09:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-114015 permite a atacantes cercanos forzar AirDrop de PDFs en iOS sin interacción del usuario",
+    "resumen": "La falla de certificado en iOS 27.3 permite a un atacante proximate suplantar al propietario del dispositivo y enviar archivos PDF que se abren automáticamente, eludiendo la configuración de “solo contactos”. Apple emitió parche en iOS 27.3.1, mitigando el riesgo de ejecución no autorizada y posible exfiltración de datos.",
+    "url_imagen": "https://images.unsplash.com/photo-1645701180165-0e94c666d643?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxODkzMDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-114015",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-114015"
+      ]
+    }
+  },
+  {
     "id": 4838,
     "fecha": "2026-12-25T06:01:40Z",
     "categoria": "Ciberseguridad",
@@ -71075,33 +71093,6 @@
       {
         "id": "T1204",
         "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1764,
-    "fecha": "2026-07-30T16:23:38Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Lazarus Group comparte herramientas",
-    "resumen": "Las agencias surcoreanas alertan que el grupo Lazarus de Corea del Norte está compartiendo herramientas y infraestructura de ciberataque con hackers de ransomware que apuntan a organizaciones surcoreanas, lo que indica una creciente colaboración entre los hackers respaldados por Pyongyang y el ecosistema del ransomware. Esto sugiere un vector de ataque más amplio y complejo para las organizaciones surcoreanas.",
-    "url_imagen": "https://images.unsplash.com/photo-1607971584791-aca00eb17fd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0Mjg2MTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/north-korea-hackers-ransomware",
-    "fuente": "The Record",
-    "dedup_key": "txt:north korea s lazarus group sharing tools with ransomware hackers south korean agencies warn",
-    "ttps": [
-      {
-        "id": "T1587",
-        "name": "Develop Capabilities"
-      },
-      {
-        "id": "T1588",
-        "name": "Obtain Capabilities"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
       }
     ],
     "iocs": {}
