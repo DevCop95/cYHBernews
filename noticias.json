@@ -1,5 +1,26 @@
 [
   {
+    "id": 4840,
+    "fecha": "2026-12-25T10:51:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Malware falso de mParivahan Next+ secuestra botón Home, evade Play Protect y despliega RAT y stealer de OTP",
+    "resumen": "El APK malicioso instala una VPN local para eludir Play Protect, secuestra la tecla Home y carga un payload oculto que ejecuta un robo de OTP, propagación por SMS y un RAT estilo SpyNote. La técnica combina hijacking de UI y side-loading para evadir detección en dispositivos Android.",
+    "url_imagen": "https://images.unsplash.com/photo-1562813733-b31f71025d54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxOTU5MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/androidMalware/3030",
+    "fuente": "TG: Android Malware",
+    "dedup_key": "txt:analysis of fake mparivahan next apk that hijacks the home button blinds play protect with a local vpn side loads",
+    "ttps": [],
+    "iocs": {
+      "domain": [
+        "blogs.anir0y.in"
+      ],
+      "url": [
+        "https://blogs.anir0y.in/posts/2026-12-23-mparivahan-next-plus-fake-echallan/"
+      ]
+    }
+  },
+  {
     "id": 4839,
     "fecha": "2026-12-25T09:01:48Z",
     "categoria": "Ciberseguridad",
@@ -71064,37 +71085,6 @@
     "fuente": "Krebs on Security",
     "dedup_key": "txt:read this before you buy that tv streaming stick",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1765,
-    "fecha": "2026-07-30T19:18:12Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidad en Azure Cosmos DB",
-    "resumen": "Una vulnerabilidad recientemente parcheada en Azure Cosmos DB permitía a un atacante escapar del sandbox de consultas Gremlin y obtener acceso de lectura y escritura total a bases de datos en diferentes inquilinos de clientes, según Wiz, quien identificó la cadena de explotación como \"CosmosEscape\". La cadena de explotación comenzaba con una consulta maliciosa contra una base de datos Gremlin controlada por el atacante.",
-    "url_imagen": "https://images.unsplash.com/photo-1664179209614-360755a8b21c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0MzkwOTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/azure-cosmos-db-flaw-exposed-platform.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:azure cosmos db flaw exposed platform wide key that could access any database",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1210",
-        "name": "Exploitation of Remote Services"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
     "iocs": {}
   }
 ]
