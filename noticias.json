@@ -1,5 +1,54 @@
 [
   {
+    "id": 4838,
+    "fecha": "2026-12-25T06:01:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad CVE-2026-159355 en libsndfile permite ejecución remota por división por cero",
+    "resumen": "La falla en la función caf_write_header de libsndfile ≤ 1.2.2 genera una división por cero que puede ser explotada de forma remota; el exploit ya está disponible públicamente. Se recomienda aplicar el parche 36198b8e3d842406cf8e85989398850e9d4ee2f1 inmediatamente.",
+    "url_imagen": "https://images.unsplash.com/photo-1568027762272-e4da8b386fe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxNzg1MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/537761",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-159355",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "sha1": [
+        "36198b8e3d842406cf8e85989398850e9d4ee2f1"
+      ],
+      "cve": [
+        "CVE-2026-159355"
+      ]
+    }
+  },
+  {
+    "id": 4837,
+    "fecha": "2026-12-25T06:01:38Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-155441 permite a atacante autenticado liberar puntero inválido en kadmind de MIT Kerberos 5 1.22.4",
+    "resumen": "La vulnerabilidad de tipo heap overflow en el proceso kadmind permite a un atacante autenticado ejecutar código arbitrario al manipular una solicitud de cambio de contraseña, con CVSS 9.9. Afecta a todas las implementaciones que utilicen MIT Kerberos 5 1.22.4.",
+    "url_imagen": "https://images.unsplash.com/photo-1494778752932-64ee27ba2a37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxNzg0OTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-155441",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-155441",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-155441"
+      ]
+    }
+  },
+  {
     "id": 4836,
     "fecha": "2026-12-25T03:01:42Z",
     "categoria": "Ciberseguridad",
@@ -71055,49 +71104,6 @@
         "name": "Exploit Public-Facing Application"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1763,
-    "fecha": "2026-07-30T16:23:33Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Ciudadano estadounidense procesado por borrar datos de su teléfono",
-    "resumen": "Un ciudadano estadounidense está siendo procesado por utilizar una función de \"duress password\" en su teléfono con GrapheneOS, un sistema operativo personalizado de Android, que borra los datos del dispositivo cuando se ingresa un código específico, lo que impidió a los funcionarios de la frontera acceder a su información. La función de GrapheneOS plantea interrogantes sobre los derechos constitucionales en la frontera y la privacidad digital.",
-    "url_imagen": "https://images.unsplash.com/photo-1591910957363-44bd276747cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0Mjg2MTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/07/american-being-prosecuted-for-wiping-his-phone-before-handing-it-over-to-border-officials.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:american being prosecuted for wiping his phone before handing it over to border officials",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "boingboing.net",
-        "gizmodo.com",
-        "techcrunch.com",
-        "www.pcmag.com",
-        "www.theguardian.com"
-      ],
-      "url": [
-        "https://boingboing.net/2026/07/25/grapheneos-duress-password-border-search.html",
-        "https://gizmodo.com/a-feature-that-makes-your-phone-data-self-destruct-in-authorities-hands-may-soon-have-its-day-in-court-2000790831",
-        "https://techcrunch.com/2026/07/24/us-accuses-american-of-allegedly-wiping-his-phone-using-a-duress-password-during-border-search/",
-        "https://www.pcmag.com/news/grapheneos-defends-data-wiping-function-that-blocked-us-border-search",
-        "https://www.theguardian.com/us-news/2026/jul/23/cop-city-protester-phone"
-      ]
-    }
-  },
-  {
-    "id": 1762,
-    "fecha": "2026-07-30T16:23:28Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "Claude Mythos: Riesgos y Realidad",
-    "resumen": "El modelo de lenguaje Claude Mythos de Anthropic plantea riesgos potenciales para la ciberseguridad, y es importante que los equipos de seguridad evalúen su impacto y vectores de ataque potenciales. La adopción de Claude Mythos puede tener implicaciones significativas en la seguridad de la información y la privacidad digital.",
-    "url_imagen": "https://images.unsplash.com/photo-1718241905673-a81786aaa609?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0Mjg2MDh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cybersecurity-operations/claude-mythos-hype-vs-reality",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:claude mythos hype vs reality what security teams need to know",
-    "ttps": [],
     "iocs": {}
   }
 ]
