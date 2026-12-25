@@ -1,5 +1,32 @@
 [
   {
+    "id": 4836,
+    "fecha": "2026-12-25T03:01:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Atacantes explotan tres vulnerabilidades críticas en Trellix HX, incluido CVE-2026-107101 de ejecución remota",
+    "resumen": "Tres fallas de severidad crítica en los appliances Trellix HX están siendo activamente explotadas; la vulnerabilidad CVE-2026-107101 permite bypass de autenticación mediante inyección de encabezado Host, facilitando acceso no autorizado y posible ejecución de comandos.",
+    "url_imagen": "https://images.unsplash.com/photo-1678691683378-15f1da95c21e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxNjc3MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-107101",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-107101"
+      ]
+    }
+  },
+  {
     "id": 4835,
     "fecha": "2026-12-25T00:02:00Z",
     "categoria": "Ciberseguridad",
@@ -71071,33 +71098,6 @@
     "fuente": "Dark Reading",
     "dedup_key": "txt:claude mythos hype vs reality what security teams need to know",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1761,
-    "fecha": "2026-07-30T16:23:23Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Amenazas cibernéticas con IA",
-    "resumen": "Se han detectado diversas amenazas cibernéticas, incluyendo ataques con IA, 370 vulnerabilidades en Chrome y ataques a SonicWall, que aprovechan la confianza del usuario en pantallas de inicio de sesión, guías de instalación y servicios familiares. Los vectores de ataque incluyen credenciales reutilizadas, sistemas expuestos y rutas de explotación que deberían haber sido más seguras.",
-    "url_imagen": "https://images.unsplash.com/photo-1532522750741-628fde798c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0Mjg2MDN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/threatsday-ai-powered-hacking-370.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:threatsday ai powered hacking 370 chrome flaws sonicwall attacks dns hijacking 22 more stories",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1036",
-        "name": "Masquerading"
-      }
-    ],
     "iocs": {}
   }
 ]
