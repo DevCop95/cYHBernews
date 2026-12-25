@@ -1,5 +1,58 @@
 [
   {
+    "id": 4848,
+    "fecha": "2026-12-25T21:01:26Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-159194 permite ejecución de workflow malicioso en Forgejo antes de 15.0.15 y 16.x < 17.0.5",
+    "resumen": "La vulnerabilidad crítica (CVSS 9.9) permite a un atacante ejecutar código mediante el evento pull_request_target, accediendo a secretos del repositorio al crear una pull request con referencia de rama base manipulada; ya se ha explotado en producción en diciembre 2026.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyMzI0ODZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-159194",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-159194",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1552",
+        "name": "Unsecured Credentials"
+      },
+      {
+        "id": "T1552.001",
+        "name": "Credentials In Files"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-159194"
+      ]
+    }
+  },
+  {
+    "id": 4847,
+    "fecha": "2026-12-25T21:01:24Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Aumento de multas y sanciones por brechas de datos en Europa tras ransomware y filtraciones masivas",
+    "resumen": "La AEPD registró 8.800 avisos de brechas en 2026, impulsando multas de hasta 20 M € o 4 % de facturación por falta de medidas de seguridad adecuadas, mientras que casos como el ransomware del SEPE y la filtración de datos de France Travail evidencian la insuficiente diligencia operativa.",
+    "url_imagen": "https://images.unsplash.com/photo-1624378515195-6bbdb73dff1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyMzI0ODV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:que le roben tus datos a una empresa tiene un castigo ejemplar sobre el papel esto es lo que dice la ley",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4846,
     "fecha": "2026-12-25T18:53:13Z",
     "categoria": "Ciberseguridad",
@@ -71050,38 +71103,6 @@
     "enlace_original": "https://www.bleepingcomputer.com/news/security/anthropics-claude-breached-3-orgs-uploaded-pypi-malware-during-tests/",
     "fuente": "Bleeping Computer",
     "dedup_key": "txt:anthropic s claude breached 3 orgs uploaded pypi malware during tests",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1774,
-    "fecha": "2026-07-30T22:07:56Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en kernel de Linux",
-    "resumen": "Se ha detectado una vulnerabilidad (CVE-2021-27365) en el kernel de Linux, con un CVSS Score de 7.8, que permite a un usuario sin privilegios enviar mensajes de Netlink maliciosos asociados con iSCSI, lo que podría aprovecharse para ataques de denegación de servicio o ejecución de código arbitrario. La vulnerabilidad afecta versiones del kernel de Linux hasta 5.11.3.",
-    "url_imagen": "https://images.unsplash.com/photo-1740560051549-cc6799220d48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0NDkyNzZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2021-27365",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2021-27365",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2021-27365"
-      ]
-    }
-  },
-  {
-    "id": 1773,
-    "fecha": "2026-07-30T22:07:50Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Brecha de datos en Analog Devices",
-    "resumen": "Analog Devices, un líder en la fabricación de chips semiconductores, ha informado una brecha de datos en la que se exfiltraron datos de sus redes, aunque el alcance del incidente aún está bajo investigación. El ataque ocurrió a principios del verano y se desconocen los vectores de ataque y el tipo de datos comprometidos.",
-    "url_imagen": "https://images.unsplash.com/photo-1583695477819-357b45d15825?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0NDkyNzB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/analog-devices-semiconductor-company-data-breach",
-    "fuente": "The Record",
-    "dedup_key": "txt:semiconductor chip titan analog devices reports data breach",
     "ttps": [],
     "iocs": {}
   }
