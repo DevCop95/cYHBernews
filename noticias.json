@@ -1,5 +1,50 @@
 [
   {
+    "id": 4862,
+    "fecha": "2026-12-26T21:01:31Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-160384 permite SSRF mediante previsualización de documentos en Pandora",
+    "resumen": "Pandora abre archivos subidos con LibreOffice mediante el lanzador unoserver, sin desactivar los proveedores de contenido de red, lo que permite que documentos manipulados generen peticiones salientes a recursos internos o externos. El vector de ataque es server-side request forgery (SSRF) y potencial filtrado de datos a través de referencias externas incrustadas.",
+    "url_imagen": "https://images.unsplash.com/photo-1678691683378-15f1da95c21e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzMTg4OTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/538217",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-160384",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-160384"
+      ]
+    }
+  },
+  {
+    "id": 4861,
+    "fecha": "2026-12-26T21:01:29Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-160191 permite eludir autenticación en Apinizer API GW antes de 2027.01.02",
+    "resumen": "La vulnerabilidad de clave criptográfica codificada permite a un atacante evadir la autenticación y tomar control del gateway API de Apinizer. Afecta versiones anteriores a 2027.01.02, exponiendo servicios críticos a accesos no autorizados.",
+    "url_imagen": "https://images.unsplash.com/photo-1654588836225-f6953d1b697d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzMTg4ODl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-160191",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1556",
+        "name": "Modify Authentication Process"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-160191"
+      ]
+    }
+  },
+  {
     "id": 4860,
     "fecha": "2026-12-26T18:02:10Z",
     "categoria": "Ciberseguridad",
@@ -71098,43 +71143,6 @@
     "enlace_original": "https://www.darkreading.com/cybersecurity-operations/interpol-leverages-global-system-curtail-fraud-payments",
     "fuente": "Dark Reading",
     "dedup_key": "txt:interpol leverages global system to curtail fraud payments",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1791,
-    "fecha": "2026-07-31T13:53:38Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Amenaza Phishing en Dispositivos",
-    "resumen": "El phishing de código de dispositivo, que abusa del flujo de autorización de dispositivos OAuth 2.0 para robar tokens de acceso, se ha convertido en una amenaza a gran escala en menos de seis meses, afectando una amplia gama de aplicaciones y dispositivos, incluyendo smart TVs y printers, a través de la autorización de dispositivos. Esto representa un vector de ataque significativo, ya que explota la confianza en el flujo de autorización de dispositivos para obtener acceso no autorizado.",
-    "url_imagen": "https://images.unsplash.com/photo-1719255417989-b6858e87359e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1MDYwMTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/6-reasons-why-device-code-phishing-is.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:6 reasons why device code phishing is the fastest growing threat of 2026",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1789,
-    "fecha": "2026-07-31T13:53:27Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Phishing: 73% de empresas afectadas",
-    "resumen": "El phishing sigue siendo una amenaza significativa en América Latina, con el 73% de las empresas confirmado como afectadas, lo que destaca la persistencia de la explotación del error humano como vector de ataque. Esto subraya la necesidad de mejorar la conciencia y la educación sobre la seguridad cibernética en la región.",
-    "url_imagen": "https://images.unsplash.com/photo-1680008863630-42f34973707b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1MDYwMDh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.welivesecurity.com/es/seguridad-corporativa/phishing-empresas-latinoamerica-capacitacion-ciberseguridad/",
-    "fuente": "WeLiveSecurity",
-    "dedup_key": "txt:por qué el phishing sigue funcionando el 73 de las empresas en américa latina lo confirma",
     "ttps": [],
     "iocs": {}
   }
