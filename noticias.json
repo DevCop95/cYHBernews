@@ -1,5 +1,49 @@
 [
   {
+    "id": 4855,
+    "fecha": "2026-12-26T10:23:02Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad Reflected XSS CVE-2026-159307 afecta WC Vendors Marketplace hasta la versión 2.7.4.2",
+    "resumen": "La falla permite la inyección de scripts arbitrarios en la generación de páginas web del plugin WC Vendors Marketplace, exponiendo a los sitios WordPress a ataques de secuestro de sesión y robo de credenciales. Afecta a todas las instalaciones que utilicen versiones anteriores a 2.7.4.2.",
+    "url_imagen": "https://images.unsplash.com/photo-1650303923845-fea02ee7a52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyODA1ODJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/538109",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-159307",
+    "ttps": [
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      },
+      {
+        "id": "T1539",
+        "name": "Steal Web Session Cookie"
+      }
+    ],
+    "iocs": {
+      "ipv4": [
+        "2.7.4.2"
+      ],
+      "cve": [
+        "CVE-2026-159307"
+      ]
+    }
+  },
+  {
+    "id": 4854,
+    "fecha": "2026-12-26T10:22:58Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "IA acelera detección de vulnerabilidades y obliga a actualizaciones móviles más frecuentes",
+    "resumen": "Herramientas de IA están automatizando el descubrimiento de fallos en sistemas operativos móviles, lo que obliga a Apple, Google y otros fabricantes a lanzar parches con mayor cadencia, incrementando la superficie de exposición temporal.",
+    "url_imagen": "https://images.unsplash.com/photo-1543148898-0a32d4cf6d1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyODA1Nzh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+    "fuente": "Wired Security",
+    "dedup_key": "txt:you ll need to update your phone more often now",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4853,
     "fecha": "2026-12-26T09:01:29Z",
     "categoria": "Ciberseguridad",
@@ -71091,63 +71135,5 @@
         "CVE-2026-63220"
       ]
     }
-  },
-  {
-    "id": 1782,
-    "fecha": "2026-07-31T06:07:37Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware en crate de Rust",
-    "resumen": "Se ha descubierto un malware en un crate de Rust llamado \"width-table v0.1.0\", que ha estado disponible durante un mes y se utiliza para atacar a usuarios de Polymarket, aprovechando la confianza en las dependencias de Rust para infectar sistemas. El malware fue compartido a través de un enlace enviado por el propietario de TorGuard, lo que sugiere un posible vector de ataque a través de canales de comunicación no seguros.",
-    "url_imagen": "https://images.unsplash.com/photo-1573166613605-3b4dfcbf1268?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0NzgwNTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9235",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:be me get message from torguard owner i found goop malware wtf let me see goop malware sends link l",
-    "ttps": [
-      {
-        "id": "T1195",
-        "name": "Supply Chain Compromise"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1781,
-    "fecha": "2026-07-31T06:07:29Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Ataque BYOVD de SilverFox",
-    "resumen": "El grupo de ciberdelincuencia chino SilverFox ha sido observado utilizando nuevos drivers vulnerables en ataques de tipo BYOVD (bring your own vulnerable driver) contra una organización japonesa del sector manufacturero industrial, con el objetivo de entregar el malware ValleyRAT (también conocido como Winos 4.0) para acceder de forma remota y persistente. Los ataques combinan el abuso de drivers vulnerables nuevos y el abuso de herramientas legítimas para lograr su objetivo.",
-    "url_imagen": "https://images.unsplash.com/flagged/photo-1550949078-fbd850f36ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0NzgwNDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/silverfox-targets-japanese-manufacturer.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:silverfox targets japanese manufacturer with 3 driver byovd chain and valleyrat",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {}
   }
 ]
