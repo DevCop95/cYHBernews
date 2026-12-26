@@ -1,5 +1,32 @@
 [
   {
+    "id": 4853,
+    "fecha": "2026-12-26T09:01:29Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-146900 permite DoS por overflow en Solace Event Broker 10.26.11.15216",
+    "resumen": "La vulnerabilidad de integer overflow y heap-based buffer overflow en el motor de mensajería HTTP/WebSocket de Solace Event Broker permite a atacantes no autenticados provocar reinicios del broker o ejecución de código arbitrario. Afecta versiones de software, appliance y Solace Cloud anteriores a 10.8.1.638, 10.25.0.435, 10.26.0.9280 y 10.26.11.15216.",
+    "url_imagen": "https://images.unsplash.com/photo-1549605659-32d82da3a059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyNzU2ODl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-146900",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-146900",
+    "ttps": [
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-146900"
+      ]
+    }
+  },
+  {
     "id": 4852,
     "fecha": "2026-12-26T06:01:30Z",
     "categoria": "Ciberseguridad",
@@ -71121,20 +71148,6 @@
         "name": "Endpoint Denial of Service"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1780,
-    "fecha": "2026-07-31T06:07:23Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Multa a KT por brecha de datos",
-    "resumen": "La Comisión de Protección de Información Personal (PIPC) de Corea del Sur ha impuesto una multa de 53.979 mil millones de wones (39 millones de dólares) a KT Corporation por violaciones de protección de datos, afectando la privacidad digital de sus clientes. La brecha de datos pone de relieve la importancia de cumplir con regulaciones como el GDPR y la necesidad de implementar medidas de seguridad efectivas para proteger la información personal.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064643087-96ce7f0737c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0NzgwNDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/south-korea-fines-telco-giant-kt-39-million-for-customer-data-breach/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:south korea fines telco giant kt 39 million for customer data breach",
-    "ttps": [],
     "iocs": {}
   }
 ]
