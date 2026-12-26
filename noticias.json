@@ -1,5 +1,31 @@
 [
   {
+    "id": 4856,
+    "fecha": "2026-12-26T12:02:19Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-128955 en Dell System Update permite ejecución remota de código por desbordamiento de buffer",
+    "resumen": "La vulnerabilidad de desbordamiento de buffer en versiones anteriores a 2.3.0.2 de Dell System Update (CVSS 9.8) permite a un atacante no autenticado ejecutar código arbitrario de forma remota. Afecta a todos los entornos que gestionan actualizaciones de firmware y software con esta herramienta.",
+    "url_imagen": "https://images.unsplash.com/photo-1793623794326-655498bacbdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyODY1Mzl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-128955",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-128955",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "ipv4": [
+        "2.3.0.2"
+      ],
+      "cve": [
+        "CVE-2026-128955"
+      ]
+    }
+  },
+  {
     "id": 4855,
     "fecha": "2026-12-26T10:23:02Z",
     "categoria": "Ciberseguridad",
@@ -71094,45 +71120,6 @@
         "https://www.404media.co/madison-square-garden-made-dossier-on-activists-who-opposed-facial-recognition/",
         "https://www.ms.now/opinion/taylor-swift-and-travis-kelce-got-to-buy-msgs-privacy-her-fans-arent-so-lucky",
         "https://www.rollingstone.com/music/music-news/taylor-swift-facial-recognition-concerts-768741/"
-      ]
-    }
-  },
-  {
-    "id": 1783,
-    "fecha": "2026-07-31T06:07:43Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en CodeIgniter",
-    "resumen": "Se ha descubierto una vulnerabilidad (CVE-2026-63220) en CodeIgniter, un framework web PHP, que permite a un atacante suplantar los headers X-Forwarded-Proto y Front-End-Https, haciendo que la aplicación trate incorrectamente una solicitud HTTP como segura, lo que puede afectar la lógica de seguridad de aplicaciones que confían en la función isSecure(). La explotabilidad depende de la configuración de despliegue, siendo más vulnerable si el backend es accesible directamente sobre HTTP o si un proxy inverso/balancador de carga transmite los headers de encaminamiento sin eliminarlos o sobrescribirlos.",
-    "url_imagen": "https://images.unsplash.com/photo-1592609930961-219235eded71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU0NzgwNjN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/231513",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-63220",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1202",
-        "name": "Indirect Command Execution"
-      },
-      {
-        "id": "T1557",
-        "name": "Adversary-in-the-Middle"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-63220"
       ]
     }
   }
