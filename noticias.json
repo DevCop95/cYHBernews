@@ -1,5 +1,23 @@
 [
   {
+    "id": 4872,
+    "fecha": "2026-12-27T06:06:34Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-159640 permite inyección de comandos y path traversal en Dokploy 0.28-0.30",
+    "resumen": "La vulnerabilidad OS command injection y path traversal en la función generateApplyPatchesCommand() de Dokploy permite a usuarios autenticados con permiso de creación de servicios almacenar parches maliciosos que ejecutan comandos arbitrarios o acceden fuera del directorio de código durante el despliegue. El CVSS 9.4 indica riesgo crítico, requiriendo parche inmediato a partir de la versión 0.31.0.",
+    "url_imagen": "https://images.unsplash.com/photo-1669054626218-f0b57b8ec632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzNTE1OTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-159640",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-159640",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-159640"
+      ]
+    }
+  },
+  {
     "id": 4871,
     "fecha": "2026-12-27T06:01:51Z",
     "categoria": "Ciberseguridad",
@@ -71083,41 +71101,6 @@
     "fuente": "Dark Reading",
     "dedup_key": "txt:cisa issues fresh sbom guidance did they get it right",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1801,
-    "fecha": "2026-07-31T19:17:29Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Ataque de phishing con Matryoshka",
-    "resumen": "Se ha descubierto un marco de carga basado en Go llamado HollowFrame y una familia de malware en Rust llamada Matryoshka, que se despliega a través de un ataque de spear-phishing dirigido a una firma de abogados, utilizando un enlace a un archivo cifrado que contiene un acceso directo de Windows (LNK) para iniciar la cadena de intrusión. El ataque implica una secuencia de múltiples etapas que permiten la instalación del malware Matryoshka.",
-    "url_imagen": "https://images.unsplash.com/photo-1678691683378-15f1da95c21e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1MjU0NTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/hollowframe-loader-deploys-matryoshka.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:hollowframe loader deploys matryoshka backdoor in spear phishing attack on law firm",
-    "ttps": [
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1059",
-        "name": "Command and Scripting Interpreter"
-      },
-      {
-        "id": "T1021",
-        "name": "Remote Services"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      }
-    ],
     "iocs": {}
   }
 ]
