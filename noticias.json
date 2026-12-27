@@ -1,5 +1,40 @@
 [
   {
+    "id": 4882,
+    "fecha": "2026-12-27T21:01:37Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Rogers alerta sobre brecha de datos que expone información de clientes de internet y TV",
+    "resumen": "Un atacante accedió a un sistema interno de Rogers Communications y extrajo datos personales y de facturación de usuarios de servicios de telecomunicaciones, aumentando el riesgo de phishing y fraude. La compañía ha iniciado notificaciones a los clientes y está reforzando controles de acceso.",
+    "url_imagen": "https://images.unsplash.com/photo-1581397867212-e05b3692d16b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0MDUyOTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:rogers warns of data breach impacting internet and tv customers",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1005",
+        "name": "Data from Local System"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      },
+      {
+        "id": "T1039",
+        "name": "Data from Network Shared Drive"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4881,
     "fecha": "2026-12-27T19:54:20Z",
     "categoria": "Ciberseguridad",
@@ -71072,23 +71107,5 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 1812,
-    "fecha": "2026-08-01T02:24:48Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-54787 en sigstore-go",
-    "resumen": "La biblioteca sigstore-go para Go presenta una vulnerabilidad (CVE-2026-54787) que permite a un atacante con material de clave expirada firmar bundles aceptados, debido a la falta de verificación de la marca de tiempo de firma contra la ventana de validez de una ExpiringKey. La versión 1.2.1 corrige este problema.",
-    "url_imagen": "https://images.unsplash.com/photo-1659274270360-eaa4475d5557?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1NTEwODh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/232245",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-54787",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-54787"
-      ]
-    }
   }
 ]
