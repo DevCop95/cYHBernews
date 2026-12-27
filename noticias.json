@@ -1,5 +1,32 @@
 [
   {
+    "id": 4879,
+    "fecha": "2026-12-27T15:02:08Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "ECC-universal 1.10.0-2.2.1 vulnerado por OS command injection CVE-2026-160584",
+    "resumen": "La versión ECC-universal 1.10.0 hasta 2.2.1 permite inyección de comandos del sistema mediante nombres de servidor MCP no sanitizados, explotable vía prompt injection que ejecuta shell en el contexto del usuario. El fallo afecta a entornos que usan scripts/hooks/mcp-health-check.js y permite ejecución arbitraria de código.",
+    "url_imagen": "https://images.unsplash.com/photo-1790172068601-c192a0c1c0b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzODM3Mjh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/538470",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-160584",
+    "ttps": [
+      {
+        "id": "T1059.004",
+        "name": "Unix Shell"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-160584"
+      ]
+    }
+  },
+  {
     "id": 4878,
     "fecha": "2026-12-27T13:42:33Z",
     "categoria": "Ciberseguridad",
@@ -71062,41 +71089,6 @@
     "fuente": "The Hacker News",
     "dedup_key": "txt:three recent chrome releases fix 1 442 flaws more than prior 23 updates combined",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1809,
-    "fecha": "2026-08-01T02:24:31Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Brecha de datos en Amgen",
-    "resumen": "La empresa farmacéutica Amgen informó que sufrió una brecha de datos en la que actores maliciosos robaron información corporativa y de salud de pacientes almacenada en varios sistemas en la nube operados por proveedores de servicios de terceros, lo que podría comprometer la privacidad digital de los pacientes y la propiedad intelectual de la empresa. La brecha se produjo a través de un ataque a los sistemas en la nube de terceros, lo que resalta la importancia de la seguridad de la cadena de suministro y la protección de datos en la nube.",
-    "url_imagen": "https://images.unsplash.com/photo-1616329967295-4adbd4660c45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1NTEwNzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/amgen-says-cloud-data-breach-exposed-patient-health-proprietary-info/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:amgen says cloud data breach exposed patient health proprietary info",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1531",
-        "name": "Account Access Removal"
-      },
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
-      }
-    ],
     "iocs": {}
   }
 ]
