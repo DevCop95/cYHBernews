@@ -1,5 +1,50 @@
 [
   {
+    "id": 4869,
+    "fecha": "2026-12-27T03:02:29Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "IA incrementa vulnerabilidades reportadas y asegura debate sobre riesgo de brechas en seguros",
+    "resumen": "El uso de modelos de IA para identificar fallos de software ha elevado el número de CVE publicados, lo que genera preocupación entre aseguradoras sobre la posible correlación con incidentes de seguridad. Se analizan vectores de ataque automatizados y la necesidad de ajustar coberturas de ciberseguro.",
+    "url_imagen": "https://images.unsplash.com/photo-1568027762272-e4da8b386fe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzNDA1NDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:as ai finds more flaws insurers debate the breach risk",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4868,
+    "fecha": "2026-12-27T03:02:26Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-159564 permite inyección de argumentos en Argo CD y ejecución remota",
+    "resumen": "La vulnerabilidad de argument injection (CVSS 9.4) afecta a versiones de Argo CD anteriores a 3.4.19, 3.5.13 y 3.6.7, permitiendo a usuarios autenticados con permiso “applications,get” ejecutar comandos arbitrarios en el repo-server mediante un releaseName manipulado. El vector de ataque se basa en la carga de un Kustomization que usa --post-renderer=/bin/sh, exponiendo archivos del repositorio y credenciales sensibles.",
+    "url_imagen": "https://images.unsplash.com/photo-1558346547-4439467bd1d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzNDA1NDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-159564",
+    "ttps": [
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1059.004",
+        "name": "Unix Shell"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-159564"
+      ]
+    }
+  },
+  {
     "id": 4867,
     "fecha": "2026-12-27T00:01:24Z",
     "categoria": "Ciberseguridad",
@@ -71097,33 +71142,5 @@
         "https://www.elladodelmal.com/2026/07/como-desplegar-zero-trust-para-agentes_01099167063.html"
       ]
     }
-  },
-  {
-    "id": 1798,
-    "fecha": "2026-07-31T16:42:00Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidad en Windows 11",
-    "resumen": "Se ha identificado una vulnerabilidad en Windows 11 que causa que el UI (interfaz de usuario) crashe, lo que puede dejar elementos visuales atascados en la pantalla, como el botón \"Copiar\", debido a un problema de memoria. Esto puede ser un problema de estabilidad y productividad para los usuarios.",
-    "url_imagen": "https://images.unsplash.com/photo-1585816193150-a7538a4b2a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1MTYxMjB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9233",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:i m a big fan of windows 11 one of my favorite features which really boosts productivity is the ui crashes explo",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1797,
-    "fecha": "2026-07-31T16:41:51Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Inventario de Certificados",
-    "resumen": "La creación de un inventario de certificados y claves es una medida crucial para los equipos de seguridad, ya que permite el control y la gestión efectiva de los certificados y claves, reduciendo el riesgo de ataques de phishing y malware. Esto es especialmente importante en entornos donde la autenticidad y la confiabilidad de los sistemas y datos son fundamentales.",
-    "url_imagen": "https://images.unsplash.com/photo-1585835301403-3046a2509a12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1MTYxMTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyber-risk/morning-after-we-pull-root-of-trust-nobody-owns-it",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:the morning after we pull a root of trust nobody owns it",
-    "ttps": [],
-    "iocs": {}
   }
 ]
