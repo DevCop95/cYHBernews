@@ -1,5 +1,49 @@
 [
   {
+    "id": 4874,
+    "fecha": "2026-12-27T09:01:50Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "F5 adquiere Zenity para reforzar el control de intención de agentes de IA como medida crítica de seguridad",
+    "resumen": "La compra de Zenity por parte de F5 busca integrar capacidades de gobernanza de intención en agentes de IA, mitigando riesgos de uso indebido y alineando la ejecución de tareas con políticas de seguridad corporativa. Esta medida responde al creciente vector de ataque que explota agentes autónomos sin control de intención.",
+    "url_imagen": "https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzNjIxMTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:f5 bets agent intent will become a critical security control",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4873,
+    "fecha": "2026-12-27T09:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad remota CVE-2026-160158 en JWT Authentication de case_auto_hub permite uso de clave criptográfica fija",
+    "resumen": "La falla en la función desconocida de config.py permite a un atacante remoto explotar una clave dura, comprometiendo la autenticación JWT; el exploit está público y no hay versiones parcheadas disponibles.",
+    "url_imagen": "https://images.unsplash.com/photo-1624969862644-791f3dc98927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzNjIxMDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/538401",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-160158",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1552.001",
+        "name": "Credentials In Files"
+      }
+    ],
+    "iocs": {
+      "sha1": [
+        "561ea0f9fbed47108ba7191e799085cd81ed495f"
+      ],
+      "cve": [
+        "CVE-2026-160158"
+      ]
+    }
+  },
+  {
     "id": 4872,
     "fecha": "2026-12-27T06:06:34Z",
     "categoria": "Ciberseguridad",
@@ -71060,46 +71104,6 @@
     "enlace_original": "https://www.bleepingcomputer.com/news/security/arch-linux-disables-aur-package-adoption-to-stop-malware-flood/",
     "fuente": "Bleeping Computer",
     "dedup_key": "txt:arch linux disables aur package adoption to stop malware flood",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1803,
-    "fecha": "2026-07-31T19:17:39Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Opus 5 de Anthropic Mejora Resistencia",
-    "resumen": "El modelo Opus 5 de Anthropic ha demostrado una mayor resistencia a la inyección de comandos maliciosos (prompt injection) en comparación con versiones anteriores y otros modelos de lenguaje, como GPT 5.6, reduciendo la probabilidad de éxito de un ataque dentro de 15 intentos a solo el 2.0%. Esto sugiere un avance significativo en la seguridad de los modelos de lenguaje, aunque se reconoce que prevenir completamente la inyección de comandos sigue siendo un desafío.",
-    "url_imagen": "https://images.unsplash.com/photo-1782330298921-97bfd882ca90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1MjU0NTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/07/anthropics-opus-5-is-better-at-resisting-prompt-injection.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:anthropic s opus 5 is better at resisting prompt injection",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "llm-attacks.org",
-        "www-cdn.anthropic.com"
-      ],
-      "url": [
-        "https://llm-attacks.org/",
-        "https://www-cdn.anthropic.com/c5fbac3f0b1280a933ebd26d3cb8bb9f5bdeaf48/Claude%20Opus%205%20System%20Card.pdf#page=73"
-      ],
-      "sha1": [
-        "c5fbac3f0b1280a933ebd26d3cb8bb9f5bdeaf48"
-      ]
-    }
-  },
-  {
-    "id": 1802,
-    "fecha": "2026-07-31T19:17:34Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "CISA Actualiza Pautas SBOM",
-    "resumen": "La Agencia de Seguridad y Protección de Infraestructura de Ciberseguridad (CISA) ha emitido nuevas pautas para el Suministro de Información de Componentes de Software (SBOM), que incluyen una couple de docenas de cambios en los campos de SBOM para hacerlos más comprehensivos, aunque algunos argumentan que el marco carece de mejoras reales en la gestión de riesgos. Estos cambios pueden impactar la forma en que las organizaciones abordan la gestión de vulnerabilidades y el cumplimiento de la seguridad.",
-    "url_imagen": "https://images.unsplash.com/photo-1669054626218-f0b57b8ec632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1MjU0NTR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cybersecurity-operations/cisa-issues-fresh-sbom-guidance",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:cisa issues fresh sbom guidance did they get it right",
     "ttps": [],
     "iocs": {}
   }
