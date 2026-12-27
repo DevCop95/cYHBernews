@@ -1,5 +1,51 @@
 [
   {
+    "id": 4867,
+    "fecha": "2026-12-27T00:01:24Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Atacante usa firewall OPNsense de universidad indonesia para escanear 351 000 sitios WordPress",
+    "resumen": "Investigadores de Censys revelan que un actor malicioso reutilizó una infraestructura de firewall FreeBSD/OPNsense de una universidad indonesia como pivote para lanzar un escaneo masivo y explotación de vulnerabilidades en más de 351 000 instalaciones WordPress, ampliando su superficie de ataque.",
+    "url_imagen": "https://images.unsplash.com/photo-1594398985750-3b54ec074a0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzMjk2ODR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:attacker abuses university s firewall in wordpress campaign that scanned over 351 000 sites",
+    "ttps": [],
+    "iocs": {
+      "ipv4": [
+        "103.69.197.43",
+        "103.69.197.44"
+      ]
+    }
+  },
+  {
+    "id": 4866,
+    "fecha": "2026-12-27T00:01:22Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad de autorización incorrecta en Ash.Type.Struct (CVE-2026-154312) expone campos privados en recursos",
+    "resumen": "La falla en ash-project (versions 3.27.0-3.42.x) permite a un actor que ejecuta acciones genéricas leer campos marcados como privados mediante la función Ash.Type.Struct.load/4, eludiendo las políticas de campo. El vector de ataque es la manipulación de cargas que retornan registros estructurados, comprometiendo la confidencialidad de datos sensibles.",
+    "url_imagen": "https://images.unsplash.com/photo-1654498770512-c9045a3b6be0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzMjk2ODJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/538274",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-154312",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1212",
+        "name": "Exploitation for Credential Access"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-154312"
+      ]
+    }
+  },
+  {
     "id": 4865,
     "fecha": "2026-12-26T22:08:28Z",
     "categoria": "Ciberseguridad",
@@ -71077,51 +71123,6 @@
     "enlace_original": "https://www.darkreading.com/cyber-risk/morning-after-we-pull-root-of-trust-nobody-owns-it",
     "fuente": "Dark Reading",
     "dedup_key": "txt:the morning after we pull a root of trust nobody owns it",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1796,
-    "fecha": "2026-07-31T16:41:47Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Cajas Android TV comprometidas",
-    "resumen": "Se ha descubierto que algunas cajas Android TV baratas vienen con aplicaciones que modifican su identidad de hardware para imitar teléfonos de marcas como Samsung, Huawei, Xiaomi o Vivo, y luego hacen clic en anuncios en sitios web operados por los mismos actores, convirtiendo las conexiones de banda ancha de los propietarios en proxies. La operación, denominada Fuyao, ha sido atribuida a Zhejiang Fengwo IoT Technology Co., Ltd., una empresa china fundada en 2019.",
-    "url_imagen": "https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1MTYxMDd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/07/cheap-android-tv-boxes-pose-as-phones.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:cheap android tv boxes pose as phones and turn owners broadband into proxies",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1498",
-        "name": "Network Denial of Service"
-      },
-      {
-        "id": "T1090",
-        "name": "Proxy"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1795,
-    "fecha": "2026-07-31T16:41:42Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Amenazas AI y Malware Adaptativo",
-    "resumen": "Los atacantes están adaptando técnicas establecidas a plataformas de inteligencia artificial (AI) y tecnologías emergentes, lo que ha llevado a un aumento en habilidades maliciosas de AI y malware adaptable, incluyendo ataques de phishing y ransomware diseñados para evadir software de seguridad. El informe de amenazas de ESET destaca la creciente preocupación por la integración de AI en la ciberdelincuencia.",
-    "url_imagen": "https://images.unsplash.com/photo-1537202756582-8d9fc0953564?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1MTYxMDJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/eset-tracks-rise-in-malicious-ai-skills-and-adaptable-malware/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:eset tracks rise in malicious ai skills and adaptable malware",
     "ttps": [],
     "iocs": {}
   }
