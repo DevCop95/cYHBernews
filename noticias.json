@@ -1,5 +1,51 @@
 [
   {
+    "id": 4898,
+    "fecha": "2026-12-28T12:01:50Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-160691 permite a atacantes comprometer cuentas Geode vía tokens GitHub Actions",
+    "resumen": "La vulnerabilidad en Geode Server 0.39.2-0.61.1 valida indebidamente tokens de instalación de GitHub como prueba de identidad, permitiendo a un atacante que controle un workflow de Actions o disponga de un token filtrado obtener un token de autenticación Geode y tomar control de la cuenta del propietario del repositorio o de la organización.",
+    "url_imagen": "https://images.unsplash.com/photo-1532522750741-628fde798c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NTkzMTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-160691",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-160691",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1550.001",
+        "name": "Application Access Token"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-160691"
+      ]
+    }
+  },
+  {
+    "id": 4897,
+    "fecha": "2026-12-28T12:01:47Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "HaloPSA cierra su plataforma SaaS tras la divulgación de un exploit sin autenticación",
+    "resumen": "Un investigador reveló una cadena de vulnerabilidades que permite a actores no autenticados ejecutar código arbitrario en los servidores de HaloPSA, forzando al proveedor a desconectar la plataforma para mitigar el riesgo. El vector de ataque aprovecha una falta de validación de sesión en la API de gestión de tickets, exponiendo a MSPs y sus clientes a potenciales compromisos de datos.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064548016-0b5c13ca2c85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NTkzMDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:halo takes its entire hosted psa platform offline after a no login exploit for halopsa goes public",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4896,
     "fecha": "2026-12-28T11:58:00Z",
     "categoria": "IA",
@@ -70996,60 +71042,6 @@
     "iocs": {
       "cve": [
         "CVE-2026-15105"
-      ]
-    }
-  },
-  {
-    "id": 1829,
-    "fecha": "2026-08-01T15:57:39Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Malware de vigilancia vía Wi-Fi hotel",
-    "resumen": "Un ataque de phishing utiliza una actualización falsa de navegador a través de Wi-Fi de hotel comprometida para entregar el troyano de acceso remoto (RAT) CornFlake, que puede capturar imágenes de la cámara web, audio del micrófono y pulsaciones de teclas, según un informe de Microsoft. El ataque, conocido como CaptiveCrunch, se atribuye a Storm-2945, un subgrupo operativo de Midnight Blizzard.",
-    "url_imagen": "https://images.unsplash.com/photo-1633948760408-acbd63da255b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1OTk4NjB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/hijacked-hotel-wi-fi-pushes-fake.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:hijacked hotel wi fi pushes fake updates to deliver surveillance malware",
-    "ttps": [
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1125",
-        "name": "Video Capture"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1828,
-    "fecha": "2026-08-01T13:08:48Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-18536",
-    "resumen": "La versión de Data::Entropy anterior a 0.010 para Perl utiliza protocolo HTTP plano para leer fuentes de entropía remota, lo que permite a atacantes en el camino interceptar y manipular los bytes devueltos por rand_bits y rand_int. Esto puede ser explotado por atacantes en redes abiertas de WiFi, ISP comprometidos o proxies hostiles.",
-    "url_imagen": "https://images.unsplash.com/photo-1552260310-cc8c1f795c6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1ODk3Mjh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/232384",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-18536",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-18536"
       ]
     }
   }
