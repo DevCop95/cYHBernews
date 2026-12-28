@@ -1,5 +1,78 @@
 [
   {
+    "id": 4892,
+    "fecha": "2026-12-28T06:01:45Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-160700 en David-Crty Databasement 1.0.0-1.7.8 expone contraseñas Redis/Valkey en logs de backup",
+    "resumen": "La vulnerabilidad permite a usuarios autenticados con privilegios bajos extraer credenciales en texto claro de Redis/Valkey mediante la captura del flag -a del redis-cli registrado en los logs de trabajos de respaldo. El vector de ataque se basa en la exposición de comandos en archivos de registro, comprometiendo la confidencialidad de entornos de producción.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644807802-497b674c6ac2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0Mzc3MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/538750",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-160700",
+    "ttps": [
+      {
+        "id": "T1552.001",
+        "name": "Credentials In Files"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-160700"
+      ]
+    }
+  },
+  {
+    "id": 4891,
+    "fecha": "2026-12-28T06:01:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-138599 permite ejecución remota de código en Pexip Infinity Conferencing Node",
+    "resumen": "Vulnerabilidad de validación de entrada en versiones <41.2 y 42.0 de Pexip Infinity permite a un atacante remoto ejecutar código como usuario no privilegiado en el nodo de conferencia. El CVSS 9.8 indica riesgo crítico y requiere parcheo inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1689608170538-7cee8b22dac0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0Mzc3MDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-138599",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-138599",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-138599"
+      ]
+    }
+  },
+  {
+    "id": 4890,
+    "fecha": "2026-12-28T06:01:39Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Intruso accede a sandboxes Vibe de Mistral AI y expone código fuente y credenciales de clientes",
+    "resumen": "En noviembre, un atacante no identificado comprometió varios entornos temporales Vibe, donde el asistente de IA ejecuta código y tareas de oficina, accediendo a repositorios GitHub y archivos subidos por clientes, sin que la compañía haya mitigado aún la exposición. El incidente revela riesgos críticos de aislamiento y gestión de secretos en plataformas IA como servicio.",
+    "url_imagen": "https://images.unsplash.com/photo-1511376777868-611b54f68947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0Mzc3MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:intruder breached mistral ai s vibe sandboxes exposure of customer code and secrets unresolved",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4889,
     "fecha": "2026-12-28T03:01:55Z",
     "categoria": "Ciberseguridad",
@@ -70982,90 +71055,5 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 1823,
-    "fecha": "2026-08-01T10:37:52Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "Zuckerberg cuestiona IA benevolente",
-    "resumen": "Mark Zuckerberg expresa escepticismo sobre la posibilidad de crear una superinteligencia benevolente que esté alineada con todos, destacando el riesgo de centralización de la IA en manos de pocos grupos poderosos y defendiendo la IA abierta como alternativa. Esto plantea desafíos en términos de seguridad y alineación de la IA con los valores humanos, especialmente en un contexto donde empresas como OpenAI y Anthropic promueven enfoques más cerrados y controlados.",
-    "url_imagen": "https://images.unsplash.com/photo-1782338937804-e6b9e0c683f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1ODA2NzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/robotica-e-ia/mark-zuckerberg-literalmente-imposible-tener-unica-superinteligencia-benevolente-que-este-alineada-todos-a-vez",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:mark zuckerberg es literalmente imposible tener una única superinteligencia benevolente que esté alineada con todos a la vez",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "darioamodei.com",
-        "finance.yahoo.com",
-        "openai.com",
-        "platform.instagram.com",
-        "www.axios.com",
-        "www.ft.com",
-        "www.nytimes.com",
-        "www.wsj.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://darioamodei.com/post/the-urgency-of-interpretability",
-        "https://finance.yahoo.com/markets/stocks/articles/spill-meta-meta-145-billion-212807169.html",
-        "https://i.blogs.es/7e4bd8/magnific_has-cortado-la-pantalla-d_iajs5oj3uk/375_142.jpeg",
-        "https://i.blogs.es/847715/kimik3china/1024_682.jpeg",
-        "https://i.blogs.es/847715/kimik3china/500_333.jpeg",
-        "https://i.blogs.es/847715/kimik3china/840_560.jpeg",
-        "https://i.blogs.es/e12c0b/mark-zuckerberg/1024_2000.jpeg",
-        "https://openai.com/es-ES/index/advancing-independent-research-ai-alignment/",
-        "https://www.axios.com/2026/06/10/anthropic-ceo-government-block-dangerous-ai",
-        "https://www.ft.com/content/af4fa147-7fdd-42eb-8eb2-3f624a89a4e4?syn-25a6b1a6=1",
-        "https://www.nytimes.com/2026/07/28/technology/mark-zuckerberg-meta-ai.html",
-        "https://www.wsj.com/tech/ai/mark-zuckerberg-says-u-s-should-accelerate-ai-development-not-restrict-it-3bbe0868?mod=tech_lead_story"
-      ]
-    }
-  },
-  {
-    "id": 1821,
-    "fecha": "2026-08-01T10:37:41Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Ataque a Adform",
-    "resumen": "Atacantes modificaron un archivo JavaScript de Adform para reescribir direcciones de wallets de criptomonedas en el lado del navegador, afectando a sitios de clientes que utilizaban el script, con un vector de ataque basado en el reemplazo de direcciones de wallets de Bitcoin. El incidente fue detectado y mitigado el 27 de julio de 2026.",
-    "url_imagen": "https://images.unsplash.com/photo-1555209183-8facf96a4349?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1ODA2NjJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/hackers-poison-adform-script-to-swap.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:hackers poison adform script to swap crypto wallet addresses across customer sites",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1189",
-        "name": "Drive-by Compromise"
-      },
-      {
-        "id": "T1059",
-        "name": "Command and Scripting Interpreter"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1820,
-    "fecha": "2026-08-01T08:13:10Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad Linux CVE-2021-27364",
-    "resumen": "Se ha detectado una vulnerabilidad en el kernel de Linux (hasta la versión 5.11.3) con un CVSS Score de 7.1, considerada como alta, que permite a un usuario sin privilegios crear mensajes Netlink, afectando el archivo drivers/scsi/scsi_transport_iscsi.c. Esto podría ser utilizado como vector de ataque para explotar la vulnerabilidad y potencialmente comprometer la seguridad del sistema.",
-    "url_imagen": "https://images.unsplash.com/photo-1750108534790-213f65d792d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1NzE5OTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2021-27364",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2021-27364",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2021-27364"
-      ]
-    }
   }
 ]
