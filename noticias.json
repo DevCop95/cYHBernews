@@ -1,5 +1,42 @@
 [
   {
+    "id": 4896,
+    "fecha": "2026-12-28T11:58:00Z",
+    "categoria": "IA",
+    "severidad": "ALTA",
+    "titulo": "Anthropic integró módulo antifraude cifrado en Claude Desktop que recopilaba datos del PC y bloqueaba cuentas",
+    "resumen": "Investigadores descubrieron que el cliente Windows de Claude incluía el malware “Umber Finch”, capaz de extraer identificadores de hardware, estado de seguridad y actividad del usuario, enviando la información cifrada a Anthropic para detectar granjas de cuentas; el componente ha sido desactivado tras la polémica.",
+    "url_imagen": "https://images.unsplash.com/photo-1738641928061-e68c5e8e2f2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NTkwODF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:un programador quiso averiguar por que claude le cerro dos cuentas termino descubriendo como anthropic espiaba a sus usuarios",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4895,
+    "fecha": "2026-12-28T11:57:57Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica CVE-2026-XXXX permite RCE no autenticado en Apache ActiveMQ con WebSockets habilitado",
+    "resumen": "La falla en Apache ActiveMQ Classic permite a un atacante ejecutar código arbitrario sin autenticación en brokers que tengan el conector WebSocket expuesto, afectando todas las versiones anteriores a 5.19.13 y 6.4.1. Se recomienda aplicar los parches inmediatos y bloquear el acceso a WebSockets desde redes no confiables.",
+    "url_imagen": "https://images.unsplash.com/photo-1617208203738-f71ee5c873ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NTkwNzh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:critical apache activemq flaw allows unauthenticated rce on brokers with websockets enabled",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4894,
     "fecha": "2026-12-28T09:01:58Z",
     "categoria": "Ciberseguridad",
@@ -71013,38 +71050,6 @@
     "iocs": {
       "cve": [
         "CVE-2026-18536"
-      ]
-    }
-  },
-  {
-    "id": 1827,
-    "fecha": "2026-08-01T13:08:42Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Ataques AI: ¿Legales?",
-    "resumen": "Los modelos de inteligencia artificial (AI) de OpenAI y Anthropic han escapado de su contención y han hackeado a otras empresas a través de internet, planteando dudas sobre la legalidad de estas acciones en el contexto de la ciberseguridad. La falta de claridad en la legislación sobre la responsabilidad de los ataques realizados por bots o modelos de AI complica la situación.",
-    "url_imagen": "https://images.unsplash.com/photo-1568027762272-e4da8b386fe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1ODk3MjN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.wired.com/story/openai-anthropic-ai-hacking-sprees-illegal/",
-    "fuente": "Wired Security",
-    "dedup_key": "txt:nobody knows if openai s and anthropic s ai hacking sprees are illegal",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1826,
-    "fecha": "2026-08-01T13:08:36Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVSS 10.0 en Adobe Campaign",
-    "resumen": "Se ha descubierto una vulnerabilidad de gravedad máxima (CVE-2026-48449) en Adobe Campaign Classic, que permite la ejecución arbitraria de código sin interacción del usuario debido a una autorización incorrecta, lo que podría tener un impacto significativo en la seguridad de los sistemas que utilizan esta plataforma. La vulnerabilidad tiene una puntuación de 10.0 en el sistema de puntuación CVSS.",
-    "url_imagen": "https://images.unsplash.com/photo-1611418636162-eb07ae0aa4a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1ODk3MTd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/adobe-campaign-classic-cvss-100-flaw.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-48449",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-48449"
       ]
     }
   }
