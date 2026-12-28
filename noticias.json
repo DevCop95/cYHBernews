@@ -1,5 +1,75 @@
 [
   {
+    "id": 4906,
+    "fecha": "2026-12-28T18:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-145722 permite ejecución remota de comandos en Systancia CyberElements con privilegios de root",
+    "resumen": "Vulnerabilidad de inclusión de archivos locales (LFI) en el servidor de mediación de Systancia CyberElements Gate (hasta 8.9.1) y Cleanroom (hasta 4.6.1) permite a un atacante remoto ejecutar comandos como usuario “zope”; combinada con CVE-2026-145723 otorga acceso root. La falla, con CVSS 10.0, ya se ha explotado en producción.",
+    "url_imagen": "https://images.unsplash.com/photo-1719400471588-575b23e27bd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0ODA5MDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-145722",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-145722",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-145722",
+        "CVE-2026-145723"
+      ]
+    }
+  },
+  {
+    "id": 4905,
+    "fecha": "2026-12-28T18:01:44Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Ataques con RMM legitiman el despliegue de malware usando ScreenConnect y AnyDesk",
+    "resumen": "Amenazas persisten al abusar de herramientas de gestión remota (RMM) para instalar payloads sin detección, forzando a los equipos de SOC a crear detecciones específicas y reglas de correlación.",
+    "url_imagen": "https://images.unsplash.com/photo-1585816193150-a7538a4b2a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0ODA5MDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:abuse with rmms the needle in a haystack",
+    "ttps": [
+      {
+        "id": "T1021.004",
+        "name": "SSH"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4904,
+    "fecha": "2026-12-28T18:01:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Ataque de phishing envía alertas falsas a asistentes del Chaos Communication Congress en Hamburgo",
+    "resumen": "Se detectó una campaña de correos fraudulentos en alemán e inglés que simulaba avisos de seguridad para el 40C3, buscando capturar credenciales de los participantes mediante enlaces maliciosos. El vector principal es spear-phishing dirigido a la comunidad de investigadores y hackers.",
+    "url_imagen": "https://images.unsplash.com/photo-1772235231771-f17980e811e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0ODA5MDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+    "fuente": "The Record",
+    "dedup_key": "txt:cyberattack targets hamburg hacker conference sends fake security warnings to attendees",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing Link"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4903,
     "fecha": "2026-12-28T15:02:00Z",
     "categoria": "Ciberseguridad",
@@ -70937,89 +71007,5 @@
         "CVE-2026-12231"
       ]
     }
-  },
-  {
-    "id": 1838,
-    "fecha": "2026-08-02T08:14:15Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad DoS en http-proxy-middleware",
-    "resumen": "La versión del paquete http-proxy-middleware anterior a la 2.0.7, 3.0.0 y 3.0.3 es vulnerable a un ataque de denegación de servicio (DoS) debido a un error UnhandledPromiseRejection, permitiendo a un atacante bloquear el servidor Node.js mediante solicitudes específicas. El impacto es alto, con un CVSS Score de 7.5, y puede ser explotado mediante solicitudes maliciosas a rutas específicas.",
-    "url_imagen": "https://images.unsplash.com/photo-1511376777868-611b54f68947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU2NTg0NTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2024-21536",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2024-21536",
-    "ttps": [
-      {
-        "id": "T1498",
-        "name": "Network Denial of Service"
-      },
-      {
-        "id": "T1498.001",
-        "name": "Direct Network Flood"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1837,
-    "fecha": "2026-08-02T05:52:11Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en WatchGuard Mobile VPN",
-    "resumen": "Se ha identificado una vulnerabilidad de escalada de privilegios local (CVE-2024-4944) en el cliente WatchGuard Mobile VPN con SSL en Windows, permitiendo a un usuario local ejecutar comandos arbitrarios con privilegios elevados, con un CVSS Score de 7.8 (HIGH). Esto representa un riesgo significativo para la seguridad de los sistemas que utilizan este software.",
-    "url_imagen": "https://images.unsplash.com/photo-1664139542493-a0d84c83e184?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU2NDk5MzF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2024-4944",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2024-4944",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2024-4944"
-      ]
-    }
-  },
-  {
-    "id": 1836,
-    "fecha": "2026-08-02T05:52:04Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "AMOS Stealer Infección",
-    "resumen": "Se ha detectado una infección de malware tipo stealer conocido como Atomic MacOS (AMOS) que afecta a sistemas MacOS, permitiendo a los atacantes acceder a información confidencial. El vector de ataque puede incluir técnicas de phishing o explotación de vulnerabilidades para infectar los sistemas y robar datos sensibles.",
-    "url_imagen": "https://images.unsplash.com/photo-1733590626196-c0935181a07a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU2NDk5MjV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://isc.sans.edu/diary/rss/33208",
-    "fuente": "SANS ISC",
-    "dedup_key": "txt:atomic macos amos stealer infection sun aug 2nd",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1056",
-        "name": "Input Capture"
-      },
-      {
-        "id": "T1021",
-        "name": "Remote Services"
-      }
-    ],
-    "iocs": {}
   }
 ]
