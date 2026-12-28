@@ -1,5 +1,46 @@
 [
   {
+    "id": 4889,
+    "fecha": "2026-12-28T03:01:55Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Botnets IoT y agentes de IA impulsan el fraude online como principales amenazas de 2027",
+    "resumen": "Según Bitdefender, las botnets de dispositivos IoT se volverán más resilientes y se auto-reconstruirán rápidamente mediante agentes de IA, ampliando la superficie de ataque para campañas de phishing y ransomware. La combinación de automatización IA y control distribuido eleva el riesgo para todos los sectores críticos.",
+    "url_imagen": "https://images.unsplash.com/photo-1504139969750-3244f9258fce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0MjY5MTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/botnets-agentes-de-ia-y-fraude-online-las-grandes-amenazas-de-2027/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:botnets agentes de ia y fraude online las grandes amenazas de 2027",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4888,
+    "fecha": "2026-12-28T03:01:54Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-160651 permite bypass de autenticación en sshpiper 1.6.3 y versiones anteriores",
+    "resumen": "La vulnerabilidad en los plugins kubernetes y yaml de sshpiper (antes de 1.6.4) permite a atacantes no autenticados validar cualquier contraseña y obtener acceso a hosts o pods upstream, comprometiendo claves, secretos y la funcionalidad pod/exec. Con un CVSS 10.0, el riesgo es crítico para entornos Kubernetes que dependen de sshpiper para la gestión de accesos.",
+    "url_imagen": "https://images.unsplash.com/photo-1543148898-0a32d4cf6d1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0MjY5MTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-160651",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-160651"
+      ]
+    }
+  },
+  {
     "id": 4887,
     "fecha": "2026-12-28T01:24:55Z",
     "categoria": "Ciberseguridad",
@@ -71026,46 +71067,5 @@
         "CVE-2021-27364"
       ]
     }
-  },
-  {
-    "id": 1819,
-    "fecha": "2026-08-01T08:13:03Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Campañas de Phishing contra Proveedores de IA",
-    "resumen": "Se han detectado campañas de phishing que impersonan servicios de IA como ChatGPT, aprovechando el miedo a perder acceso a información o servicios para engañar a las víctimas. Estas campañas representan un vector de ataque significativo contra proveedores de soluciones de inteligencia artificial.",
-    "url_imagen": "https://images.unsplash.com/photo-1742522197047-0fbf649b17bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1NzE5ODN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://isc.sans.edu/diary/rss/33206",
-    "fuente": "SANS ISC",
-    "dedup_key": "txt:phishing campaigns targeting ai solutions providers sat aug 1st",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1818,
-    "fecha": "2026-08-01T08:12:57Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Ataque autónomo con DeepSeek AI",
-    "resumen": "Un actor de amenaza de habla china está utilizando el modelo de IA DeepSeek y el agente de código abierto Hermes para realizar ataques cibernéticos autónomos contra servidores expuestos con un mínimo de intervención humana, lo que aumenta el riesgo de brechas de datos y compromiso de sistemas. Los vectores de ataque incluyen la explotación de vulnerabilidades en servidores no actualizados o mal configurados.",
-    "url_imagen": "https://images.unsplash.com/photo-1675557010061-315772f6efef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1NzE5Nzd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/hacker-uses-deepseek-ai-to-autonomously-attack-vulnerable-servers/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:hacker uses deepseek ai to autonomously attack vulnerable servers",
-    "ttps": [],
-    "iocs": {}
   }
 ]
