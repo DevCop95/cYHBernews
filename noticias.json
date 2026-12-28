@@ -1,5 +1,115 @@
 [
   {
+    "id": 4903,
+    "fecha": "2026-12-28T15:02:00Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Brecha en Blackboard provoca caída masiva de plataformas de aprendizaje en cinco continentes",
+    "resumen": "Un atacante comprometió la infraestructura de Blackboard, provocando interrupciones en servicios críticos para instituciones educativas y el cloud gubernamental de EE. UU., lo que expone datos de usuarios y afecta la continuidad operativa global.",
+    "url_imagen": "https://images.unsplash.com/photo-1594398985750-3b54ec074a0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NzAxMjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/secharvester/25698",
+    "fuente": "TG: Security Harvester",
+    "dedup_key": "txt:blackboard breach triggers global learning platform outage",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4902,
+    "fecha": "2026-12-28T15:01:59Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-132554 permite elevación de privilegios en macOS Golden Gate 27.3 y Tahoe 26.7.4",
+    "resumen": "Se corrigió una vulnerabilidad de lógica que permitía a una aplicación escalar privilegios en macOS versiones Golden Gate 27.3 y Tahoe 26.7.4. El parche introduce verificaciones reforzadas para mitigar el riesgo de explotación.",
+    "url_imagen": "https://images.unsplash.com/photo-1633242817503-60e9390aee53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NzAxMTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/539122",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-132554",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-132554"
+      ]
+    }
+  },
+  {
+    "id": 4901,
+    "fecha": "2026-12-28T15:01:56Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Descubren backdoor en paquete anacron de Debian Linux que permite ejecución como root",
+    "resumen": "Un análisis de integridad reveló que versiones 2.3-46 a 2.3-53 de anacron incluyen código oculto que permite a un atacante ejecutar un payload de 4 KB con hash SHA-256 específico con privilegios de root. La vulnerabilidad estuvo presente durante un año antes de ser detectada, exponiendo a sistemas críticos que dependen de Debian.",
+    "url_imagen": "https://images.unsplash.com/photo-1567641091594-71640a68f847?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NzAxMTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+    "fuente": "Schneier on Security",
+    "dedup_key": "txt:backdoor in debian linux",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1053.003",
+        "name": "Cron"
+      }
+    ],
+    "iocs": {
+      "sha1": [
+        "2ae4c0027845700e4ac8a9031c1804a0b318c8eb"
+      ]
+    }
+  },
+  {
+    "id": 4900,
+    "fecha": "2026-12-28T15:01:55Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-160591 en Vim permite ejecución de comandos al abrir archivos manipulados",
+    "resumen": "La falla en versiones vulnerables de Vim permite que un archivo de texto especialmente creado ejecute comandos del sistema con los privilegios del usuario que lo abre, eludiendo las restricciones de modeline; el parche 9.2.1608 corrige la vulnerabilidad.",
+    "url_imagen": "https://images.unsplash.com/photo-1573166613605-3b4dfcbf1268?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NzAxMTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-160591",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-160591"
+      ]
+    }
+  },
+  {
+    "id": 4899,
+    "fecha": "2026-12-28T15:01:53Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Microsoft desactivará la autenticación básica SMTP en Exchange Online a partir de enero 2027",
+    "resumen": "Microsoft implementará el bloqueo por defecto de la autenticación básica en Exchange Online, forzando a los clientes a migrar a OAuth2 y mitigando ataques de credential stuffing y phishing dirigidos a SMTP. La medida afecta a todas las organizaciones que utilizan Exchange Online y requiere revisión de configuraciones y flujos de correo.",
+    "url_imagen": "https://images.unsplash.com/photo-1768839721176-2fa91fdce725?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NzAxMTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:microsoft to disable exchange online basic auth by default in january",
+    "ttps": [
+      {
+        "id": "T1110.004",
+        "name": "Credential Stuffing"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4898,
     "fecha": "2026-12-28T12:01:50Z",
     "categoria": "Ciberseguridad",
@@ -70911,138 +71021,5 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 1835,
-    "fecha": "2026-08-02T02:21:30Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en WooCommerce",
-    "resumen": "La vulnerabilidad CVE-2026-8457 en el plugin WooCommerce - Social Login para WordPress permite un bypass de autenticación debido a la falta de verificación de la firma JWT y la exposición de un nonce de seguridad, lo que permite a atacantes no autenticados iniciar sesión como cualquier usuario existente, incluidos administradores. El ataque se puede llevar a cabo mediante la creación de un token id_token falsificado que contenga la dirección de correo electrónico del usuario objetivo.",
-    "url_imagen": "https://images.unsplash.com/photo-1753545975907-dcb51efdd0d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU2MzcyOTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/232468",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-8457",
-    "ttps": [
-      {
-        "id": "T1110",
-        "name": "Brute Force"
-      },
-      {
-        "id": "T1027",
-        "name": "Obfuscated Files or Information"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-8457"
-      ]
-    }
-  },
-  {
-    "id": 1834,
-    "fecha": "2026-08-01T21:52:34Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2025-11393",
-    "resumen": "Se ha descubierto una vulnerabilidad en el componente runtimes-inventory-rhel8-operator, donde un proxy interno mal configurado permite a un usuario estándar dentro del clúster enviar comandos no autorizados a la plataforma de administración, potencialmente llevando a cambios no autorizados en la configuración o estado del clúster. El vector de ataque aprovecha la exposición de credenciales administrativas del clúster a través del proxy.",
-    "url_imagen": "https://images.unsplash.com/photo-1543148898-0a32d4cf6d1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU2MjExNTR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/232463",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2025-11393",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2025-11393"
-      ]
-    }
-  },
-  {
-    "id": 1833,
-    "fecha": "2026-08-01T21:52:28Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad crítica en NetScaler ADC",
-    "resumen": "Se ha identificado una vulnerabilidad crítica (CVE-2023-4966) con un puntaje CVSS de 9.4 en NetScaler ADC y NetScaler Gateway, que permite la divulgación de información confidencial cuando se configura como Gateway o servidor virtual AAA, afectando la seguridad de los servidores virtuales VPN, ICA Proxy, CVPN y RDP Proxy. Esta vulnerabilidad puede ser explotada para obtener acceso no autorizado a información sensible.",
-    "url_imagen": "https://images.unsplash.com/photo-1660644807924-85fec223ed5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU2MjExNDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2023-4966",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2023-4966",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2023-4966"
-      ]
-    }
-  },
-  {
-    "id": 1832,
-    "fecha": "2026-08-01T19:01:52Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware: Diversión en la complejidad",
-    "resumen": "Un desarrollador de malware comparte su perspectiva sobre la creación de software malicioso, destacando la complejidad y el tiempo invertido en crear códigos convolutos para realizar tareas simples, lo que sugiere una motivación en la ingeniería social y el desafío técnico. Esto puede indicar un vector de ataque psicológico y técnico en la creación de malware.",
-    "url_imagen": "https://images.unsplash.com/photo-1607971584791-aca00eb17fd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU2MTA5MTJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9248",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:i like writing malware because instead of making useful and productive software you spend an absurd amount of time",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1830,
-    "fecha": "2026-08-01T15:57:47Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-15105",
-    "resumen": "Se ha descubierto una vulnerabilidad en la versión 1.4.3 de davenardella snap7, que afecta la función TS7Worker::PerformFunctionRead y puede causar una escritura fuera de límites. El ataque requiere acceso a la red local y un exploit ya ha sido publicado, por lo que es posible que se utilice para explotar la vulnerabilidad.",
-    "url_imagen": "https://images.unsplash.com/photo-1549605659-32d82da3a059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1OTk4Njd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/232450",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-15105",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-15105"
-      ]
-    }
   }
 ]
