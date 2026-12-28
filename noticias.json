@@ -1,5 +1,59 @@
 [
   {
+    "id": 4894,
+    "fecha": "2026-12-28T09:01:58Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-160603 permite ejecución remota de comandos en Mercury MAX1500G con puntuación CVSS 10.0",
+    "resumen": "La vulnerabilidad de inyección de comandos del sistema operativo afecta al componente dms del firmware Mercury MAX1500G 1.0_1.0.3, permitiendo a un atacante remoto ejecutar código arbitrario sin autenticación. No se ha recibido respuesta del fabricante, lo que incrementa el riesgo de explotación activa.",
+    "url_imagen": "https://images.unsplash.com/photo-1612534526511-dd27833d6e50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NDg1MTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-160603",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-160603",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1210",
+        "name": "Exploitation of Remote Services"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-160603"
+      ]
+    }
+  },
+  {
+    "id": 4893,
+    "fecha": "2026-12-28T09:01:55Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vulnerabilidad crítica en Cacti permite crear cuentas admin sin autenticación en configuraciones Nginx vulnerables",
+    "resumen": "La falla afecta a Cacti 1.2.0-1.2.31 cuando Nginx delega peticiones a PHP-FPM sin validar la existencia del archivo, permitiendo a un atacante remoto crear una cuenta de administrador persistente sin necesidad de credenciales.",
+    "url_imagen": "https://images.unsplash.com/photo-1619168145709-66767177bbab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0NDg1MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:critical cacti flaw lets attackers create admin accounts without logging in on some nginx setups",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1136.001",
+        "name": "Local Account"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4892,
     "fecha": "2026-12-28T06:01:45Z",
     "categoria": "Ciberseguridad",
@@ -70993,67 +71047,5 @@
         "CVE-2026-48449"
       ]
     }
-  },
-  {
-    "id": 1825,
-    "fecha": "2026-08-01T10:38:02Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad SQL en CubeWP Framework",
-    "resumen": "La versión del plugin CubeWP Framework para WordPress hasta la 1.1.30 es vulnerable a inyección de SQL (SQL Injection) debido a la insuficiente sanitización de entradas en la función AJAX cubewp_remove_relation(), permitiendo a atacantes autenticados con acceso de suscriptor o superior realizar inyecciones de SQL. El vector de ataque se aprovecha de la falta de preparación de consultas SQL seguras con $wpdb->prepare() y la neutralización de la protección contra inyección de SQL proporcionada por wp_magic_quotes().",
-    "url_imagen": "https://images.unsplash.com/photo-1608452964553-9b4d97b2752f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1ODA2ODJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/232383",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-6453",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1824,
-    "fecha": "2026-08-01T10:37:57Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware \"FunkyStar\" en GitHub",
-    "resumen": "Se ha detectado un malware denominado \"FunkyStar\" en GitHub, que se disfraza como un proyecto legítimo pero contiene código malicioso en .NET, con referencias internas a \"ProcessAlpha\" y \"ProcessBeta\", y no ha eliminado los metadatos, lo que facilita su identificación. El malware se propaga a través de enlaces en plataformas de mensajería y redes sociales, y su descarga y ejecución pueden tener impactos significativos en la seguridad de los sistemas afectados.",
-    "url_imagen": "https://images.unsplash.com/photo-1666875758412-5957b60d7969?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU1ODA2Nzd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9247",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:get dm smelly is this goop malware i found it on x links github download look inside net goop",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204.001",
-        "name": "Malicious Link"
-      },
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {}
   }
 ]
