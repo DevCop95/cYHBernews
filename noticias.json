@@ -1,5 +1,43 @@
 [
   {
+    "id": 4908,
+    "fecha": "2026-12-28T21:01:49Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Universidad de Arizona pospone clases tras ciberataque que paralizó sistemas campus",
+    "resumen": "Un ataque de ransomware comprometió la infraestructura de TI, obligando al cierre de servidores críticos y la interrupción de servicios académicos; la respuesta incluye aislamiento de redes y restauración desde backups.",
+    "url_imagen": "https://images.unsplash.com/photo-1580863651132-bc3149992f01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0OTE3MDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/arizona-cyberattack-university-ai",
+    "fuente": "The Record",
+    "dedup_key": "txt:university of arizona delays classes after cyberattack",
+    "ttps": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4907,
+    "fecha": "2026-12-28T21:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "HaloPSA alerta a usuarios self-hosted de cerrar acceso tras explotación de zero-day crítica",
+    "resumen": "Se ha detectado que actores maliciosos están explotando una vulnerabilidad crítica en instalaciones no parcheadas de HaloPSA, afectando a proveedores de servicios IT; el código de explotación está disponible públicamente, por lo que se recomienda aislar los sistemas inmediatamente.",
+    "url_imagen": "https://images.unsplash.com/photo-1654588836225-f6953d1b697d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0OTE3MDd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:halopsa urges self hosted users to go offline amid zero day attacks",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4906,
     "fecha": "2026-12-28T18:01:46Z",
     "categoria": "Ciberseguridad",
@@ -70955,57 +70993,5 @@
     "dedup_key": "txt:google chrome may soon block new tab hijacker extensions by default",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1840,
-    "fecha": "2026-08-02T13:10:34Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en axios",
-    "resumen": "Se ha descubierto una vulnerabilidad de tipo incomplete depth-limit bypass en las versiones de axios 0.31.1 a 0.33.0 y 1.15.1 a 1.18.0, que puede provocar un denial of service en la ruta de solicitud afectada cuando se serializan objetos con claves de nivel superior que terminan en '{}'. Los atacantes pueden aprovecharse de esta vulnerabilidad para causar un error RangeError desde JSON.stringify.",
-    "url_imagen": "https://images.unsplash.com/photo-1624718666169-674e3779c524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU2NzYyMzV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/232514",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-67321",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1839,
-    "fecha": "2026-08-02T10:36:22Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad XSS en WordPress",
-    "resumen": "La vulnerabilidad CVE-2026-12231 afecta al plugin Exclusive Addons for Elementor de WordPress, permitiendo a atacantes autenticados con acceso de nivel Contribuidor o superior inyectar scripts web arbitrarios en páginas debido a la falta de saneamiento de entrada y escape de salida en el parámetro 'exad_infobox_image'. Esto puede ejecutar código malicioso cuando un usuario accede a una página infectada.",
-    "url_imagen": "https://images.unsplash.com/photo-1532522750741-628fde798c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU2NjY5ODN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/232502",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-12231",
-    "ttps": [
-      {
-        "id": "T1064",
-        "name": "Scripting"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1189",
-        "name": "Drive-by Compromise"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {
-      "ipv4": [
-        "2.7.9.8"
-      ],
-      "cve": [
-        "CVE-2026-12231"
-      ]
-    }
   }
 ]
