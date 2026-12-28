@@ -1,5 +1,73 @@
 [
   {
+    "id": 4912,
+    "fecha": "2026-12-28T22:47:19Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Amenaza desconocida roba clave maestra de LiteLLM y genera clave virtual con presupuesto de $1 M",
+    "resumen": "Investigadores de Broadcom revelan que un actor no identificado apuntó a infraestructuras de IA, comprometiendo credenciales y cuentas cloud para crear una clave virtual usando un presupuesto de un millón de dólares, lo que expone riesgos críticos en entornos de LLMs.",
+    "url_imagen": "https://images.unsplash.com/photo-1595928796398-1d0ac507eed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0OTgwMzl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:react2shell attacker steals litellm master key creates virtual key with 1 million budget",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1588.002",
+        "name": "Tool"
+      },
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4911,
+    "fecha": "2026-12-28T22:47:17Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-158189 permite escalada de privilegios y bypass de ACL en Kafka de Kubernetes",
+    "resumen": "La vulnerabilidad CVE-2026-158189 (CVSS 9.9) permite a un usuario con privilegios admin o edit crear objetos ManagedClusterMigration que generan cuentas de servicio y eventos Kafka para migrar clusters productivos sin autorización. Además, un usuario de proyecto con bajos privilegios puede evadir la autorización del transporte Kafka y forzar la reconciliación de ACL mediante referencias a nombres de hub válidos.",
+    "url_imagen": "https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0OTgwMzd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-158189",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-158189",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-158189"
+      ]
+    }
+  },
+  {
+    "id": 4910,
+    "fecha": "2026-12-28T22:47:13Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Blackboard confirma brecha de seguridad que provocó la caída global de su LMS",
+    "resumen": "La plataforma de gestión de aprendizaje sufrió una intrusión que obligó a desconectar el servicio, afectando a múltiples instituciones y exponiendo datos de usuarios. El incidente sugiere explotación de vulnerabilidades en la arquitectura de autenticación y requiere revisión de controles de acceso.",
+    "url_imagen": "https://images.unsplash.com/photo-1549605659-32d82da3a059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0OTgwMzR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:blackboard confirms security breach behind global lms outage",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4908,
     "fecha": "2026-12-28T21:01:49Z",
     "categoria": "Ciberseguridad",
@@ -70920,77 +70988,6 @@
     "enlace_original": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-teases-astra-its-next-major-ai-model-after-it-solves-10-long-standing-math-problems/",
     "fuente": "Bleeping Computer",
     "dedup_key": "txt:openai teases astra its next major ai model after it solves 10 long standing math problems",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1843,
-    "fecha": "2026-08-02T19:03:04Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Apache Traffic Server",
-    "resumen": "Se ha identificado una vulnerabilidad (CVE-2026-58184) en el plugin header_rewrite de Apache Traffic Server, que puede causar un crash o corrupción de memoria durante operaciones de cookies y coincidencia de condiciones CIDR, afectando versiones desde 8.0.0 hasta 10.1.3. Se recomienda actualizar a la versión 9.2.15 o 10.1.4 para solucionar el problema.",
-    "url_imagen": "https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU2OTczODV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-58184",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-58184",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-58184"
-      ]
-    }
-  },
-  {
-    "id": 1842,
-    "fecha": "2026-08-02T15:57:25Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad CVE-2026-0631 en TP-Link",
-    "resumen": "Se ha identificado una vulnerabilidad de inyección de comandos del sistema operativo (OS) en el firmware de TP-Link Archer BE230 v1.2, que permite a un atacante autenticado adyacente ejecutar código arbitrario y obtener control administrativo total del dispositivo, comprometiendo la integridad de la configuración, la seguridad de la red y la disponibilidad del servicio. La explotación exitosa de esta vulnerabilidad, con un CVSS Score de 8.0, podría tener graves consecuencias en la seguridad de la red.",
-    "url_imagen": "https://images.unsplash.com/photo-1590865948290-0b718c33d28e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU2ODYyNDV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-0631",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-0631",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      },
-      {
-        "id": "T1210",
-        "name": "Exploitation of Remote Services"
-      },
-      {
-        "id": "T1489",
-        "name": "Service Stop"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-0631"
-      ]
-    }
-  },
-  {
-    "id": 1841,
-    "fecha": "2026-08-02T15:57:18Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Chrome bloqueará extensiones maliciosas",
-    "resumen": "Google está desarrollando una nueva característica de seguridad en Chrome que bloqueará por defecto las extensiones instaladas por política que intenten secuestrar la página de nueva pestaña o cambiar el motor de búsqueda predeterminado, mitigando así ataques de phishing y malware. Esto impactará la seguridad de los usuarios al reducir la superficie de ataque de extensiones maliciosas.",
-    "url_imagen": "https://images.unsplash.com/photo-1595928796398-1d0ac507eed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU2ODYyMzl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/google/google-chrome-may-soon-block-new-tab-hijacker-extensions-by-default/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:google chrome may soon block new tab hijacker extensions by default",
     "ttps": [],
     "iocs": {}
   }
