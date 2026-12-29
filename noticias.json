@@ -1,5 +1,69 @@
 [
   {
+    "id": 4933,
+    "fecha": "2026-12-29T17:26:33Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-149378 permite inyección de JavaScript en validadores Perl JSON::Schema::Validate",
+    "resumen": "La vulnerabilidad en JSON::Schema::Validate < 0.9.3 permite que un atacante inserte claves con apóstrofe en la opción unique_keys, provocando ejecución de código JavaScript en el validador generado y afectando a usuarios que carguen el script en el navegador. El vector de ataque es la provisión de un esquema malicioso que la aplicación compile con compile_js, lo que convierte al servidor en un facilitador de cross-site scripting remoto.",
+    "url_imagen": "https://images.unsplash.com/photo-1689608170538-7cee8b22dac0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1NjUxOTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-149378",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-149378",
+    "ttps": [
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-149378"
+      ]
+    }
+  },
+  {
+    "id": 4932,
+    "fecha": "2026-12-29T17:26:29Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "INFO",
+    "titulo": "Estudiantes de Viena comprometen firmware de terminal Starlink y obtienen bounty de $100,000 de SpaceX",
+    "resumen": "Dos alumnos vulneraron el sistema operativo de un terminal Starlink de segunda mano, logrando control remoto del dispositivo y demostrando una cadena de ataque que incluye acceso físico y explotación de firmware no firmado. SpaceX recompensó la investigación con $100,000 bajo su programa de bug bounty.",
+    "url_imagen": "https://images.unsplash.com/photo-1612534526511-dd27833d6e50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1NjUxODl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/starlink-hack-vienna-students",
+    "fuente": "The Record",
+    "dedup_key": "txt:two vienna students hacked a starlink dish netting 100 000 spacex bounty",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4931,
+    "fecha": "2026-12-29T17:26:26Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Wyoming declara estado de emergencia tras oleada de ciberataques que paralizan sistemas gubernamentales",
+    "resumen": "El gobernador firmó la medida tras una serie de incidentes que comprometieron infraestructuras críticas del estado, incluyendo ataques de ransomware y phishing dirigidos a agencias locales. La respuesta incluye activación de equipos de respuesta a incidentes y coordinación con agencias federales.",
+    "url_imagen": "https://images.unsplash.com/photo-1585745074026-a798b375ac0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1NjUxODd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:wyoming declares state of emergency after flood of cyberattacks",
+    "ttps": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      },
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4930,
     "fecha": "2026-12-29T15:02:40Z",
     "categoria": "Ciberseguridad",
@@ -70842,82 +70906,6 @@
       {
         "id": "T1486",
         "name": "Data Encrypted for Impact"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1864,
-    "fecha": "2026-08-03T22:04:14Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Herramienta contra AI deepfakes",
-    "resumen": "Investigadores han desarrollado una herramienta para rastrear videos generados por IA hasta su fuente original, con el objetivo de promover la colaboración industrial en medidas de protección mejoradas contra el uso malicioso de la IA. Esto puede ayudar a mitigar ataques de phishing y desinformación que utilizan videos manipulados.",
-    "url_imagen": "https://images.unsplash.com/photo-1511376777868-611b54f68947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU3OTQ2NTR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyber-risk/new-tool-advances-ai-generated-video-detection",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:new tool traces ai videos back to their source",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1863,
-    "fecha": "2026-08-03T22:04:09Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "INC Ransomware: Amenaza Dominante",
-    "resumen": "La operación de ransomware INC ha surgido como una amenaza dominante al explotar las recientes vulnerabilidades en los dispositivos VPN SonicWall Secure Mobile Access (SMA) 1000, afectando a múltiples víctimas que han sido listadas en su sitio de filtración de datos. El vector de ataque se centra en la explotación de las vulnerabilidades en los dispositivos SMA 1000 para obtener acceso no autorizado.",
-    "url_imagen": "https://images.unsplash.com/photo-1562957103-b3a2f95fceaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU3OTQ2NTB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/inc-ransomware-emerges-as-dominant.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:inc ransomware emerges as dominant actor exploiting sonicwall sma 1000 flaws",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1862,
-    "fecha": "2026-08-03T22:04:04Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware en imágenes de caché",
-    "resumen": "Un nuevo servicio de carga maliciosa llamado DOUBLECUP utiliza ataques ClickFix para ocultar código malicioso en imágenes PNG almacenadas en la caché del navegador, entregando CountLoader y un nuevo troyano de acceso remoto llamado DeviceManager a dispositivos Windows y macOS. El vector de ataque aprovecha la caché del navegador para evadir la detección.",
-    "url_imagen": "https://images.unsplash.com/photo-1664139542493-a0d84c83e184?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU3OTQ2NDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/new-doublecup-clickfix-service-hides-malware-in-browser-cache-images/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:new doublecup clickfix service hides malware in browser cache images",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1497",
-        "name": "Virtualization/Sandbox Evasion"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
       }
     ],
     "iocs": {}
