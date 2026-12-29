@@ -1,5 +1,65 @@
 [
   {
+    "id": 4915,
+    "fecha": "2026-12-29T00:01:46Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-161320 en node-forge permite emisión no autorizada de certificados TLS",
+    "resumen": "La versión < 1.4.5 de la biblioteca JavaScript node-forge permite que pki.verifyCertificateChain() acepte certificados con OID de extensión duplicados, lo que un atacante puede explotar para insertar extensiones permisivas y crear certificados o CAs subordinados sin autorización. La falla se corrige en la versión 1.4.5.",
+    "url_imagen": "https://images.unsplash.com/photo-1753715613382-dc3e8456dbc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1MDI1MDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/540717",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-161320",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-161320"
+      ]
+    }
+  },
+  {
+    "id": 4914,
+    "fecha": "2026-12-29T00:01:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Ciberataque interrumpe el acceso a cientos de revistas científicas de Springer Nature",
+    "resumen": "Un incidente de denegación de servicio afecta la disponibilidad de la plataforma de Springer Nature, que aloja más del 13 % de la producción científica mundial, sin evidencia de compromiso de los datos de investigación.",
+    "url_imagen": "https://images.unsplash.com/photo-1753545975907-dcb51efdd0d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1MDI1MDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+    "fuente": "The Record",
+    "dedup_key": "txt:cyberattack disrupts access to hundreds of scientific journals",
+    "ttps": [
+      {
+        "id": "T1499",
+        "name": "Endpoint Denial of Service"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4913,
+    "fecha": "2026-12-29T00:01:41Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Análisis de la evolución del hacktivismo en EE.UU. y su impacto en la superficie de ataque",
+    "resumen": "Expertos describen tendencias, motivaciones y técnicas de grupos hacktivistas en EE.UU., resaltando vectores de phishing y DDoS dirigidos a infraestructuras críticas y la necesidad de reforzar detección de actividades de bajo perfil.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644807924-85fec223ed5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1MDI1MDF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:a tour of hacktivism in the united states",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1499.001",
+        "name": "OS Exhaustion Flood"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4912,
     "fecha": "2026-12-28T22:47:19Z",
     "categoria": "Ciberseguridad",
@@ -70926,69 +70986,6 @@
         "name": "Endpoint Denial of Service"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1846,
-    "fecha": "2026-08-03T06:16:58Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "ChatGPT genera scripts Python",
-    "resumen": "ChatGPT demuestra su capacidad para generar scripts Python para reverse engineering y solucionar problemas de Linux, ahorrando tiempo y esfuerzo en la búsqueda de soluciones en StackOverflow o la depuración de código, lo que lo convierte en una herramienta valiosa para profesionales de la ciberseguridad. La facilidad de uso y la falta de advertencias sobre posibles violaciones de seguridad o términos de servicio hacen que sea una herramienta atractiva para aquellos que no son expertos en programación.",
-    "url_imagen": "https://images.unsplash.com/photo-1763568258235-f40425a94af9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU3Mzc4MTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9254",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:chat i m unironically a big fan of ai now i don t vibe code or whatever but it s ability to generate me slop pytho",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1845,
-    "fecha": "2026-08-03T02:24:03Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en WooCommerce",
-    "resumen": "La vulnerabilidad CVE-2026-15414 (CVSS 8.8) en el plugin Subscriptions for WooCommerce de WordPress permite la escalada de privilegios a través de la función `save_meta_boxes()` que no valida adecuadamente los roles de usuario, permitiendo a atacantes autenticados con acceso de Contribuidor o superior escalar sus privilegios a Administrador. La explotación exitosa requiere que el plugin Subscriptions for WooCommerce Pro esté activo.",
-    "url_imagen": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU3MjM4NDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-15414",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-15414",
-    "ttps": [
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1134",
-        "name": "Access Token Manipulation"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-15414"
-      ]
-    }
-  },
-  {
-    "id": 1844,
-    "fecha": "2026-08-03T02:23:56Z",
-    "categoria": "IA",
-    "severidad": "BAJA",
-    "titulo": "Astra: Nuevo modelo AI de OpenAI",
-    "resumen": "OpenAI ha presentado Astra, un modelo de inteligencia artificial diseñado para abordar tareas complejas y de larga duración, después de que una versión interna del modelo resolvió 10 problemas matemáticos y de ciencias de la computación teórica de larga data. Astra promete avanzar en la capacidad de la IA para resolver problemas complejos en áreas como las matemáticas y la ciencia de la computación.",
-    "url_imagen": "https://images.unsplash.com/photo-1781444504263-231cc860f263?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU3MjM4MzZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-teases-astra-its-next-major-ai-model-after-it-solves-10-long-standing-math-problems/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:openai teases astra its next major ai model after it solves 10 long standing math problems",
-    "ttps": [],
     "iocs": {}
   }
 ]
