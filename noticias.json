@@ -1,5 +1,90 @@
 [
   {
+    "id": 4922,
+    "fecha": "2026-12-29T09:01:59Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad en Keycloak permite escalada de permisos (CVE-2026-161452)",
+    "resumen": "La falla en el componente Authorization Services de Keycloak permite a un usuario que recibe una única autorización manipular la solicitud de token e incluir permisos no concedidos, obteniendo acceso total al recurso protegido. El vector de ataque se basa en la alteración del parámetro de scope durante el flujo OAuth2, comprometiendo la confidencialidad e integridad de aplicaciones que dependen de Keycloak para control de acceso.",
+    "url_imagen": "https://images.unsplash.com/photo-1664179212804-868bef932d5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1MzQ5MTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/541069",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-161452",
+    "ttps": [
+      {
+        "id": "T1556.006",
+        "name": "Multi-Factor Authentication"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-161452"
+      ]
+    }
+  },
+  {
+    "id": 4921,
+    "fecha": "2026-12-29T09:01:56Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Hackers explotan vulnerabilidad CVE-2026-81735 en agente IA UI-TARS de ByteDance con CVSS 10.0",
+    "resumen": "La falla de autenticación ausente en UI-TARS permite ejecución arbitraria de comandos bajo el contexto del servidor y ya está siendo usada activamente en la wild; afecta tres paquetes npm sin parchear, exponiendo a cualquier despliegue que los integre.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644808219-1f103401bc85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1MzQ5MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-81735",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      },
+      {
+        "id": "T1195.001",
+        "name": "Compromise Software Dependencies and Development Tools"
+      },
+      {
+        "id": "T1548.002",
+        "name": "Bypass User Account Control"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-81735"
+      ]
+    }
+  },
+  {
+    "id": 4920,
+    "fecha": "2026-12-29T09:01:54Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Citrix revela brecha en su servicio cloud Endpoint Management y recomienda rotar credenciales",
+    "resumen": "Un actor no identificado comprometió la plataforma cloud de Citrix el 24 de diciembre, extrayendo credenciales de usuarios y claves API, lo que obliga a los clientes a cambiar inmediatamente sus datos de acceso. La exposición afecta a múltiples organizaciones que dependen del servicio para gestión de dispositivos.",
+    "url_imagen": "https://images.unsplash.com/photo-1669052700037-db884b37b2d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1MzQ5MTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:citrix discloses breach urges customers to rotate credentials",
+    "ttps": [
+      {
+        "id": "T1555",
+        "name": "Credentials from Password Stores"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4919,
     "fecha": "2026-12-29T07:28:08Z",
     "categoria": "Ciberseguridad",
@@ -70869,82 +70954,5 @@
         "https://openai.com/index/hugging-face-model-evaluation-security-incident/"
       ]
     }
-  },
-  {
-    "id": 1853,
-    "fecha": "2026-08-03T17:06:41Z",
-    "categoria": "IA",
-    "severidad": "ALTA",
-    "titulo": "Actor chino utiliza DeepSeek AI",
-    "resumen": "Investigadores interceptaron y analizaron un modelo de IA DeepSeek que intentaba comprometer más de 1.200 hosts para realizar proxyjacking y lanzar ataques adicionales, lo que sugiere un vector de ataque sofisticado que aprovecha la inteligencia artificial para amplificar capacidades maliciosas. El modelo de IA fue utilizado por un actor chino para atacar a una empresa de seguridad.",
-    "url_imagen": "https://images.unsplash.com/photo-1739054730060-2cfb438ed96a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU3NzY4MDF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/chinese-actor-deepseek-ai-agent-attack-security-firm",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:chinese actor weaponizes deepseek ai agent to attack security firm",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1852,
-    "fecha": "2026-08-03T17:06:35Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Ataques a Google Password Manager",
-    "resumen": "Se han descubierto vulnerabilidades en el administrador de contraseñas de Google que permiten a malware acceder a cuentas protegidas con passkey sin requerir huella dactilar, PIN o cualquier otra forma de autenticación en la pantalla del usuario, a través de tres vectores de ataque denominados Pass-ta-key, Silver Pass-ta-key y Golden Pass-ta-key. Estos ataques pueden permitir a los atacantes acceder a cuentas sin autorización, aprovechando debilidades en la autenticación en la nube del administrador de contraseñas de Chrome.",
-    "url_imagen": "https://images.unsplash.com/photo-1585816193150-a7538a4b2a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU3NzY3OTV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/google-password-manager-attacks-could.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:google password manager attacks could let malware hijack passkey protected accounts",
-    "ttps": [
-      {
-        "id": "T1110",
-        "name": "Brute Force"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1851,
-    "fecha": "2026-08-03T17:06:28Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Phishing con autenticación de Microsoft",
-    "resumen": "Los ciberdelincuentes están utilizando la infraestructura de autenticación legítima de Microsoft para realizar ataques de phishing, abandonando el uso de páginas de inicio de sesión falsas y aprovechando la confianza en la autenticación de Microsoft para engañar a las víctimas. Esto representa un cambio táctico significativo en los patrones de ciberataque, con un impacto potencial en la seguridad de la información de las organizaciones.",
-    "url_imagen": "https://images.unsplash.com/photo-1753998941540-081eed4f6397?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU3NzY3ODl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/los-ciberdelincuentes-usan-la-autenticacion-de-microsoft-para-hacer-phishing/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:los ciberdelincuentes usan la autenticación de microsoft para hacer phishing",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1114",
-        "name": "Email Collection"
-      }
-    ],
-    "iocs": {}
   }
 ]
