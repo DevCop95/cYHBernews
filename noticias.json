@@ -1,5 +1,125 @@
 [
   {
+    "id": 4946,
+    "fecha": "2026-12-30T09:01:43Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CISA alerta sobre ataques activos que explotan vulnerabilidades en SonicWall SMA 1000, Movable Type y Rocket",
+    "resumen": "La agencia estadounidense CISA incorpora tres fallas críticas al catálogo KEV, confirmando explotación en curso contra dispositivos de acceso móvil de SonicWall, la plataforma de blogs Movable Type y el emulador de terminal de Rocket Software, lo que obliga a aplicar parches inmediatos.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064548016-0b5c13ca2c85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2MjEzMDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/secharvester/25763",
+    "fuente": "TG: Security Harvester",
+    "dedup_key": "txt:cisa warns of active attacks exploiting sonicwall movable type and rocket software flaws",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4945,
+    "fecha": "2026-12-30T09:01:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "CVE-2026-162047 permite lectura fuera de límites remota en 3cky mbusd 0.5.3",
+    "resumen": "La vulnerabilidad en la función conn_loop del parser TTY de 3cky mbusd (≤ 0.5.3) permite un out-of-bounds read ejecutable de forma remota; el exploit ya está disponible públicamente. Se recomienda actualizar a la versión 0.5.4 que incorpora el parche 76109477ae6e9e975d82a799a6138b15f004af50.",
+    "url_imagen": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2MjEzMDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/543670",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-162047",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "sha1": [
+        "76109477ae6e9e975d82a799a6138b15f004af50"
+      ],
+      "cve": [
+        "CVE-2026-162047"
+      ]
+    }
+  },
+  {
+    "id": 4944,
+    "fecha": "2026-12-30T09:01:38Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Miles de iPhones infectados por malware P7 que oculta C2 en logos de marcas",
+    "resumen": "La campaña activa P7 ha comprometido dispositivos iOS en más de 90 países, usando imágenes de logotipos robados para esconder direcciones de comando y control y robar credenciales, wallets de criptomonedas y mensajes de WeChat. El vector de infección se basa en la distribución de aplicaciones maliciosas que cargan los recursos gráficos modificados, lo que dificulta la detección por firmas tradicionales.",
+    "url_imagen": "https://images.unsplash.com/photo-1608742213509-815b97c30b36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2MjEyOTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:thousands of iphones infected with malware that reads c2 addresses hidden in brand logos",
+    "ttps": [
+      {
+        "id": "T1027.003",
+        "name": "Steganography"
+      },
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      },
+      {
+        "id": "T1114.001",
+        "name": "Local Email Collection"
+      },
+      {
+        "id": "T1496",
+        "name": "Resource Hijacking"
+      },
+      {
+        "id": "T1129",
+        "name": "Shared Modules"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4943,
+    "fecha": "2026-12-30T09:01:35Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "7 vulnerabilidades críticas en PaperCut NG/MF permiten ejecución remota y escalado de privilegios, CVE-2026-160619 incluido",
+    "resumen": "Se reportan siete fallos en PaperCut NG y MF (rango 24.x-26.x) que pueden ser explotados para ejecutar código en el servidor, obtener privilegios de administrador y manipular trabajos de impresión; ataques confirmados combinaron hasta cuatro vulnerabilidades. Se recomienda bloquear el acceso desde Internet y aplicar las versiones 26.0.8 o 25.0.15 según la rama.",
+    "url_imagen": "https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2MjEyOTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-papercut",
+    "fuente": "INCIBE-CERT",
+    "dedup_key": "cve:cve-2026-160619,cve-2026-160620",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-160619"
+      ]
+    }
+  },
+  {
+    "id": 4942,
+    "fecha": "2026-12-30T09:01:34Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "IA y ciberdefensa impulsan infraestructuras críticas con control agente y mantenimiento predictivo",
+    "resumen": "Zelenza y Cotelsa describen cinco áreas donde la IA agente, la seguridad ciberfísica y el C-UAS refuerzan centros de control, aeropuertos y continuidad operativa, alineándose con NIS2 y el ENS. La combinación de IA y ingeniería física permite detección temprana de fallos y mitigación automática de amenazas.",
+    "url_imagen": "https://images.unsplash.com/photo-1770171323762-7b9a517a7094?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2MjEyOTR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/5-ambitos-clave-en-los-que-la-ia-crea-infraestructuras-inteligentes-seguras-y-ciber-resilientes/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:5 ambitos clave en los que la ia crea infraestructuras inteligentes seguras y ciber resilientes",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4941,
     "fecha": "2026-12-30T06:54:41Z",
     "categoria": "IA",
@@ -70747,122 +70867,5 @@
     "dedup_key": "txt:web scraping qué es cómo funciona y cuándo es legal",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1877,
-    "fecha": "2026-08-04T11:20:30Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Chats de Claude expuestos en Google",
-    "resumen": "Debido a una configuración de privacidad, algunos chats de Claude, incluyendo información personal y claves de criptomonedas, son accesibles públicamente a través de Google, lo que supone un riesgo para la privacidad de los usuarios. La empresa Anthropic atribuye el problema a la configuración de los usuarios, quienes pueden compartir enlaces de conversaciones públicamente.",
-    "url_imagen": "https://images.unsplash.com/photo-1782338937633-890b1429bc4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4NDI0MzB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/08/some-claude-chats-are-searchable-on-google.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:some claude chats are searchable on google",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "futurism.com",
-        "support.claude.com",
-        "www.404media.co"
-      ],
-      "url": [
-        "https://archive.ph/sl7rU",
-        "https://futurism.com/artificial-intelligence/claude-chats-publicly-accessible",
-        "https://support.claude.com/en/articles/10593882-share-and-unshare-chats",
-        "https://www.404media.co/tons-of-peoples-claude-chats-and-creations-are-exposed-on-google/"
-      ]
-    }
-  },
-  {
-    "id": 1876,
-    "fecha": "2026-08-04T08:29:41Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Google Chrome",
-    "resumen": "Se ha identificado una vulnerabilidad de desbordamiento del búfer de la pila en WebRTC en versiones de Google Chrome anteriores a 103.0.5060.114, con un CVSS Score de 8.8, permitiendo a un atacante remoto potencialmente explotar la corrupción de la pila a través de una página HTML diseñada. Esto afecta productos como Google Chrome, paquetes de Fedora y WebKitGTK.",
-    "url_imagen": "https://images.unsplash.com/photo-1611418636162-eb07ae0aa4a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4MzIxODJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2022-2294",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2022-2294",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1875,
-    "fecha": "2026-08-04T08:29:37Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "IA detecta vulnerabilidades masivamente",
-    "resumen": "La IA ha mejorado significativamente la detección de vulnerabilidades en el software, lo que ha llevado a un aumento en el número de vulnerabilidades corregidas en proyectos como Microsoft, Oracle, Chrome y Firefox, pero esto ha generado un nuevo desafío: la capacidad de los humanos para comprobar, corregir, priorizar e instalar parches no puede seguir el ritmo de la detección automatizada. Los vectores de ataque incluyen la explotación de vulnerabilidades \"zero day\" y la sobrecarga de los equipos de seguridad con un gran número de vulnerabilidades potenciales.",
-    "url_imagen": "https://images.unsplash.com/photo-1719255417989-b6858e87359e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4MzIxNzd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/robotica-e-ia/ia-ha-resuelto-uno-grandes-problemas-ciberseguridad-encontrar-fallos-ahora-tenemos-otro-mucho-mayor",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:la ia ha resuelto uno de los grandes problemas de la ciberseguridad encontrar fallos ahora tenemos otro mucho mayor",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "blog.mozilla.org",
-        "platform.instagram.com",
-        "techcrunch.com",
-        "unsplash.com",
-        "www.theregister.com",
-        "www.wired.com",
-        "www.xataka.com"
-      ],
-      "url": [
-        "https://blog.google/security/chrome-stronger-with-every-update/",
-        "https://blog.mozilla.org/en/firefox/privacy-security/ai-security-zero-day-vulnerabilities/",
-        "https://i.blogs.es/367f37/software-parches-ia/1024_2000.jpeg",
-        "https://i.blogs.es/cab1c7/anthropic-openai/375_142.jpeg",
-        "https://i.blogs.es/f776b7/1024_2000/375_142.jpg",
-        "https://techcrunch.com/2026/07/30/google-says-it-fixed-more-chrome-bugs-in-june-than-over-the-past-two-years-thanks-to-ai/",
-        "https://unsplash.com/es/fotos/pantalla-del-portatil-mostrando-codigo-colorido-8qEB0fTe9Vw",
-        "https://www.theregister.com/security/2026/07/14/patchpocalypse-now-microsoft-tops-last-months-record-with-622-patch-tuesday-cves/5271434",
-        "https://www.theregister.com/security/2026/07/23/oracle-drops-1449-security-patches-like-its-the-new-normal/5277114"
-      ]
-    }
-  },
-  {
-    "id": 1874,
-    "fecha": "2026-08-04T08:29:31Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Aumento 1,500% en Phishing",
-    "resumen": "Se ha observado un aumento significativo del 1,500% en ataques de phishing mediante códigos de dispositivo en 2026, mientras que el vishing ha duplicado su frecuencia, permitiendo a los atacantes evadir controles de seguridad establecidos y minimizar las evidencias que dejan atrás. Esto sugiere una evolución en las técnicas de ingeniería social que explotan vulnerabilidades humanas más que tecnológicas.",
-    "url_imagen": "https://images.unsplash.com/photo-1645701180165-0e94c666d643?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4MzIxNzF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cybersecurity-analytics/device-code-phishing-vishing-doubles",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:device code phishing up 1 500 in 2026 vishing doubles",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1598",
-        "name": "Phishing for Information"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1873,
-    "fecha": "2026-08-04T08:29:25Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad N-able N-central",
-    "resumen": "La Agencia de Seguridad Cibernética y Infraestructura de EE. UU. (CISA) agregó una vulnerabilidad de gravedad alta en N-able N-central a su catálogo de Vulnerabilidades Conocidas Explotadas (KEV) después de informes de explotación activa, afectando a clientes debido a un caso de parcheado incompleto para CVE-2026-18556. La vulnerabilidad, rastreada como CVE-2026-18577, tiene un puntaje CVSS de 8.2 y permite la explotación en el wild.",
-    "url_imagen": "https://images.unsplash.com/photo-1598281944140-e3673d72513c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4MzIxNjZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-18556,cve-2026-18577",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-18556",
-        "CVE-2026-18577"
-      ]
-    }
   }
 ]
