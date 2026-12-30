@@ -1,5 +1,46 @@
 [
   {
+    "id": 4941,
+    "fecha": "2026-12-30T06:54:41Z",
+    "categoria": "IA",
+    "severidad": "MEDIA",
+    "titulo": "Anthropic elimina el recolector de huellas digitales de Claude Desktop tras pruebas en menos del 10 % de usuarios",
+    "resumen": "La empresa confirmó la retirada del mecanismo de device-fingerprinting en Claude Desktop y la eliminación de los datos recopilados, mitigando riesgos de exposición de información de usuarios durante la fase experimental.",
+    "url_imagen": "https://images.unsplash.com/photo-1792883606540-94f17f336952?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2MTM2ODF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:hidden claude code data collector used on less than 10 of users",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4940,
+    "fecha": "2026-12-30T06:54:40Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad remota CVE-2026-162038 en JaguarJack catch-admin permite bypass de autorización",
+    "resumen": "La falla en la función get del módulo Common Options API permite manipular el parámetro table y evadir controles de acceso sin autenticación, explotable de forma remota y ya con exploit público. Afecta a todas las instalaciones de JaguarJack catch-admin ≤ 5.4.1.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064643392-8dd713152ae9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2MTM2ODB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/543629",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-162038",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-162038"
+      ]
+    }
+  },
+  {
     "id": 4939,
     "fecha": "2026-12-30T06:02:16Z",
     "categoria": "Ciberseguridad",
@@ -70823,75 +70864,5 @@
         "CVE-2026-18577"
       ]
     }
-  },
-  {
-    "id": 1872,
-    "fecha": "2026-08-04T05:43:26Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad en Router Zyxel",
-    "resumen": "Se ha descubierto una vulnerabilidad de inyección de comandos (CVE-2017-6884) con un CVSS Score de 8.8 en el router Zyxel EMG2926, que permite a un atacante ejecutar comandos arbitrarios en el dispositivo a través de la función nslookup en las herramientas de diagnóstico. La explotación puede ocurrir a través de varios vectores, incluyendo el parámetro ping_ip en el URI expert/maintenance/diagnostic/nslookup.",
-    "url_imagen": "https://images.unsplash.com/photo-1542255034-288a8a58a2a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4MjIyMDd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2017-6884",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2017-6884",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1059",
-        "name": "Command and Scripting Interpreter"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2017-6884"
-      ]
-    }
-  },
-  {
-    "id": 1871,
-    "fecha": "2026-08-04T05:43:18Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Amenaza china contra iOS",
-    "resumen": "Un actor de amenaza chino ha sido identificado utilizando el kit de explotación DarkSword filtrado para desplegar el malware GHOSTBLADE en dispositivos iOS, aprovechando más de 100 propiedades web, principalmente páginas de inicio de sesión falsas de Amazon Web Services (AWS). El ataque aprovecha la gestión de superficie de ataque para comprometer los dispositivos.",
-    "url_imagen": "https://images.unsplash.com/photo-1591910957363-44bd276747cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4MjIxOTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/chinese-threat-actor-uses-leaked.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:chinese threat actor uses leaked darksword kit to deploy ghostblade on ios",
-    "ttps": [
-      {
-        "id": "T1189",
-        "name": "Drive-by Compromise"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      }
-    ],
-    "iocs": {}
   }
 ]
