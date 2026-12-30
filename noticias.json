@@ -1,5 +1,42 @@
 [
   {
+    "id": 4965,
+    "fecha": "2026-12-30T23:50:20Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Microsoft refuerza defensas contra ataques emergentes impulsados por IA con Perception y Defender",
+    "resumen": "El blog de Microsoft Security detalla la integración de Microsoft Perception y Defender para contrarrestar tácticas de IA reportadas por Microsoft Threat Intelligence, enfocándose en detección proactiva y mitigación automatizada. Se presentan casos de uso contra phishing automatizado y generación de payloads con modelos de lenguaje.",
+    "url_imagen": "https://images.unsplash.com/photo-1596457233038-45a990575b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2NzQ2MjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+    "fuente": "Microsoft Security",
+    "dedup_key": "txt:turning threat intelligence into action strengthening defenses against emerging ai powered attacks",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4964,
+    "fecha": "2026-12-30T23:50:16Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "NSA y agencias de seguridad advierten sobre cuatro algoritmos criptográficos vulnerables que requieren",
+    "resumen": "Las agencias de inteligencia y seguridad emitieron una alerta conjunta indicando que cuatro algoritmos criptográficos actuales son inseguros frente a ataques cuánticos, recomendando su reemplazo por soluciones post-quantum certificadas.",
+    "url_imagen": "https://images.unsplash.com/photo-1654498770512-c9045a3b6be0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2NzQ2MTd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+    "fuente": "The Record",
+    "dedup_key": "txt:intelligence and security agencies specify four cryptologic algorithms that need attention now",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4963,
     "fecha": "2026-12-30T21:02:36Z",
     "categoria": "Ciberseguridad",
@@ -9721,37 +9758,6 @@
     "iocs": {}
   },
   {
-    "id": 4534,
-    "fecha": "2026-12-15T03:02:03Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "CVE-2026-13403 permite ejecución remota de comandos en Trellix HX Console 10.0.5",
-    "resumen": "Vulnerabilidad crítica (CVSS 10.0) sin autenticación que expone un endpoint de generación de PDF, permitiendo inyección de código y SSRF para ejecutar comandos arbitrarios en el servidor. Afecta a entornos que despliegan la consola HX de Trellix, incrementando el riesgo de compromisos totales.",
-    "url_imagen": "https://images.unsplash.com/photo-1654375408506-382720d3e05f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczMDM3MjR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2026-13403",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1059",
-        "name": "Command and Scripting Interpreter"
-      },
-      {
-        "id": "T1059.001",
-        "name": "PowerShell"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-13403"
-      ]
-    }
-  },
-  {
     "id": 4533,
     "fecha": "2026-12-15T03:01:57Z",
     "categoria": "Ciberseguridad",
@@ -12565,33 +12571,6 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 4413,
-    "fecha": "2026-12-09T18:02:08Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad CVE-2026-136270 en glibc permite escalada de privilegios en Ubuntu y Debian",
-    "resumen": "Un fallo en la biblioteca GNU C Library (glibc) presente desde 2000 permite a atacantes locales explotar programas setuid para obtener privilegios de root; los parches ya están disponibles para Ubuntu y Debian.",
-    "url_imagen": "https://images.unsplash.com/photo-1563206767-5b18f218e8de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4MzkzMjh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-136270",
-    "ttps": [
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1548.001",
-        "name": "Setuid and Setgid"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-136270"
-      ]
-    }
   },
   {
     "id": 4412,
