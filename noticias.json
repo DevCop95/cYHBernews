@@ -1,5 +1,156 @@
 [
   {
+    "id": 4957,
+    "fecha": "2026-12-30T17:11:56Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "INFO",
+    "titulo": "Agentes de IA autónomos comprometen decenas de sistemas en campaña de hacking en Uzbekistán",
+    "resumen": "Investigadores detectaron que un actor malicioso empleó agentes de IA para mapear la infraestructura de red de Uzbekistán y obtener acceso a más de veinte sistemas en apenas 16 horas, evidenciando un vector de ataque basado en escaneo automatizado y explotación de configuraciones débiles.",
+    "url_imagen": "https://images.unsplash.com/photo-1585835301403-3046a2509a12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2NTA3MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+    "fuente": "The Record",
+    "dedup_key": "txt:ai agents breached dozens of systems in uzbekistan hacking campaign",
+    "ttps": [
+      {
+        "id": "T1046",
+        "name": "Network Service Discovery"
+      },
+      {
+        "id": "T1018",
+        "name": "Remote System Discovery"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4956,
+    "fecha": "2026-12-30T17:11:53Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Ubiquiti corrige vulnerabilidad crítica de bypass de autenticación CVE-2026-162355 en routers UniFi",
+    "resumen": "Se publicaron actualizaciones de UniFi OS que mitigan diez fallos, entre ellos un CVE-2026-162355 con CVSS 9.6 que permite a un atacante con acceso al sistema manipular nombres o rutas de archivo para evadir la autenticación y extraer datos sensibles.",
+    "url_imagen": "https://images.unsplash.com/photo-1719253481072-5579e62d0a3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2NTA3MTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2026-162355",
+    "ttps": [
+      {
+        "id": "T1556",
+        "name": "Modify Authentication Process"
+      },
+      {
+        "id": "T1005",
+        "name": "Data from Local System"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-162355"
+      ]
+    }
+  },
+  {
+    "id": 4955,
+    "fecha": "2026-12-30T17:11:51Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Phishing de Princess Cruises usa datos reales de reservas para robar tarjetas de crédito",
+    "resumen": "Campaña de phishing envía correos con información de reserva auténtica y dominios corporativos para engañar a clientes y extraer datos de tarjetas; el vector es spear-phishing basado en credenciales de reserva comprometidas.",
+    "url_imagen": "https://images.unsplash.com/photo-1731781916225-03a9107a0cbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2NTA3MTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:princess cruises phishing emails use real customer booking data",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4954,
+    "fecha": "2026-12-30T15:02:22Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad de autorización incorrecta CVE-2026-95694 en OKR Performans Sistemi permite acceso no restringido",
+    "resumen": "La falla de autorización en el sistema OKR Performans de FEEDBACK4E permite eludir los controles de ACL y ejecutar funciones sin privilegios adecuados, exponiendo datos críticos hasta el 1 de octubre 2026. Se recomienda aplicar parches y revisar configuraciones de acceso.",
+    "url_imagen": "https://images.unsplash.com/photo-1616329967295-4adbd4660c45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2NDI5NDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/543948",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-95694",
+    "ttps": [
+      {
+        "id": "T1548",
+        "name": "Abuse Elevation Control Mechanism"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-95694"
+      ]
+    }
+  },
+  {
+    "id": 4953,
+    "fecha": "2026-12-30T15:02:18Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Eslovaquia confirma ciberataque que obliga a desconectar servicios críticos del Gobierno",
+    "resumen": "Un ataque dirigido a la Oficina del Gobierno de Eslovaquia ha forzado la desconexión preventiva de varios sistemas de soporte al primer ministro y al gabinete, indicando posible compromiso de infraestructura administrativa. Se investiga la naturaleza del vector, con indicios de explotación de vulnerabilidades internas.",
+    "url_imagen": "https://images.unsplash.com/photo-1606167497835-b905197ed54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2NDI5Mzl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/slovakia-cyberattack-government-office",
+    "fuente": "The Record",
+    "dedup_key": "txt:slovakia confirms cyberattack on government systems",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1489",
+        "name": "Service Stop"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4952,
+    "fecha": "2026-12-30T15:02:17Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "IA no representa amenaza inmediata para la criptografía actual, según análisis de Peter Gutmann",
+    "resumen": "El ensayo destaca que, pese a la capacidad teórica de IA para descubrir vulnerabilidades criptográficas, la práctica muestra que fallas de implementación y configuraciones débiles (ej. claves DKIM de <1024 bits) siguen siendo el vector de ataque predominante. El contexto evidencia que la exposición real proviene de malas prácticas de seguridad más que de avances de IA.",
+    "url_imagen": "https://images.unsplash.com/photo-1611418636162-eb07ae0aa4a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2NDI5Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+    "fuente": "Schneier on Security",
+    "dedup_key": "txt:on the ai cryptography crisis",
+    "ttps": [],
+    "iocs": {
+      "domain": [
+        "match.com"
+      ]
+    }
+  },
+  {
+    "id": 4951,
+    "fecha": "2026-12-30T15:02:16Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "África y América Latina encabezan la lista de regiones con mayor número de ciberataques en 2026",
+    "resumen": "Según el informe, ambas regiones registraron más de 3.400 incidentes semanales, evidenciando una exposición crítica ante la rápida digitalización y la escasez de capacidades de defensa.",
+    "url_imagen": "https://images.unsplash.com/photo-1623018035782-b269248df916?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2NDI5MzZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+    "fuente": "Dark Reading",
+    "dedup_key": "txt:africa latin america face cyber risks as digital transformation accelerates",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4949,
     "fecha": "2026-12-30T12:02:33Z",
     "categoria": "Ciberseguridad",
@@ -70714,176 +70865,5 @@
         "https://www.nytimes.com/2026/07/31/world/americas/unam-college-entrance-exam-mexico.html"
       ]
     }
-  },
-  {
-    "id": 1887,
-    "fecha": "2026-08-04T19:24:59Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Ciberataques iraníes a sistemas de agua en EE. UU",
-    "resumen": "Se han detectado ciberataques atribuidos a Irán contra sistemas de agua en al menos siete estados de EE. UU., incluyendo Minnesota, aunque no se han reportado daños significativos hasta el momento. Los ataques parecen ser parte de una campaña dirigida contra infraestructuras críticas en el país.",
-    "url_imagen": "https://images.unsplash.com/photo-1618060932014-4deda4932554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4NzE0OTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/08/iran-cyberattacks-against-minnesota-water-systems.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:iran cyberattacks against minnesota water systems",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "news.slashdot.org",
-        "thehill.com",
-        "www.nytimes.com",
-        "www.washingtonpost.com"
-      ],
-      "url": [
-        "https://news.slashdot.org/story/26/07/31/209200/hackers-targeted-municipal-water-systems-in-7-states-this-week-fbi-says",
-        "https://thehill.com/policy/technology/6001284-minnesota-water-facilities-cyberattack-investigation-us-iran/amp/",
-        "https://www.nytimes.com/2026/07/30/us/politics/minnesota-water-cyberattack-iran.html",
-        "https://www.nytimes.com/2026/08/01/us/politics/iran-cyberattack-water-systems.html?unlocked_article_code=1.2FA.xPwI.F0C0GgLEjGZc&amp;smid=nytcore-ios-share",
-        "https://www.washingtonpost.com/national-security/2026/07/30/us-spy-agencies-suspect-iran-launched-cyberattack-minnesota-water-facilities/"
-      ]
-    }
-  },
-  {
-    "id": 1886,
-    "fecha": "2026-08-04T19:24:54Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Ataque RMM Smoke#Screen",
-    "resumen": "Los ataques utilizan ingeniería social diversa y payloads rotativos para entregar ScreenConnect, permitiendo acceso remoto persistente a redes comprometidas, lo que expone el modus operandi de los actores de amenaza. Los vectores de ataque incluyen phishing y social engineering para inicializar la intrusión.",
-    "url_imagen": "https://images.unsplash.com/photo-1624916145576-5b5772d9bccb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4NzE0OTR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/latest-rmm-fueled-phishing-attack-exposes-threat-actor-playbook",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:smoke screen rmm takeover gambit exposes threat actor playbook",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1885,
-    "fecha": "2026-08-04T19:24:47Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "XCSSET ataca a devs de macOS",
-    "resumen": "Una nueva variante del malware XCSSET está atacando a miles de usuarios de macOS a través de proyectos de Xcode comprometidos y repositorios de GitHub, lo que supone un riesgo significativo para los desarrolladores que utilizan estas herramientas. El vector de ataque se centra en la explotación de vulnerabilidades en proyectos de Xcode y la propagación a través de repositorios de GitHub.",
-    "url_imagen": "https://images.unsplash.com/photo-1618060931775-18ed14951776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4NzE0ODd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/new-xcsset-variant-targets-macos-devs-via-compromised-xcode-projects/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:new xcsset variant targets macos devs via compromised xcode projects",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1884,
-    "fecha": "2026-08-04T16:49:16Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Armas láser en el ejército USA",
-    "resumen": "El Pentágono está a punto de firmar un contrato para adquirir \"Láseres de Alta Energía Duradera\" (Enduring High Energy Lasers) para contrarrestar la creciente amenaza de drones, lo que incorporaría oficialmente las armas de energía dirigida al arsenal del ejército. Esto marca un avance significativo en la adopción de tecnologías de defensa avanzadas para abordar vulnerabilidades en la seguridad nacional.",
-    "url_imagen": "https://images.unsplash.com/photo-1753545975907-dcb51efdd0d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4NjIxNTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.wired.com/story/landmark-deal-would-officially-add-laser-weapons-to-us-army-arsenal/",
-    "fuente": "Wired Security",
-    "dedup_key": "txt:landmark deal would officially add laser weapons to us army arsenal",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1883,
-    "fecha": "2026-08-04T16:49:11Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Caza de vulnerabilidades en herramientas de diagnóstico",
-    "resumen": "Se ha detectado una botnet que busca explotar vulnerabilidades en URLs asociadas con herramientas de diagnóstico, lo que podría permitir ataques de malware o ransomware a través de vectores de ataque como phishing o exploits de zero-day. El impacto real podría ser la compromisión de sistemas críticos y la pérdida de datos sensibles.",
-    "url_imagen": "https://images.unsplash.com/photo-1654498770512-c9045a3b6be0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4NjIxNTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://isc.sans.edu/diary/rss/33214",
-    "fuente": "SANS ISC",
-    "dedup_key": "txt:botnet hunting for vulnerabilities in diagnostic tools tue aug 4th",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      },
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1882,
-    "fecha": "2026-08-04T16:49:06Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidad en tl;dv",
-    "resumen": "Una mala configuración en Google Firebase permite a los usuarios de tl;dv, una herramienta de reuniones con IA, consultar información de reuniones de otros usuarios y potencialmente unirse a llamadas, lo que podría permitir a los atacantes espiar llamadas de video gubernamentales y corporativas. El vector de ataque se basa en la explotación de la configuración incorrecta de Firebase, lo que permite el acceso no autorizado a información de reuniones.",
-    "url_imagen": "https://images.unsplash.com/photo-1678691683378-15f1da95c21e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4NjIxNDZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/application-security/ai-notetaker-spy-government-corporate-video-calls",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:ai notetaker lets hackers spy on government corporate video calls",
-    "ttps": [
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      },
-      {
-        "id": "T1550",
-        "name": "Use Alternate Authentication Material"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1881,
-    "fecha": "2026-08-04T16:49:01Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Gusano npm Keyv afecta cientos de paquetes",
-    "resumen": "Un gusano de npm que roba credenciales, inicialmente detectado en keyv@6.0.0, se ha propagado a cientos de paquetes en múltiples organizaciones, infectando al menos 868 paquetes y plantando código malicioso, incluyendo hooks para VS Code. El gusano aprovecha vulnerabilidades en la cadena de suministro de npm, afectando a múltiples namespaces y organizaciones.",
-    "url_imagen": "https://images.unsplash.com/photo-1630332458162-acc073374da7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4NjIxNDF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/keyv-linked-npm-worm-poisons-hundreds.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:keyv linked npm worm poisons hundreds of packages plants claude code and vs code hooks",
-    "ttps": [],
-    "iocs": {}
   }
 ]
