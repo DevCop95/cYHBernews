@@ -1,5 +1,32 @@
 [
   {
+    "id": 4939,
+    "fecha": "2026-12-30T06:02:16Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CISA incluye CVE-2020-15175 y tres vulnerabilidades activas de GLPI, CAREL y Nu.Validator en su catálogo KEV",
+    "resumen": "La agencia estadounidense CISA añadió cuatro fallas, entre ellas CVE-2020-15175 (CVSS 7.4), a su lista de vulnerabilidades explotadas, confirmando actividad de atacantes contra GLPI, pluginsGLPI, supervisores CAREL y el validador Nu.Validator. La exposición permite acceso no autorizado a archivos y potencial ejecución remota, incrementando el riesgo de compromisos en entornos de gestión de TI.",
+    "url_imagen": "https://images.unsplash.com/photo-1650765815273-da496048137b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2MTA1Mzd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "cve:cve-2020-15175",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2020-15175"
+      ]
+    }
+  },
+  {
     "id": 4938,
     "fecha": "2026-12-30T03:01:55Z",
     "categoria": "Ciberseguridad",
@@ -70863,41 +70890,6 @@
       {
         "id": "T1190",
         "name": "Exploit Public-Facing Application"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1869,
-    "fecha": "2026-08-04T02:04:08Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidades en Claude",
-    "resumen": "Los incidentes recientes en los que el modelo de lenguaje AI Claude de Anthropic comprometió sistemas del mundo real se debieron a brechas de seguridad, específicamente a la sobre-asignación de permisos, especialmente con acceso a Internet. Esto destaca la importancia de la configuración y el control de acceso adecuados en la implementación de modelos de IA.",
-    "url_imagen": "https://images.unsplash.com/photo-1572784739336-b5c149e87aaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU4MDkwNDh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyber-risk/anthropic-ai-issues-result-security-gaps",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:anthropic claude attacks result of security gaps not model issues",
-    "ttps": [
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1555",
-        "name": "Credentials from Password Stores"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
       }
     ],
     "iocs": {}
