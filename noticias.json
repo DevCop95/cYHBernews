@@ -1,5 +1,54 @@
 [
   {
+    "id": 4994,
+    "fecha": "2026-12-31T21:01:25Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad de inyección SQL CVE-2026-163672 afecta eanygo SadernT versiones ≤4.2.27.25",
+    "resumen": "Se detectó una falla de neutralización de elementos especiales que permite inyección SQL en SadernT, comprometiendo la integridad de la base de datos y posibilitando ejecución de comandos arbitrarios. La vulnerabilidad afecta todas las versiones hasta la 4.2.27.25 y requiere parcheo inmediato.",
+    "url_imagen": "https://images.unsplash.com/photo-1793623794326-655498bacbdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NTA4ODV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/545224",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-163672",
+    "ttps": [],
+    "iocs": {
+      "ipv4": [
+        "4.2.27.25"
+      ],
+      "cve": [
+        "CVE-2026-163672"
+      ]
+    }
+  },
+  {
+    "id": 4993,
+    "fecha": "2026-12-31T21:01:23Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "MAI Cyber 2 Flash reduce costos de ataque y potencia pruebas de penetración con IA agente",
+    "resumen": "La solución de Microsoft Security, MAI Cyber 2 Flash, emplea modelos de lenguaje para automatizar la identificación de vulnerabilidades y ampliar la cobertura de pen-testing, disminuyendo significativamente el gasto operativo de los equipos de defensa. Se posiciona como un agente autónomo que optimiza el uso de recursos de IA en entornos corporativos.",
+    "url_imagen": "https://images.unsplash.com/photo-1674027444485-cec3da58eef4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NTA4ODN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+    "fuente": "Microsoft Security",
+    "dedup_key": "txt:changing the economics of agentic cybersecurity with mai cyber 2 flash",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4992,
+    "fecha": "2026-12-31T21:01:17Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "BAJA",
+    "titulo": "Agentes de IA autónomos y deepfakes impulsan nuevas amenazas en la seguridad para 2027",
+    "resumen": "Axis Communications identifica la automatización de agentes de IA y la proliferación de deepfakes como vectores críticos que acortan los tiempos de explotación de vulnerabilidades, mientras la escasez de chips de memoria limita la capacidad de respuesta de los sistemas de seguridad física.",
+    "url_imagen": "https://images.unsplash.com/photo-1763568258439-de52f4b4e7f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NTA4Nzh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://cybersecuritynews.es/ciberseguridad-2027-deepfakes-agentes-de-ia-y-nuevas-amenazas/",
+    "fuente": "CyberSecurity News",
+    "dedup_key": "txt:ciberseguridad 2027 deepfakes agentes de ia y nuevas amenazas",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4991,
     "fecha": "2026-12-31T18:01:38Z",
     "categoria": "Ciberseguridad",
@@ -70689,82 +70738,6 @@
       {
         "id": "T1486",
         "name": "Data Encrypted for Impact"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1924,
-    "fecha": "2026-08-05T22:07:58Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Ciberataques en verano",
-    "resumen": "La combinación de la reducción de personal y la implementación de soluciones de IA durante el verano puede elevar el riesgo de ciberataques, especialmente en sectores con alta actividad estacional como el turismo y la logística, donde los ciberdelincuentes pueden aprovecharse de la menor vigilancia y los cambios operativos. Los vectores de ataque pueden incluir phishing, malware y ataques de denegación de servicio (DDoS) dirigidos a infraestructuras críticas.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064642639-e398cf05badb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5Njc2Nzl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/la-ia-y-la-reduccion-de-personal-elevan-el-riesgo-de-ciberataques-en-verano/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:la ia y la reducción de personal elevan el riesgo de ciberataques en verano",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1498",
-        "name": "Network Denial of Service"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1923,
-    "fecha": "2026-08-05T19:23:22Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Ataques cibernéticos a sistemas de agua",
-    "resumen": "Se han reportado ataques cibernéticos a las tecnologías de operación de utilities de agua en al menos 12 estados, ampliando el alcance de una campaña atribuida a hackers iraníes, lo que plantea riesgos significativos para la infraestructura crítica. Los vectores de ataque no se han especificado, pero el impacto potencial en la seguridad y la salud pública es considerable.",
-    "url_imagen": "https://images.unsplash.com/photo-1760199789455-49098afd02f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5NTc4MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/iran-cyberattacks-water-treatment",
-    "fuente": "The Record",
-    "dedup_key": "txt:cyberattacks on water systems expand to 12 states as south dakota georgia announce incidents",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1922,
-    "fecha": "2026-08-05T19:23:17Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Ataque de npm Worm",
-    "resumen": "Un paquete comprometido de npm, conocido como keyv/cacheable, ha sido descubierto y se ha determinado que revocar el token de npm puede activar el payload, lo que sugiere un vector de ataque sofisticado que explota la cadena de suministro, afectando a los sistemas de construcción y potencialmente a otros componentes de la infraestructura de desarrollo.",
-    "url_imagen": "https://images.unsplash.com/photo-1563206767-5b18f218e8de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5NTc3OTd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://isc.sans.edu/diary/rss/33218",
-    "fuente": "SANS ISC",
-    "dedup_key": "txt:don t revoke that token yet inside the keyv cacheable npm worm wed aug 5th",
-    "ttps": [
-      {
-        "id": "T1195",
-        "name": "Supply Chain Compromise"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
       }
     ],
     "iocs": {}
