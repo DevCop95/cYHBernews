@@ -1,5 +1,40 @@
 [
   {
+    "id": 4996,
+    "fecha": "2026-12-31T23:47:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-128804 permite ejecución remota de comandos OS con privilegios root en firmware ICP DAS U-7526M antes de 16.0.3.0",
+    "resumen": "Vulnerabilidad de OS Command Injection (CVSS 10.0) en la API SetTime del firmware U-7526M permite a atacantes remotos ejecutar comandos arbitrarios con privilegios de root, exponiendo a instalaciones industriales a compromisos de control.",
+    "url_imagen": "https://images.unsplash.com/photo-1660644807924-85fec223ed5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NjA4MjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-128804",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-128804",
+    "ttps": [],
+    "iocs": {
+      "ipv4": [
+        "16.0.3.0"
+      ],
+      "cve": [
+        "CVE-2026-128804"
+      ]
+    }
+  },
+  {
+    "id": 4995,
+    "fecha": "2026-12-31T23:46:58Z",
+    "categoria": "IA",
+    "severidad": "BAJA",
+    "titulo": "Agentic Resource Discovery 1.0 y Banyan habilitan agentes autónomos para acceder a datos abiertos globales",
+    "resumen": "La nueva plataforma Agentic Resource Discovery 1.0, integrada con el motor Banyan, permite a agentes de IA consultar y extraer información de más de 10 000 fuentes de datos abiertos mediante APIs estandarizadas, facilitando la generación de respuestas contextuales en tiempo real. El proyecto introduce un framework de RAG y embeddings que simplifica la integración de agentes autónomos en entornos empresariales y gubernamentales.",
+    "url_imagen": "https://images.unsplash.com/photo-1677442136019-21780ecad995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NjA4MTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://huggingface.co/blog/agentic-resource-discovery",
+    "fuente": "Hugging Face",
+    "dedup_key": "txt:agentic resource discovery 1 0 and banyan connecting agents to the world s open data",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4994,
     "fecha": "2026-12-31T21:01:25Z",
     "categoria": "Ciberseguridad",
@@ -70686,60 +70721,6 @@
     "fuente": "Dark Reading",
     "dedup_key": "txt:css the hidden threat lurking in your inbox",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1926,
-    "fecha": "2026-08-05T22:08:10Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "OpenAI Desmantela Red de Estafas",
-    "resumen": "OpenAI ha desmantelado una red de estafas con base en Camboya que utilizaba su chatbot de inteligencia artificial generativa ChatGPT para facilitar diversas estafas de inversión, romance, juegos de azar y suplantación de autoridades. La red, probablemente originaria del sudeste asiático y operando desde la ciudad de Poipet, fue desactivada al prohibir una serie de cuentas de ChatGPT coordinadas.",
-    "url_imagen": "https://images.unsplash.com/photo-1558346547-4439467bd1d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5Njc2OTF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/openai-disrupts-poipet-scam-network.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:openai disrupts poipet scam network using chatgpt across multiple fraud schemes",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1925,
-    "fecha": "2026-08-05T22:08:05Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Ataque a Snowflake: robo de datos",
-    "resumen": "Un hombre canadiense se declaró culpable de acceder a cuentas de empresas en el proveedor de almacenamiento en la nube Snowflake y robar datos de al menos 165 organizaciones, con el objetivo de extorsionar a las víctimas por millones de dólares, lo que pone de relieve la importancia de la seguridad en la nube y la protección de datos contra ataques de phishing y malware. El ataque aprovechó vulnerabilidades en la configuración de seguridad de las cuentas de las empresas para obtener acceso no autorizado.",
-    "url_imagen": "https://images.unsplash.com/photo-1619168145709-66767177bbab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5Njc2ODV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/canadian-pleads-guilty-to-snowflake-cloud-data-theft-attacks/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:canadian pleads guilty to snowflake cloud data theft attacks",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1486",
-        "name": "Data Encrypted for Impact"
-      }
-    ],
     "iocs": {}
   }
 ]
