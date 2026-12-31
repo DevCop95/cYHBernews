@@ -1,5 +1,59 @@
 [
   {
+    "id": 4991,
+    "fecha": "2026-12-31T18:01:38Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-128803 permite ejecución remota de comandos con privilegios root en firmware ICP DAS U-7526M antes de 16.0.3.0",
+    "resumen": "La vulnerabilidad de OS Command Injection en la API SetHostname del firmware U-7526M permite a atacantes remotos inyectar y ejecutar comandos arbitrarios con privilegios de root, exponiendo dispositivos industriales críticos a compromisos de control. Se recomienda actualizar a la versión 16.0.3.0 o posterior y aplicar filtros de entrada estrictos.",
+    "url_imagen": "https://images.unsplash.com/photo-1705579605556-c0ebe229b5f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NDAwOTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-128803",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-128803",
+    "ttps": [],
+    "iocs": {
+      "ipv4": [
+        "16.0.3.0"
+      ],
+      "cve": [
+        "CVE-2026-128803"
+      ]
+    }
+  },
+  {
+    "id": 4990,
+    "fecha": "2026-12-31T18:01:35Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "La Federación Española de Fútbol sufre ciberataque que compromete la plataforma de registro de jugadores",
+    "resumen": "Un ataque dirigido ha afectado la infraestructura que gestiona altas y licencias de futbolistas, provocando interrupciones en el proceso de fichajes y potencial exposición de datos personales.",
+    "url_imagen": "https://images.unsplash.com/photo-1624969862644-791f3dc98927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NDAwOTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/spain-football-rfef-cyberattack",
+    "fuente": "The Record",
+    "dedup_key": "txt:spanish soccer federation hit by cyberattack ahead of winter transfer window",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4989,
+    "fecha": "2026-12-31T18:01:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Vail Resorts sufre brecha de datos que expone información personal de 8,9 millones de huéspedes",
+    "resumen": "La filtración, atribuida a la banda extorsionista Inception, comprometió casi 9 millones de direcciones de correo electrónico almacenadas en los sistemas de Vail Resorts, generando riesgo de phishing y spam masivo. El incidente subraya la necesidad de reforzar controles de acceso y cifrado de datos en entornos de hospitalidad.",
+    "url_imagen": "https://images.unsplash.com/photo-1654588836225-f6953d1b697d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NDAwOTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:vail resorts data breach exposed personal info of 8 9 million guests",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4988,
     "fecha": "2026-12-31T17:25:04Z",
     "categoria": "Ciberseguridad",
@@ -70711,95 +70765,6 @@
       {
         "id": "T1490",
         "name": "Inhibit System Recovery"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1921,
-    "fecha": "2026-08-05T19:23:12Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidades en Google APK",
-    "resumen": "Se han identificado y corregido fallos en el APK de Google para Python que permitían a un atacante explotar la confianza entre dos agentes de IA con diferentes niveles de privilegios, lo que podría comprometer la cadena de suministro a través de la automatización. Los vectores de ataque se centraban en la explotación de la frontera de confianza entre agentes para desencadenar acciones automatizadas no autorizadas.",
-    "url_imagen": "https://images.unsplash.com/photo-1650303923845-fea02ee7a52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5NTc3OTJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/vulnerabilities-threats/flaws-google-apk-python-agent-to-agent-attack",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:flaws in google apk for python unlock agent to agent attack",
-    "ttps": [
-      {
-        "id": "T1195",
-        "name": "Supply Chain Compromise"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1920,
-    "fecha": "2026-08-05T19:23:07Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Malware macOS en 250 dominios",
-    "resumen": "Una operación de ClickFix que abarca más de 250 dominios utiliza técnicas de fingerprinting del navegador para ocultar malware de macOS, mostrando solo a los visitantes seleccionados una página maliciosa con una oferta de descarga de software falso, lo que dificulta su detección por parte de crawlers y sandboxes. Microsoft Threat Intelligence ha estado monitoreando esta infraestructura durante semanas.",
-    "url_imagen": "https://images.unsplash.com/photo-1618060932014-4deda4932554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5NTc3ODd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/over-250-clickfix-domains-use-browser.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:over 250 clickfix domains use browser fingerprinting to hide macos malware lures",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1919,
-    "fecha": "2026-08-05T19:23:01Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Ataque de phishing explota vulnerabilidad COLDCARD",
-    "resumen": "Una campaña de phishing está aprovechando los temores sobre la reciente vulnerabilidad del monedero COLDCARD y el robo de $88.6 millones en Bitcoin para engañar a los usuarios y hacer que instalen el software de acceso remoto ScreenConnect, permitiendo a los atacantes acceso no autorizado a los sistemas. El vector de ataque es el phishing, que aprovecha la ansiedad de los usuarios sobre la seguridad de sus activos digitales.",
-    "url_imagen": "https://images.unsplash.com/photo-1595928796398-1d0ac507eed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5NTc3ODJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/coldcard-security-audit-phishing-attack-installs-remote-access-tool/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:coldcard security audit phishing attack installs remote access tool",
-    "ttps": [
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1566.001",
-        "name": "Spearphishing Attachment"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
       }
     ],
     "iocs": {}
