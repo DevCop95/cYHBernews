@@ -1,5 +1,71 @@
 [
   {
+    "id": 4972,
+    "fecha": "2026-12-31T06:01:37Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-161268 permite ejecución de código arbitrario en ArangoDB 3.12.11 y versiones anteriores",
+    "resumen": "Vulnerabilidad crítica (CVSS 9.9) en la gestión Foxx de ArangoDB permite a un usuario autenticado con solo lectura ejecutar JavaScript del servicio en contexto interno, accediendo a archivos del host y realizando peticiones externas sin restricción. Afecta a todas las instalaciones que no hayan actualizado a la versión 3.12.12.",
+    "url_imagen": "https://images.unsplash.com/photo-1753715613382-dc3e8456dbc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2OTY4OTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-161268",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-161268",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1059.007",
+        "name": "JavaScript"
+      },
+      {
+        "id": "T1083",
+        "name": "File and Directory Discovery"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-161268"
+      ]
+    }
+  },
+  {
+    "id": 4971,
+    "fecha": "2026-12-31T06:01:32Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Zoho confirma robo de datos de clientes tras comprometer cuentas de dos empleados",
+    "resumen": "Los atacantes usaron ingeniería social para tomar control de dos cuentas de trabajo y extraer información del repositorio de registros de clientes, sin acceder a credenciales de pago ni datos financieros. La filtración expone datos personales y de contacto, incrementando el riesgo de phishing dirigido.",
+    "url_imagen": "https://images.unsplash.com/photo-1555209183-8facf96a4349?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2OTY4OTN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:zoho confirms hackers stole customer data after compromising two employee accounts",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1083",
+        "name": "File and Directory Discovery"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4970,
     "fecha": "2026-12-31T03:01:35Z",
     "categoria": "Ciberseguridad",
@@ -70773,38 +70839,6 @@
     "iocs": {
       "cve": [
         "CVE-2026-18898"
-      ]
-    }
-  },
-  {
-    "id": 1901,
-    "fecha": "2026-08-05T05:41:53Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Carga masiva de malware en VXUG",
-    "resumen": "Se ha subido un gran cantidad de malware, aproximadamente 150,000, a la plataforma VXUG, lo que puede ser utilizado para análisis y estudios de seguridad, pero también plantea riesgos de exposición a amenazas cibernéticas. La carga de este malware puede ser utilizada para mejorar las herramientas de seguridad y la detección de amenazas.",
-    "url_imagen": "https://images.unsplash.com/photo-1633948760408-acbd63da255b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5MDg1MTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/vxunderground/9257",
-    "fuente": "TG: vx-underground",
-    "dedup_key": "txt:hi more malware has been uploaded to vxug it s like 150 000 malwares or something i also uploaded more malware an",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1900,
-    "fecha": "2026-08-05T05:41:49Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Vulnerabilidad WinRAR CVE-2023-38831",
-    "resumen": "La vulnerabilidad CVE-2023-38831 en WinRAR (versión anterior a 6.23) permite la ejecución de código arbitrario cuando un usuario intenta ver un archivo dentro de un archivo ZIP malicioso, lo que se ha explotado activamente entre abril y octubre de 2023. El vector de ataque se basa en la inclusión de una carpeta con el mismo nombre que un archivo benigno en el archivo ZIP, permitiendo el procesamiento de contenido ejecutable.",
-    "url_imagen": "https://images.unsplash.com/photo-1730724620330-1751d9a4a6f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5MDg1MDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2023-38831",
-    "fuente": "NVD (NIST)",
-    "dedup_key": "cve:cve-2023-38831",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2023-38831"
       ]
     }
   }
