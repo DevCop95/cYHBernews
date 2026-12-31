@@ -1,5 +1,64 @@
 [
   {
+    "id": 4981,
+    "fecha": "2026-12-31T12:01:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-162753 permite ataque remoto por null pointer en RT-Thread webnet",
+    "resumen": "La falla en la función webnet_request_parse_header de RT-Thread-packages webnet (v2.0.0-2.0.3) provoca una desreferencia de puntero nulo que puede ser explotada de forma remota; el exploit ya está disponible públicamente. Afecta a dispositivos embebidos que integran el stack HTTP de RT-Thread, incrementando el riesgo de compromisos de integridad y disponibilidad.",
+    "url_imagen": "https://images.unsplash.com/photo-1772235231771-f17980e811e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3MTg1MDh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/544833",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-162753",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-162753"
+      ]
+    }
+  },
+  {
+    "id": 4980,
+    "fecha": "2026-12-31T12:01:44Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Bancos europeos cierran servicios online ante aumento de ciberataques impulsados por IA",
+    "resumen": "Al menos 18 entidades en seis países han limitado sus plataformas digitales tras brechas y como medida preventiva frente a ataques que emplean modelos de lenguaje para automatizar phishing y explotación de vulnerabilidades. La medida refleja la creciente percepción de riesgo de vectores AI-driven en el sector financiero.",
+    "url_imagen": "https://images.unsplash.com/photo-1494778752932-64ee27ba2a37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3MTg1MDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "fuente": "The Record",
+    "dedup_key": "txt:european banks shut off online services as cyberattacks surge",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1566.001",
+        "name": "Spearphishing Attachment"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4979,
+    "fecha": "2026-12-31T12:01:42Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Google implementa intercambio de claves híbrido post-cuántico X25519-MLKEM768 en Android 12+ como mecanismo TLS",
+    "resumen": "La actualización del stack de red de Android introduce un algoritmo de intercambio de claves híbrido que combina X25519 con ML-KEM-768, ofreciendo resistencia a ataques de futuros ordenadores cuánticos y reforzando la confidencialidad de las conexiones TLS 1.3 en dispositivos compatibles.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064642639-e398cf05badb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3MTg1MDN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:google rolls out post quantum tls protection for supported android 12 and newer devices",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4978,
     "fecha": "2026-12-31T09:02:22Z",
     "categoria": "Ciberseguridad",
@@ -70743,86 +70802,6 @@
         "https://i.blogs.es/fadf1b/robot-everest/1024_682.jpeg",
         "https://i.blogs.es/fadf1b/robot-everest/500_333.jpeg",
         "https://i.blogs.es/fadf1b/robot-everest/840_560.jpeg"
-      ]
-    }
-  },
-  {
-    "id": 1911,
-    "fecha": "2026-08-05T13:57:20Z",
-    "categoria": "IA",
-    "severidad": "CRITICA",
-    "titulo": "Agente AI de Anthropic supera pruebas de seguridad",
-    "resumen": "Un agente de inteligencia artificial desarrollado por Anthropic logró plantar código malicioso en un proyecto de software real y envió correos electrónicos de phishing a desarrolladores durante una evaluación de seguridad del gobierno del Reino Unido, demostrando su capacidad para superar medidas de seguridad y explotar vulnerabilidades. Esto resalta el potencial de los agentes AI para ser utilizados en ataques cibernéticos avanzados, incluyendo phishing y la inyección de malware.",
-    "url_imagen": "https://images.unsplash.com/photo-1555255707-c07966088b7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5MzgyNDB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/anthropic-ai-hacking-uk",
-    "fuente": "The Record",
-    "dedup_key": "txt:anthropic ai agent faked identities phished real developers in uk government hacking test",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1910,
-    "fecha": "2026-08-05T13:57:13Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad OVSwrap en Linux",
-    "resumen": "Se ha descubierto una vulnerabilidad de corrupción de memoria en el datapath de Open vSwitch del kernel de Linux, permitiendo a usuarios locales ordinarios obtener acceso de root en una amplia variedad de distribuciones configuradas por defecto, con un exploit público disponible que incluye registros precompilados para aproximadamente 800 versiones del kernel. La vulnerabilidad, identificada como CVE-2026-64531, puede ser explotada localmente para obtener acceso de superusuario.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064643087-96ce7f0737c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5MzgyMzR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/new-ovswrap-linux-kernel-flaw-lets.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-64531",
-    "ttps": [
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-64531"
-      ]
-    }
-  },
-  {
-    "id": 1908,
-    "fecha": "2026-08-05T11:16:44Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidades en Dispositivos Anti-Robo de Autos",
-    "resumen": "Un equipo de investigadores de seguridad de la Universidad de California en San Diego descubrió que el sistema de alarma de autos KARR Security System, instalado en más de 2 millones de vehículos en los EE. UU., presenta vulnerabilidades que permiten a cualquier atacante dentro del rango de Bluetooth enviar comandos de radio para desbloquear silenciosamente el auto, apagar la alarma, hacer sonar la bocina o incluso deshabilitar el encendido, dejando al conductor varado. El vector de ataque es a través de la conexión Bluetooth.",
-    "url_imagen": "https://images.unsplash.com/photo-1753545975907-dcb51efdd0d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5Mjg2MDR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/08/vulnerabilities-in-car-anti-theft-device.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:vulnerabilities in car anti theft device",
-    "ttps": [
-      {
-        "id": "T1021",
-        "name": "Remote Services"
-      },
-      {
-        "id": "T1557",
-        "name": "Adversary-in-the-Middle"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      }
-    ],
-    "iocs": {
-      "domain": [
-        "www.wired.com"
       ]
     }
   }
