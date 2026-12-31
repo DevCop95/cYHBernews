@@ -1,5 +1,84 @@
 [
   {
+    "id": 4988,
+    "fecha": "2026-12-31T17:25:04Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Campañas on-chain de C2 usan contratos inteligentes para malware y evasión en Ethereum",
+    "resumen": "Investigadores de Unit 42 describen cómo rastrear, decompilar y mapear contratos inteligentes de EtherHiding que actúan como servidores de comando y control, permitiendo identificar wallets de operadores y payloads activos en tiempo real. La técnica amplía la superficie de ataque al combinar blockchain pública con infraestructura de malware, complicando la detección tradicional.",
+    "url_imagen": "https://images.unsplash.com/photo-1544256718-3bcf237f3974?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3Mzc5MDR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:smart contracts smarter malware unmasking on chain command and control campaigns",
+    "ttps": [
+      {
+        "id": "T1105",
+        "name": "Ingress Tool Transfer"
+      },
+      {
+        "id": "T1071.001",
+        "name": "Web Protocols"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4987,
+    "fecha": "2026-12-31T17:25:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Francia desconecta sitios gubernamentales tras intrusión que afecta portal tributario y licencias de conducir",
+    "resumen": "Un ataque cibernético de escala sin precedentes obligó al gobierno francés a retirar de línea su portal de impuestos y suspender la tramitación de licencias, evidenciando vulnerabilidades en la infraestructura pública y potenciales vectores de acceso a datos sensibles.",
+    "url_imagen": "https://images.unsplash.com/photo-1558346547-4439467bd1d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3Mzc5MDF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://therecord.media/france-cyberattacks-website-offline",
+    "fuente": "The Record",
+    "dedup_key": "txt:france pulls the plug on state websites amid unprecedented hacks",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4986,
+    "fecha": "2026-12-31T17:24:59Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "ZeroTier revela brecha por zero-day en plataforma Legacy Central y recomienda recrear redes",
+    "resumen": "La vulnerabilidad desconocida permitió acceso no autorizado a la red interna, bases de datos y datos de facturación de ZeroTier entre el 18 y 22 de diciembre 2026, comprometiendo potencialmente repositorios de código. Se insta a los clientes a reconstruir sus redes y revisar credenciales.",
+    "url_imagen": "https://images.unsplash.com/photo-1624718666169-674e3779c524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3Mzc4OTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:zerotier discloses breach linked to suspected zero day urges users to recreate networks",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 4985,
+    "fecha": "2026-12-31T17:24:57Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Anthropic confirma intentos fallidos de ciberataque coincidiendo con la filtración de código de Gemini de Google",
+    "resumen": "La empresa de IA Anthropic informó que recibió varios intentos de intrusión no exitosos mientras hackers accedían a los repositorios de Google y sustraían código de los modelos Gemini, lo que indica una campaña coordinada contra proveedores de modelos de lenguaje.",
+    "url_imagen": "https://images.unsplash.com/photo-1625696825581-166f8343fcda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3Mzc4OTd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:anthropic confirms failed cyberattacks amid google ai breach",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 4984,
     "fecha": "2026-12-31T15:01:42Z",
     "categoria": "Ciberseguridad",
@@ -70721,95 +70800,6 @@
       {
         "id": "T1190",
         "name": "Exploit Public-Facing Application"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1918,
-    "fecha": "2026-08-05T16:28:48Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Aplicación falsa de defensa civil",
-    "resumen": "Se ha descubierto una aplicación falsa que se hace pasar por la aplicación oficial de defensa civil de Bahrein, con posibles intenciones maliciosas como phishing o malware. El análisis técnico revela detalles sobre la estructura y el comportamiento de la aplicación, incluyendo vectores de ataque potenciales.",
-    "url_imagen": "https://images.unsplash.com/photo-1752069005653-d6ffdf06a0ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5NDczMjh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/androidMalware/2943",
-    "fuente": "TG: Android Malware",
-    "dedup_key": "txt:octagon technical analysis of a fake bahrain civil defense application https labs k7computing com index php octago",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "labs.k7computing.com"
-      ],
-      "url": [
-        "https://labs.k7computing.com/index.php/octago...",
-        "https://labs.k7computing.com/index.php/octagon-technical-analysis-of-a-fake-bahrain-civil-defense-application/"
-      ]
-    }
-  },
-  {
-    "id": 1917,
-    "fecha": "2026-08-05T16:28:43Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad RCE en IBM WebSphere",
-    "resumen": "Se ha identificado una vulnerabilidad de ejecución de código remoto (RCE) en IBM WebSphere Application Server - Liberty, afectando versiones 17.0.0.3 a 26.0.0.8 con la característica collectiveController-1.0 habilitada, permitiendo a atacantes ejecutar código arbitrario de manera remota. El vector de ataque se basa en la explotación de esta vulnerabilidad, catalogada como CVE-2026-14976.",
-    "url_imagen": "https://images.unsplash.com/photo-1511376777868-611b54f68947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5NDczMjN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/237755",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-14976",
-    "ttps": [],
-    "iocs": {
-      "ipv4": [
-        "17.0.0.3",
-        "26.0.0.8"
-      ],
-      "cve": [
-        "CVE-2026-14976"
-      ]
-    }
-  },
-  {
-    "id": 1916,
-    "fecha": "2026-08-05T16:28:35Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Brecha de datos en De Bijenkorf",
-    "resumen": "La cadena de lujo holandesa De Bijenkorf informó que los datos de sus clientes podrían haber sido expuestos debido a un incidente cibernético que afectó a uno de sus proveedores de logística de terceros, lo que sugiere un posible vector de ataque a través de la cadena de suministro. El incidente puede tener un impacto significativo en la privacidad digital de los clientes.",
-    "url_imagen": "https://images.unsplash.com/photo-1581080972400-da57f10ea9cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5NDczMTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/de-bijenkorf-luxury-retailer-third-party-cyber-incident",
-    "fuente": "The Record",
-    "dedup_key": "txt:dutch retailer de bijenkorf warns customer data may be exposed after cyber incident",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1915,
-    "fecha": "2026-08-05T16:28:29Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Acceso ilegal a modelos de lenguaje AI",
-    "resumen": "Investigadores de ciberseguridad han descubierto servicios que ofrecen acceso ilegal a modelos de lenguaje de inteligencia artificial (AI) en foros y plataformas de mensajería clandestinos, incluyendo \"Poison Claude\", que afirma ofrecer acceso a modelos de Anthropic, lo que plantea riesgos de seguridad y privacidad. Los operadores de estos servicios pueden tener acceso a todos los prompts de los clientes, lo que aumenta el riesgo de ataques de phishing y otros vectores de ataque.",
-    "url_imagen": "https://images.unsplash.com/photo-1717501219345-06ea2bf3eb80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5NDczMDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/poison-claude-sells-discounted-claude.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:poison claude sells discounted claude access while its operator sees every customer prompt",
-    "ttps": [
-      {
-        "id": "T1056",
-        "name": "Input Capture"
-      },
-      {
-        "id": "T1595",
-        "name": "Active Scanning"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
       }
     ],
     "iocs": {}
