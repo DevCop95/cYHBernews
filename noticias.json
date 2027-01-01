@@ -1,5 +1,59 @@
 [
   {
+    "id": 5006,
+    "fecha": "2027-01-01T07:20:10Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Zapier sufre brecha de datos que expone registros de clientes y posibles claves API",
+    "resumen": "Un actor no autorizado accedió mediante la cuenta de un empleado a Looker y extrajo datos de clientes y configuraciones de Zaps entre marzo y julio de 2026, comprometiendo potencialmente tokens de acceso y claves de API. El incidente evidencia fallos en la gestión de privilegios y la necesidad de reforzar la monitorización de accesos internos.",
+    "url_imagen": "https://images.unsplash.com/photo-1711411915583-d6d1d9439047?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3ODgwMTB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:zapier breach exposes customer records and may have compromised api keys and access tokens",
+    "ttps": [
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1213",
+        "name": "Data from Information Repositories"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 5005,
+    "fecha": "2027-01-01T07:20:08Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-157950 permite a atacantes autenticados interceptar notificaciones en Quarkus MCP",
+    "resumen": "La falla en la implementación del Model Context Protocol (MCP) del extension Quarkus MCP usa identificadores secuenciales predecibles y carece de validación de propiedad, habilitando a un atacante autenticado a capturar, modificar o cerrar flujos de notificación de otros usuarios. Impacta la integridad y confidencialidad de los canales de comunicación en entornos que despliegan modelos de IA con Quarkus.",
+    "url_imagen": "https://images.unsplash.com/photo-1752069005653-d6ffdf06a0ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3ODgwMDl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/545344",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-157950",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1565.001",
+        "name": "Stored Data Manipulation"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-157950"
+      ]
+    }
+  },
+  {
     "id": 5004,
     "fecha": "2027-01-01T06:01:36Z",
     "categoria": "Ciberseguridad",
@@ -70725,51 +70779,6 @@
     "fuente": "Dark Reading (Fallback)",
     "dedup_key": "txt:ai browsers vulnerable to pleasefix zero click agent hijacking",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1936,
-    "fecha": "2026-08-06T05:43:48Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidades críticas en Veeam y Terraform",
-    "resumen": "Se han parcheado 11 vulnerabilidades en Terraform MCP Server, Veeam Service Provider Console y Django, incluyendo una falla no autenticada en Veeam con una calificación de 9,5 en la escala CVSS y una falla cross-tenant en HashiCorp's MCP server con una calificación de 10,0. Estas vulnerabilidades podrían permitir el acceso no autorizado a credenciales y tokens de Terraform.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5OTUwMjl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/veeam-terraform-mcp-django-patch.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:veeam terraform mcp django patch critical flaws led by cvss 10 0 cross tenant bug",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1935,
-    "fecha": "2026-08-06T05:43:44Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Ataque a base de datos Oracle",
-    "resumen": "Hackers explotaron una vulnerabilidad de inyección de SQL para instalar una herramienta de post-explotación dentro de una base de datos Oracle, lo que les permitió comprometer una red corporativa. El ataque aprovechó una vulnerabilidad para acceder a la base de datos y luego utilizarla como punto de entrada para el malware.",
-    "url_imagen": "https://images.unsplash.com/photo-1609602420235-b1be6de11059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5OTUwMjR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/hackers-run-khunt-post-exploitation-toolkit-from-oracle-database/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:hackers run khunt post exploitation toolkit from oracle database",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      }
-    ],
     "iocs": {}
   }
 ]
