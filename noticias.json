@@ -1,5 +1,79 @@
 [
   {
+    "id": 5002,
+    "fecha": "2027-01-01T03:02:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-162488 en Time::Local permite falsificar epoch en Perl tras año fuera de rango",
+    "resumen": "La versión < 1.37 de Time::Local en Perl almacena en caché el recuento de días usando una clave de 16 bits que ignora fracciones y no valida el año, de modo que un atacante que envíe un año extremo (p. ej. 67560) puede corromper la conversión de fechas posteriores, generando epoch incorrectos y potenciales desbordamientos de tiempo.",
+    "url_imagen": "https://images.unsplash.com/photo-1617208203738-f71ee5c873ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NzI1MjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/545285",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-162488",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-162488"
+      ]
+    }
+  },
+  {
+    "id": 5001,
+    "fecha": "2027-01-01T03:02:00Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-128805 permite ejecución remota de comandos OS con privilegios root en firmware ICP DAS U-7526M < 16.0.3.0",
+    "resumen": "Vulnerabilidad de OS Command Injection en la función TestEmail del endpoint API del firmware ICP DAS U-7526M permite a atacantes remotos ejecutar comandos arbitrarios con privilegios de root, exponiendo dispositivos críticos en entornos industriales.",
+    "url_imagen": "https://images.unsplash.com/photo-1595928796398-1d0ac507eed0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NzI1MjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-128805",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-128805",
+    "ttps": [],
+    "iocs": {
+      "ipv4": [
+        "16.0.3.0"
+      ],
+      "cve": [
+        "CVE-2026-128805"
+      ]
+    }
+  },
+  {
+    "id": 5000,
+    "fecha": "2027-01-01T03:01:56Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "FBI sufre brecha de datos y se reportan 17 incidentes críticos incluyendo ransomware impulsado por IA y parches",
+    "resumen": "La filtración del FBI expone credenciales de agentes y evidencia la exposición de herramientas de soporte remoto, mientras que un ransomware basado en modelos de IA automatiza la encriptación y exfiltración. Simultáneamente, se publicaron más de 200 correcciones de vulnerabilidades en OpenSSH, marcando un récord de parches críticos en una sola semana.",
+    "url_imagen": "https://images.unsplash.com/photo-1549605659-32d82da3a059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NzI1MTZ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:threatsday fbi data breach record openssh fixes ai run ransomware and 17 more stories",
+    "ttps": [
+      {
+        "id": "T1486",
+        "name": "Data Encrypted for Impact"
+      },
+      {
+        "id": "T1041",
+        "name": "Exfiltration Over C2 Channel"
+      },
+      {
+        "id": "T1021",
+        "name": "Remote Services"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      },
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4999,
     "fecha": "2027-01-01T00:02:01Z",
     "categoria": "Ciberseguridad",
@@ -70667,78 +70741,6 @@
     "fuente": "Wired Security",
     "dedup_key": "txt:openai didn t notice its ai agents using a message board to plan their hacking spree",
     "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1932,
-    "fecha": "2026-08-06T02:07:22Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Hacks en Snowflake: 165 brechas",
-    "resumen": "Un hombre canadiense de 26 años se declaró culpable de fraude, robo de identidad y conspiración relacionados con los hacks de 2024 en la plataforma en la nube Snowflake, que resultaron en 165 brechas de seguridad. Los cargos podrían llevar a una sentencia de hasta 32 años de prisión, destacando la gravedad de los delitos cibernéticos en la infraestructura en la nube.",
-    "url_imagen": "https://images.unsplash.com/photo-1583695477819-357b45d15825?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5ODIwNDJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/guilty-plea-snowflake-hack-connor-riley-moucka",
-    "fuente": "The Record",
-    "dedup_key": "txt:canadian man pleads guilty to snowflake hacks that led to 165 breaches",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1931,
-    "fecha": "2026-08-06T02:07:17Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Crimen organizado aprovecha IA",
-    "resumen": "El crimen organizado está utilizando tecnologías de IA como clonación de voz, superposiciones de video en tiempo real y gestión de personajes basada en modelos de lenguaje (LLM) para llevar a cabo estafas a gran escala, generando billones de dólares en beneficios. Estas técnicas avanzadas permiten a los sindicatos del crimen globalizar sus operaciones de fraude de manera efectiva.",
-    "url_imagen": "https://images.unsplash.com/photo-1753998941540-081eed4f6397?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5ODIwMzd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/threat-intelligence/ai-global-crime-syndicates-fraud-nirvana",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:ai sends global crime syndicates into fraud nirvana",
-    "ttps": [
-      {
-        "id": "T1110",
-        "name": "Brute Force"
-      },
-      {
-        "id": "T1566",
-        "name": "Phishing"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1930,
-    "fecha": "2026-08-06T02:07:12Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidades en Paperclip AI",
-    "resumen": "Se han descubierto dos vulnerabilidades en Paperclip, una plataforma de código abierto para controlar equipos de agentes de inteligencia artificial (AI), que permiten a los atacantes ejecutar comandos en un servidor de red o en la computadora de un desarrollador a través de la importación de agentes maliciosos. Una tercera vulnerabilidad podría exponer datos sensibles y detalles de la plataforma de control a través de rutas de interfaz de programación de aplicaciones (API).",
-    "url_imagen": "https://images.unsplash.com/photo-1689608172664-837c6675ceba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5ODIwMzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/paperclip-ai-flaws-let-attackers-run.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "txt:paperclip ai flaws let attackers run host commands via malicious agent imports",
-    "ttps": [
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1082",
-        "name": "System Information Discovery"
-      },
-      {
-        "id": "T1552",
-        "name": "Unsecured Credentials"
-      },
-      {
-        "id": "T1210",
-        "name": "Exploitation of Remote Services"
-      }
-    ],
     "iocs": {}
   }
 ]
