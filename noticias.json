@@ -1,5 +1,62 @@
 [
   {
+    "id": 5010,
+    "fecha": "2027-01-01T12:02:03Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-128808 permite inyección de comandos OS en firmware ICP DAS U-7526M antes de v16.0.3.0",
+    "resumen": "Vulnerabilidad crítica (CVSS 10.0) en la API VariableInformation permite a atacantes remotos ejecutar comandos con privilegios root en dispositivos ICP DAS U-7526M mediante OS Command Injection a través de solicitudes HTTP no autenticadas.",
+    "url_imagen": "https://images.unsplash.com/photo-1602529710584-458a995c8785?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg4MDQ5MjN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-128808",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-128808",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      }
+    ],
+    "iocs": {
+      "ipv4": [
+        "16.0.3.0"
+      ],
+      "cve": [
+        "CVE-2026-128808"
+      ]
+    }
+  },
+  {
+    "id": 5009,
+    "fecha": "2027-01-01T12:01:57Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "IA autónoma revoluciona el pentesting en 2027 al priorizar pruebas de exploit sobre conteo de vulnerabilidades",
+    "resumen": "Los laboratorios de IA de frontera automatizan la identificación y explotación de vulnerabilidades, permitiendo pruebas continuas que superan la velocidad de los ciclos de desarrollo y despliegue. Esta capacidad reduce la ventana de exposición al ejecutar exploits validados en tiempo real, cambiando el enfoque de métricas de cantidad a efectividad operativa.",
+    "url_imagen": "https://images.unsplash.com/photo-1596457233038-45a990575b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg4MDQ5MTh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:ai powered autonomous pentesting in 2027 why proof of exploit beats vulnerability count",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 5008,
     "fecha": "2027-01-01T09:02:10Z",
     "categoria": "Ciberseguridad",
@@ -70772,33 +70829,5 @@
         "CVE-2026-19007"
       ]
     }
-  },
-  {
-    "id": 1942,
-    "fecha": "2026-08-06T08:27:19Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Hackeo a ciberatacantes norcoreanos",
-    "resumen": "Un investigador de seguridad, Vangelis Stykas, ha mantenido acceso a los servidores de hackers norcoreanos durante casi dos años, descubriendo que han realizado intrusiones en cientos de redes en todo el mundo, lo que sugiere un alcance y capacidad de ataque significativos. Los hallazgos destacan la efectividad de los ciberatacantes norcoreanos en infiltrarse en sistemas globales a través de vectores de ataque no especificados.",
-    "url_imagen": "https://images.unsplash.com/photo-1585745074026-a798b375ac0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwMDQ4Mzl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.wired.com/story/a-security-pro-hacked-north-korean-hackers-he-found-theyd-breached-hundreds-of-networks-worldwide/",
-    "fuente": "Wired Security",
-    "dedup_key": "txt:a security pro hacked north korean hackers he found they d breached hundreds of networks worldwide",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1940,
-    "fecha": "2026-08-06T08:27:10Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidades en navegadores AI",
-    "resumen": "Investigaciones recientes revelan que los navegadores AI de principales proveedores siguen siendo vulnerables a ataques de inyección de comandos (prompt injection) a pesar de múltiples medidas de seguridad implementadas, lo que podría permitir a atacantes manipular la interfaz de usuario y ejecutar acciones no autorizadas. Esto plantea un riesgo significativo para la seguridad de los usuarios que interactúan con estos navegadores AI.",
-    "url_imagen": "https://images.unsplash.com/photo-1607428899307-ccc89f148912?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwMDQ4MzB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/application-security/no-perfect-fix-ai-browser-prompt-injection-flaws",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:no perfect fix for ai browser prompt injection flaws",
-    "ttps": [],
-    "iocs": {}
   }
 ]
