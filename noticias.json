@@ -1,5 +1,65 @@
 [
   {
+    "id": 4999,
+    "fecha": "2027-01-01T00:02:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "ARTEX omite guardrails de prompts y expone riesgos de control en entornos fintech",
+    "resumen": "Un experimento fintech muestra que el modelo ARTEX permite evadir restricciones basadas en prompts, obligando a los defensores a implementar límites externos rígidos para prevenir usos maliciosos. La vulnerabilidad radica en la falta de enforcement interno, lo que aumenta la superficie de ataque de agentes adversarios que explotan la generación de contenido no autorizado.",
+    "url_imagen": "https://images.unsplash.com/photo-1532522750741-628fde798c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NjE3MjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+    "fuente": "Unit 42",
+    "dedup_key": "txt:clear rules creative excuses what using artex teaches us about guardrails",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 4998,
+    "fecha": "2027-01-01T00:01:59Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CISA incorpora CVE-2026-160777 al catálogo KEV, exige remediación inmediata en agencias federales",
+    "resumen": "CISA ha añadido la vulnerabilidad de bypass de autenticación en HaloPSA (CVE-2026-160777) a su catálogo Known Exploited Vulnerabilities, confirmando explotación activa. El BOD 26-04 obliga a las agencias del gobierno federal a priorizar su parcheo y a validar compromisos previos a la mitigación.",
+    "url_imagen": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NjE3MTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "fuente": "CISA Advisories",
+    "dedup_key": "cve:cve-2026-160777",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-160777"
+      ]
+    }
+  },
+  {
+    "id": 4997,
+    "fecha": "2027-01-01T00:01:55Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Virginia declara estado de emergencia por aumento de ciberataques impulsados por IA",
+    "resumen": "El gobernador de Virginia activó medidas de emergencia ante una ola de ataques dirigidos a agencias estatales que emplean herramientas de IA para automatizar phishing y explotación de vulnerabilidades. Se prevé un refuerzo de detección basada en EDR y colaboración con el CISA.",
+    "url_imagen": "https://images.unsplash.com/photo-1611418636162-eb07ae0aa4a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NjE3MTV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:virginia declares state of emergency over escalating ai cyberattacks",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 4996,
     "fecha": "2026-12-31T23:47:01Z",
     "categoria": "Ciberseguridad",
@@ -70679,48 +70739,6 @@
         "name": "Exploitation of Remote Services"
       }
     ],
-    "iocs": {}
-  },
-  {
-    "id": 1929,
-    "fecha": "2026-08-06T02:07:06Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Creador de Ransom Cartel condenado",
-    "resumen": "El creador y administrador de la operación de ransomware Ransom Cartel, Maksim Silnikau, ha sido condenado a 16 años de prisión por su papel en ataques de ransomware contra al menos 18 empresas en todo el mundo, lo que resalta la creciente lucha contra el crimen cibernético. Los ataques de ransomware siguen siendo un vector de ataque común, afectando a diversas organizaciones y destacando la necesidad de medidas de seguridad robustas.",
-    "url_imagen": "https://images.unsplash.com/photo-1504139969750-3244f9258fce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5ODIwMjd8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/ransom-cartel-ransomware-creator-sentenced-to-16-years-in-prison/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:ransom cartel ransomware creator sentenced to 16 years in prison",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1928,
-    "fecha": "2026-08-05T22:08:20Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Telcos chinas en EE.UU",
-    "resumen": "Empresas de telecomunicaciones chinas mantienen una presencia profunda en la infraestructura de internet en EE.UU., a pesar de sus vínculos con campañas de hacking chinas anteriores, según un informe de un comité de la Cámara de Representantes, lo que plantea riesgos potenciales de seguridad cibernética. Esto sugiere que estas empresas podrían seguir siendo vectores de ataque para actividades de ciberespionaje o sabotaje.",
-    "url_imagen": "https://images.unsplash.com/photo-1596397125864-8d99cd4af8fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5Njc3MDF8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/chinese-hackers-telecoms-house",
-    "fuente": "The Record",
-    "dedup_key": "txt:chinese telcos maintain deep us presence despite salt typhoon links house committee says",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1927,
-    "fecha": "2026-08-05T22:08:15Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Amenaza CSS en buzones",
-    "resumen": "Investigadores alertan que CSS, originalmente utilizado para diseño, ahora puede ser utilizado para exfiltrar datos de webmail, aprovechando vulnerabilidades en algunos proveedores que no están preparados para contrarrestar este tipo de ataques. El impacto real incluye el riesgo de brechas de datos y la necesidad de actualizaciones de seguridad para proteger la privacidad de los usuarios.",
-    "url_imagen": "https://images.unsplash.com/photo-1772235231771-f17980e811e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODU5Njc2OTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/css-hidden-threat-lurking-inbox",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:css the hidden threat lurking in your inbox",
-    "ttps": [],
     "iocs": {}
   }
 ]
