@@ -1,5 +1,23 @@
 [
   {
+    "id": 5016,
+    "fecha": "2027-01-01T21:01:45Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Escalada de privilegios a root en LiteSpeed Web Server y OpenLiteSpeed vía lscgid (CVE-2026-163990)",
+    "resumen": "Un atacante que pueda escribir archivos .htaccess y ejecutar scripts CGI en un host virtual puede sobrescribir archivos de sistema como /etc/crontab mediante la variable LS_STDERR_LOG, logrando ejecución arbitraria de comandos como root. La vulnerabilidad afecta a LiteSpeed Enterprise < 6.3.7 y OpenLiteSpeed < 1.9.3, explotando una falta de validación en lscgid que abre el archivo como root antes de cambiar de UID.",
+    "url_imagen": "https://images.unsplash.com/photo-1573166717911-d3625658b6f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg4MzczMDV8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/545521",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-163990",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-163990"
+      ]
+    }
+  },
+  {
     "id": 5015,
     "fecha": "2027-01-01T18:01:43Z",
     "categoria": "Ciberseguridad",
@@ -70825,39 +70843,6 @@
       "url": [
         "https://unaaldia.hispasec.com",
         "https://unaaldia.hispasec.com/una-inyeccion-sql-en-oracle-se-convierte-en-ejecucion-como-system-en-windows-con-java-dentro-de-la-base-de-datos/"
-      ]
-    }
-  },
-  {
-    "id": 1948,
-    "fecha": "2026-08-06T11:17:48Z",
-    "categoria": "IA",
-    "severidad": "ALTA",
-    "titulo": "Nvidia invierte en IA fotónica",
-    "resumen": "Nvidia ha invertido 4.000 millones en tecnologías de inteligencia artificial, incluyendo la plataforma Vera Rubin y la tecnología de óptica coempaquetada (CPO), que busca mejorar la velocidad y densidad de los chips de cómputo para centros de datos de nueva generación. La CPO integra componentes fotónicos directamente en el chip de cómputo, permitiendo una mayor velocidad y eficiencia en la transmisión de datos.",
-    "url_imagen": "https://images.unsplash.com/photo-1782338937804-e6b9e0c683f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwMTUwNjh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.xataka.com/componentes/nvidia-gasto-4-000-millones-para-cambiar-paradigma-ia-acaba-activar-su-plan-para-seguir-liderando-sector",
-    "fuente": "Xataka IA",
-    "dedup_key": "txt:nvidia gastó 4 000 millones para cambiar el paradigma de la ia acaba de activar su plan para seguir liderando el sector",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "platform.instagram.com",
-        "unsplash.com",
-        "www.chaincatcher.com",
-        "www.xataka.com",
-        "xenospectrum.com"
-      ],
-      "url": [
-        "https://i.blogs.es/7fc453/china/375_142.jpeg",
-        "https://i.blogs.es/8085ff/laura-ockel-qox9ksvpqcm-unsplash/1024_2000.jpeg",
-        "https://i.blogs.es/bfd1e8/imec-ap/375_142.jpeg",
-        "https://i.blogs.es/f48a2d/fotonica/1024_682.jpeg",
-        "https://i.blogs.es/f48a2d/fotonica/500_333.jpeg",
-        "https://i.blogs.es/f48a2d/fotonica/840_560.jpeg",
-        "https://unsplash.com/es/fotos/patron-cuadrado-rosa-verde-y-azul-qOx9KsvpqcM",
-        "https://www.chaincatcher.com/en/article/2279962",
-        "https://xenospectrum.com/en/lumentum-inp-ai-optics-shortage/"
       ]
     }
   }
