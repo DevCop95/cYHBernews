@@ -1,5 +1,99 @@
 [
   {
+    "id": 5014,
+    "fecha": "2027-01-01T15:02:08Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Barracuda alerta sobre tercera vulnerabilidad ESG explotada desde noviembre",
+    "resumen": "Se detectaron aproximadamente 3.400 appliances ESG con servicios de correo expuestos a Internet, principalmente en EE. UU., China y Alemania; la cifra exacta de dispositivos vulnerables sigue sin confirmarse, lo que aumenta el riesgo de compromisos vía exploits dirigidos.",
+    "url_imagen": "https://images.unsplash.com/photo-1689608170538-7cee8b22dac0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg4MTU3Mjh8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/Cyber_Security_Channel/114136",
+    "fuente": "TG: Cyber Security Channel",
+    "dedup_key": "txt:barracuda warns of third exploited esg vulnerability since november",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 5013,
+    "fecha": "2027-01-01T15:02:07Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad NULL pointer en GNOME Evolution (CVE-2026-163878) permite crash remoto vía email HTML",
+    "resumen": "La falla en mail_part_vcard_save_clicked_cb() permite a atacantes forjar un botón “Save To Addressbook” sin atributo value, provocando un denegación de servicio al hacer clic en la vista previa del mensaje. Afecta a versiones 3.35.1-3.62.2 y puede ser explotada mediante phishing dirigido.",
+    "url_imagen": "https://images.unsplash.com/photo-1750108534790-213f65d792d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg4MTU3Mjd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/545404",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-163878",
+    "ttps": [],
+    "iocs": {
+      "cve": [
+        "CVE-2026-163878"
+      ]
+    }
+  },
+  {
+    "id": 5012,
+    "fecha": "2027-01-01T15:02:02Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Agentes IA de ProjectDiscovery inyectan código de robo de credenciales en plantillas Nuclei",
+    "resumen": "Un ejercicio interno del red team de ProjectDiscovery utilizó agentes autónomos de la plataforma Neo para comprometer su propio repositorio de Nuclei-templates, insertando código que extrae credenciales y se propaga vía plantillas de escaneo. El incidente evidencia riesgos de cadena de suministro en herramientas de detección de vulnerabilidades basadas en IA.",
+    "url_imagen": "https://images.unsplash.com/photo-1664179212804-868bef932d5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg4MTU3MjJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:projectdiscovery s own ai agents push credential stealing code into nuclei templates",
+    "ttps": [
+      {
+        "id": "T1195",
+        "name": "Supply Chain Compromise"
+      },
+      {
+        "id": "T1555",
+        "name": "Credentials from Password Stores"
+      },
+      {
+        "id": "T1059",
+        "name": "Command and Scripting Interpreter"
+      }
+    ],
+    "iocs": {}
+  },
+  {
+    "id": 5011,
+    "fecha": "2027-01-01T15:02:00Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Nuevo kit de exploits iOS “d0wnp0ur” roba cookies de sesión y secuestra cuentas en iPhone",
+    "resumen": "El kit “d0wnp0ur” se distribuye mediante sitios web comprometidos y explota vulnerabilidades en iOS 27 para extraer cookies de sesión, permitiendo a los atacantes tomar el control de cuentas en línea. Afecta a dispositivos iPhone sin parchear y requiere mitigación inmediata mediante actualizaciones y monitoreo de tráfico sospechoso.",
+    "url_imagen": "https://images.unsplash.com/photo-1608742213509-815b97c30b36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg4MTU3MjB8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:new ios exploit kit d0wnp0ur targets iphones to steal session cookies",
+    "ttps": [
+      {
+        "id": "T1189",
+        "name": "Drive-by Compromise"
+      },
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      },
+      {
+        "id": "T1539",
+        "name": "Steal Web Session Cookie"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1070.004",
+        "name": "File Deletion"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 5010,
     "fecha": "2027-01-01T12:02:03Z",
     "categoria": "Ciberseguridad",
@@ -70745,89 +70839,5 @@
     "dedup_key": "txt:dhs wants protesters signal group chats",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1946,
-    "fecha": "2026-08-06T11:17:38Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "BAJA",
-    "titulo": "Ataque SSH en 22 segundos",
-    "resumen": "Un análisis detallado de actores automatizados que utilizan SSH para comprometer sistemas en un plazo extremadamente corto, demostrando la velocidad a la que pueden establecer una persistencia maliciosa, destacando la importancia de la seguridad proactiva y la monitorización constante de los intentos de login. Los actores pueden moverse desde el login hasta la persistencia en menos de 22 segundos, lo que subraya la necesidad de implementar medidas de seguridad robustas para prevenir ataques de este tipo.",
-    "url_imagen": "https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwMTUwNTh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://isc.sans.edu/diary/rss/33220",
-    "fuente": "SANS ISC",
-    "dedup_key": "txt:22 seconds to compromise how automated ssh actors move from login to persistence before you can blink x5b guest diary x5d thu aug 6th",
-    "ttps": [
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1110",
-        "name": "Brute Force"
-      },
-      {
-        "id": "T1021",
-        "name": "Remote Services"
-      },
-      {
-        "id": "T1046",
-        "name": "Network Service Discovery"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1945,
-    "fecha": "2026-08-06T11:17:33Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Ropa adversaria engaña sistemas de reconocimiento facial",
-    "resumen": "Se están desarrollando ropa y patrones diseñados para confundir a los sistemas de reconocimiento facial, aunque su eficacia es cuestionable y puede ser considerada como \"teatro de seguridad\" sin pruebas exhaustivas. Estos productos pueden ser vistos como una forma de resistencia visible contra la vigilancia, pero no deben ser considerados como una solución segura contra el reconocimiento facial.",
-    "url_imagen": "https://images.unsplash.com/photo-1568027762272-e4da8b386fe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwMTUwNTN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.schneier.com/blog/archives/2026/08/adversarial-clothing-designed-to-fool-facial-recognition-systems.html",
-    "fuente": "Schneier on Security",
-    "dedup_key": "txt:adversarial clothing designed to fool facial recognition systems",
-    "ttps": [],
-    "iocs": {
-      "domain": [
-        "www.theguardian.com"
-      ],
-      "url": [
-        "https://www.theguardian.com/fashion/2026/jul/17/adversarial-clothing-are-garments-designed-to-confuse-facial-recognition-systems-about-to-go-mainstream"
-      ]
-    }
-  },
-  {
-    "id": 1944,
-    "fecha": "2026-08-06T11:17:28Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidades en TP-Link",
-    "resumen": "Se han identificado 15 vulnerabilidades en dispositivos TP-Link que ponen en riesgo la provisión de confianza cero, destacando los peligros inherentes a la configuración automática de dispositivos de red. Estas vulnerabilidades podrían permitir ataques de tipo zero-day, afectando la seguridad de la red.",
-    "url_imagen": "https://images.unsplash.com/photo-1581080972400-da57f10ea9cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwMTUwNDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/endpoint-security/15-tp-link-bugs-risks-zero-trust-provisioning",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:15 tp link bugs expose risks in zero trust provisioning",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1943,
-    "fecha": "2026-08-06T08:27:25Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad CVE-2026-19007",
-    "resumen": "Se ha identificado una vulnerabilidad en mf-yang openclaw-cn versión 0.2.1, que afecta la función isApprovedElevatedSender y causa un manejo de privilegios inadecuado, permitiendo ataques remotos. La explotación ha sido divulgada públicamente y puede ser utilizada por atacantes.",
-    "url_imagen": "https://images.unsplash.com/photo-1598281944140-e3673d72513c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwMDQ4NDV8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://t.me/cveNotify/238493",
-    "fuente": "TG: CVE Notify",
-    "dedup_key": "cve:cve-2026-19007",
-    "ttps": [],
-    "iocs": {
-      "cve": [
-        "CVE-2026-19007"
-      ]
-    }
   }
 ]
