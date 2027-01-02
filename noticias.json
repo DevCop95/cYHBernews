@@ -1,5 +1,32 @@
 [
   {
+    "id": 5021,
+    "fecha": "2027-01-02T06:51:36Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vercel Workflow expone tokens de webhook en versiones ≤5.6.11 permitiendo reanudar flujos",
+    "resumen": "La vulnerabilidad CVE-2027-26797 permite a un usuario autenticado con permisos de solo lectura extraer tokens bearer de webhook desde nombres de span de RunUsage, lo que le otorga capacidad de reactivar workflows pausados mediante la ruta pública del webhook. El riesgo se materializa en entornos donde la reanudación no autorizada de procesos críticos puede comprometer la integridad operativa.",
+    "url_imagen": "https://images.unsplash.com/photo-1594398985750-3b54ec074a0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg4NzI2OTd8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/545610",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2027-26797",
+    "ttps": [
+      {
+        "id": "T1552.001",
+        "name": "Credentials In Files"
+      },
+      {
+        "id": "T1078",
+        "name": "Valid Accounts"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2027-26797"
+      ]
+    }
+  },
+  {
     "id": 5020,
     "fecha": "2027-01-02T06:02:12Z",
     "categoria": "IA",
@@ -70801,20 +70828,6 @@
     "enlace_original": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-rolls-out-a-major-chatgpt-upgrade-even-if-you-dont-pay-for-it/",
     "fuente": "Bleeping Computer",
     "dedup_key": "txt:openai rolls out a major chatgpt upgrade even if you don t pay for it",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1954,
-    "fecha": "2026-08-06T23:54:08Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Aumento 81% estafas online",
-    "resumen": "Se ha registrado un aumento del 81% en las estafas por falsas tiendas online en España, lo que indica un incremento en los ataques de phishing y engaño a través de plataformas en línea, afectando la seguridad digital de los ciudadanos. Los atacantes están aprovechando la confianza en partes confiables para llevar a cabo estas estafas.",
-    "url_imagen": "https://images.unsplash.com/photo-1605360846282-023d330bad8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwNjA0NDl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://cybersecuritynews.es/espana-registra-un-aumento-del-81-en-las-estafas-por-falsas-tiendas-online/",
-    "fuente": "CyberSecurity News",
-    "dedup_key": "txt:españa registra un aumento del 81 en las estafas por falsas tiendas online",
     "ttps": [],
     "iocs": {}
   }
