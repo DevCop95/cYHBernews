@@ -1,5 +1,56 @@
 [
   {
+    "id": 5025,
+    "fecha": "2027-01-02T15:02:14Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "MEDIA",
+    "titulo": "Hackers roban más de 23 900 tokens de WhatsApp Business y envían mensajes falsos como bancos y gobiernos",
+    "resumen": "La campaña, detectada por CloudSEK, compromete credenciales de proveedores de mensajería y permite a los atacantes enviar SMS desde números verificados de entidades legítimas, facilitando spear-phishing y fraude a clientes. El vector principal es la extracción masiva de tokens de API de WhatsApp Business, sin vulnerabilidades CVE asociadas.",
+    "url_imagen": "https://images.unsplash.com/photo-1669054626218-f0b57b8ec632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg5MDIxMzR8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+    "fuente": "The Hacker News",
+    "dedup_key": "txt:hackers harvest 23 900 whatsapp business tokens to text customers as real businesses",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
+    "id": 5024,
+    "fecha": "2027-01-02T15:02:12Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Vulnerabilidad CVE-2026-163604 en Craft CMS permite inyección de SQL vía GraphQL",
+    "resumen": "La falla en Craft CMS 5.12.8 y 6.0.0-beta.6 permite que un atacante envíe consultas GraphQL no validadas que ejecutan cláusulas andWhere() con SQL sin filtrar, comprometiendo la integridad de la base de datos. El vector de ataque es una petición a /actions/graphql/api con argumentos manipulados en RelationArgumentHandler.",
+    "url_imagen": "https://images.unsplash.com/photo-1581397867212-e05b3692d16b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg5MDIxMzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/545654",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2026-163604",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-163604"
+      ]
+    }
+  },
+  {
+    "id": 5023,
+    "fecha": "2027-01-02T15:02:10Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Anthropic envía títulos de chats y ubicación móvil a Sift, violando RGPD y privacidad de usuarios",
+    "resumen": "Anthropic confirmó que su proveedor antifraude Sift recibió por error metadatos de conversaciones, títulos de chats y, en algunos casos, la ubicación del móvil, además de un informe de hardware y red del cliente. La filtración expone datos sensibles y contraviene la normativa europea de protección de datos, generando riesgos de exposición y posibles sanciones.",
+    "url_imagen": "https://images.unsplash.com/photo-1608452964553-9b4d97b2752f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg5MDIxMzF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude",
+    "fuente": "Xataka IA",
+    "dedup_key": "txt:anthropic lleva mas de dos anos enviando el titulo de tus chats con claude y hasta la ubicacion del movil a una empresa antifraude",
+    "ttps": [],
+    "iocs": {}
+  },
+  {
     "id": 5022,
     "fecha": "2027-01-02T09:01:39Z",
     "categoria": "Ciberseguridad",
@@ -70784,64 +70835,5 @@
       }
     ],
     "iocs": {}
-  },
-  {
-    "id": 1958,
-    "fecha": "2026-08-06T23:54:29Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Ataque cibernético en puertos de Carolina del Norte",
-    "resumen": "Un ataque cibernético ha afectado los sistemas de TI de North Carolina Ports, obligando a la transición a procesos manuales, con la Guardia Costera y funcionarios estatales investigando el incidente para determinar el vector de ataque y el impacto real. El ataque ha sido contenido, pero se desconoce la naturaleza exacta del ataque y si involucra malware, ransomware o técnicas de phishing.",
-    "url_imagen": "https://images.unsplash.com/photo-1562957103-b3a2f95fceaf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwNjA0NzB8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://therecord.media/cyberattack-north-carolina-ports",
-    "fuente": "The Record",
-    "dedup_key": "txt:cyberattack on north carolina ports contained as coast guard state officials investigate",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1957,
-    "fecha": "2026-08-06T23:54:24Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Brecha de coordinación",
-    "resumen": "La lucha contra el ciberdelito continúa debido a que los actores amenazantes han adaptado sus estrategias para evadir los mecanismos disuasivos, mientras que las fuerzas del orden siguen operando en silos, lo que permite a los atacantes mantener una ventaja en la ciberseguridad. Esto se debe a la falta de coordinación efectiva entre las agencias de seguridad y la necesidad de una respuesta más integrada para combatir el ciberdelito.",
-    "url_imagen": "https://images.unsplash.com/photo-1666615435088-4865bf5ed3fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwNjA0NjR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cyberattacks-data-breaches/coordination-gap-attackers-outpacing-law-enforcement",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:the coordination gap how attackers are outpacing law enforcement",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1956,
-    "fecha": "2026-08-06T23:54:19Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad Zapscape en KVM",
-    "resumen": "Se ha descubierto una nueva vulnerabilidad en el kernel de Linux, conocida como Zapscape, que permite a un atacante con privilegios de kernel dentro de una máquina virtual (VM) L1 escapar de la isolación KVM y ejecutar código en el host, afectando la unidad de gestión de memoria (MMU) de sombra de KVM/x86. La vulnerabilidad, trackeada como CVE-2026-64561, puede ser explotada cuando la virtualización anidada está expuesta a invitados no confiables.",
-    "url_imagen": "https://images.unsplash.com/photo-1669279857939-1f7762f85c64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwNjA0NTl8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://thehackernews.com/2026/08/new-zapscape-kvm-flaw-could-let.html",
-    "fuente": "The Hacker News",
-    "dedup_key": "cve:cve-2026-64561",
-    "ttps": [
-      {
-        "id": "T1499",
-        "name": "Endpoint Denial of Service"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1496",
-        "name": "Resource Hijacking"
-      }
-    ],
-    "iocs": {
-      "cve": [
-        "CVE-2026-64561"
-      ]
-    }
   }
 ]
