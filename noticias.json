@@ -1,5 +1,40 @@
 [
   {
+    "id": 5017,
+    "fecha": "2027-01-02T00:02:01Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "ALTA",
+    "titulo": "Sitio fraudulento se hace pasar por empresa de software y distribuye malware a usuarios",
+    "resumen": "Un dominio recién registrado imita la marca de una conocida compañía de software para alojar instaladores infectados con ransomware y troyanos, explotando técnicas de phishing y descarga drive-by. El ataque apunta a clientes corporativos y usuarios finales, incrementando el riesgo de compromiso de credenciales y datos sensibles.",
+    "url_imagen": "https://images.unsplash.com/photo-1592609930961-219235eded71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg4NDgxMjF8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://isc.sans.edu/diary/rss/33666",
+    "fuente": "SANS ISC",
+    "dedup_key": "txt:another site impersonating a legitimate software company to distribute malware fri jan 1st",
+    "ttps": [
+      {
+        "id": "T1566",
+        "name": "Phishing"
+      },
+      {
+        "id": "T1566.002",
+        "name": "Spearphishing Link"
+      },
+      {
+        "id": "T1189",
+        "name": "Drive-by Compromise"
+      },
+      {
+        "id": "T1204.002",
+        "name": "Malicious File"
+      },
+      {
+        "id": "T1059.001",
+        "name": "PowerShell"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 5016,
     "fecha": "2027-01-01T21:01:45Z",
     "categoria": "Ciberseguridad",
@@ -70802,48 +70837,5 @@
     "dedup_key": "txt:the most dangerous ai hacking techniques still have humans in the loop",
     "ttps": [],
     "iocs": {}
-  },
-  {
-    "id": 1949,
-    "fecha": "2026-08-06T13:54:27Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Inyección SQL en Oracle",
-    "resumen": "Una cadena de intrusión observada en ataques reales muestra cómo una inyección SQL en Oracle Database puede terminar en ejecución de comandos en Windows con privilegios de SYSTEM, aprovechando la capacidad de Oracle para cargar y compilar Java dentro del motor de la base de datos. Esto amplía la superficie de ataque y permite a los atacantes ejecutar comandos con altos privilegios en el sistema operativo.",
-    "url_imagen": "https://images.unsplash.com/photo-1719253481072-5579e62d0a3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwMjQ0Njh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://unaaldia.hispasec.com/una-inyeccion-sql-en-oracle-se-convierte-en-ejecucion-como-system-en-windows-con-java-dentro-de-la-base-de-datos/?utm_source=rss&utm_medium=rss&utm_campaign=una-inyeccion-sql-en-oracle-se-convierte-en-ejecucion-como-system-en-windows-con-java-dentro-de-la-base-de-datos",
-    "fuente": "Una al Día (Hispasec)",
-    "dedup_key": "txt:una inyección sql en oracle se convierte en ejecución como system en windows con java dentro de la base de datos",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1068",
-        "name": "Exploitation for Privilege Escalation"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      },
-      {
-        "id": "T1210",
-        "name": "Exploitation of Remote Services"
-      }
-    ],
-    "iocs": {
-      "domain": [
-        "unaaldia.hispasec.com"
-      ],
-      "url": [
-        "https://unaaldia.hispasec.com",
-        "https://unaaldia.hispasec.com/una-inyeccion-sql-en-oracle-se-convierte-en-ejecucion-como-system-en-windows-con-java-dentro-de-la-base-de-datos/"
-      ]
-    }
   }
 ]
