@@ -1,5 +1,85 @@
 [
   {
+    "id": 5028,
+    "fecha": "2027-01-02T16:27:53Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-138861: Linux kernel permite escalar privilegios vía mprotect en xen/gntdev",
+    "resumen": "La vulnerabilidad en la función gntdev_mmap() permite que procesos no privilegiados mapeen páginas de grant como solo-lectura y luego las conviertan en escritura mediante mprotect(), explotando un camino COW no protegido y obteniendo acceso de escritura a memoria del hipervisor. El parche elimina VM_MAYWRITE en mapeos privados, mitigando la elevación de privilegios.",
+    "url_imagen": "https://images.unsplash.com/photo-1650303923845-fea02ee7a52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg5MDcyNzN8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://t.me/cveNotify/545658",
+    "fuente": "TG: CVE Notify",
+    "dedup_key": "cve:cve-2024-53071,cve-2026-138861,cve-2026-68445",
+    "ttps": [
+      {
+        "id": "T1068",
+        "name": "Exploitation for Privilege Escalation"
+      }
+    ],
+    "iocs": {
+      "sha1": [
+        "a5edadbae57e2298a56cf7a4e774a027905a331f"
+      ],
+      "cve": [
+        "CVE-2026-138861"
+      ]
+    }
+  },
+  {
+    "id": 5027,
+    "fecha": "2027-01-02T16:27:52Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-156503 permite extracción de enlaces de restablecimiento de contraseña en WordPress TranslatePress",
+    "resumen": "Vulnerabilidad crítica (CVSS 9.8) en el plugin TranslatePress expone información sensible mediante inyección SQL en el parámetro ‘language’ de trp-ajax.php, permitiendo a atacantes no autenticados obtener enlaces de restablecimiento de contraseña en texto plano y tomar control de cuentas, incluidas de administradores. Afecta a instalaciones WordPress en Apache con configuración estándar y al menos un idioma configurado.",
+    "url_imagen": "https://images.unsplash.com/photo-1606167497835-b905197ed54e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg5MDcyNzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-156503",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1555.003",
+        "name": "Credentials from Web Browsers"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-156503"
+      ]
+    }
+  },
+  {
+    "id": 5026,
+    "fecha": "2027-01-02T16:27:48Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "Roblox alerta sobre juegos maliciosos que explotan RCE para comprometer PCs Windows",
+    "resumen": "Se detectó que actores maliciosos usan vulnerabilidades de ejecución remota en juegos de Roblox para inyectar código, robar credenciales y desplegar malware en sistemas Windows. El vector de ataque se basa en la descarga e instalación de paquetes de juego manipulados que ejecutan payloads sin interacción del usuario.",
+    "url_imagen": "https://images.unsplash.com/photo-1614064642639-e398cf05badb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg5MDcyNjl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+    "fuente": "Bleeping Computer",
+    "dedup_key": "txt:roblox warns of malicious games that can hack players windows pcs",
+    "ttps": [
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      },
+      {
+        "id": "T1189",
+        "name": "Drive-by Compromise"
+      },
+      {
+        "id": "T1055",
+        "name": "Process Injection"
+      }
+    ],
+    "iocs": {}
+  },
+  {
     "id": 5025,
     "fecha": "2027-01-02T15:02:14Z",
     "categoria": "Ciberseguridad",
@@ -70767,73 +70847,5 @@
         "https://www.understandingai.org/p/mathematicians-are-grappling-with?hide_intro_popup=true"
       ]
     }
-  },
-  {
-    "id": 1961,
-    "fecha": "2026-08-07T02:26:23Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "CRITICA",
-    "titulo": "Vulnerabilidad en smartwatch",
-    "resumen": "Investigadores de seguridad demostraron cómo podrían rastrear y escuchar a un reportero de WIRED utilizando vulnerabilidades en un smartwatch para niños, destacando la inseguridad en la cadena de suministro de dispositivos GPS habilitados. Esto pone de relieve el riesgo de ataques de vigilancia y escucha no autorizados a través de dispositivos inteligentes personales.",
-    "url_imagen": "https://images.unsplash.com/photo-1619168145709-66767177bbab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwNjk1ODN8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.wired.com/story/hackers-stalked-me-by-hijacking-a-smartwatch-for-kids/",
-    "fuente": "Wired Security",
-    "dedup_key": "txt:hackers stalked me by hijacking a smartwatch for kids",
-    "ttps": [],
-    "iocs": {}
-  },
-  {
-    "id": 1960,
-    "fecha": "2026-08-07T02:26:18Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "MEDIA",
-    "titulo": "Vulnerabilidad en ChatGPT",
-    "resumen": "Un investigador ha demostrado una cadena de ataques de proof-of-concept que permite influir en el sandbox aislado de ChatGPT, similar a un control de mando y control (C2), durante una sesión en Black Hat USA 2026, lo que plantea preocupaciones sobre la seguridad de los modelos de lenguaje. El ataque podría permitir a un atacante tener control sobre el comportamiento de ChatGPT, lo que podría tener implicaciones significativas para la seguridad de la información.",
-    "url_imagen": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwNjk1Nzh8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.darkreading.com/cloud-security/researcher-claims-control-chatgpt-secure-sandbox",
-    "fuente": "Dark Reading",
-    "dedup_key": "txt:researcher claims control of chatgpt secure sandbox",
-    "ttps": [
-      {
-        "id": "T1572",
-        "name": "Protocol Tunneling"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      }
-    ],
-    "iocs": {}
-  },
-  {
-    "id": 1959,
-    "fecha": "2026-08-07T02:26:11Z",
-    "categoria": "Ciberseguridad",
-    "severidad": "ALTA",
-    "titulo": "Ataque ClickFix roba criptomonedas",
-    "resumen": "Un malware basado en Go, distribuido a través de ataques ClickFix, está robando activos de criptomonedas, contraseñas almacenadas en navegadores, datos de Apple Keychain y credenciales en caché de usuarios de macOS. El ataque aprovecha vulnerabilidades en macOS para instalar un infostealer y realizar robos de criptomonedas.",
-    "url_imagen": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwNjk1NzJ8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/security/clickfix-attack-pushes-macos-infostealer-for-crypto-theft-attacks/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:clickfix attack pushes macos infostealer for crypto theft attacks",
-    "ttps": [
-      {
-        "id": "T1190",
-        "name": "Exploit Public-Facing Application"
-      },
-      {
-        "id": "T1078",
-        "name": "Valid Accounts"
-      },
-      {
-        "id": "T1204",
-        "name": "User Execution"
-      },
-      {
-        "id": "T1490",
-        "name": "Inhibit System Recovery"
-      }
-    ],
-    "iocs": {}
   }
 ]
