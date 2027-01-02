@@ -1,5 +1,32 @@
 [
   {
+    "id": 5022,
+    "fecha": "2027-01-02T09:01:39Z",
+    "categoria": "Ciberseguridad",
+    "severidad": "CRITICA",
+    "titulo": "CVE-2026-160013 permite Remote Code Inclusion en Contest Gallery versión <35.0.3 con CVSS 9.9",
+    "resumen": "Vulnerabilidad de control inadecuado de generación de código permite inyección remota y ejecución arbitraria en el plugin Contest Gallery de WordPress; el atacante solo necesita enviar una petición manipulada al endpoint vulnerable.",
+    "url_imagen": "https://images.unsplash.com/photo-1740560051546-bdcc3ee72def?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg4ODA0OTl8&ixlib=rb-4.1.0&q=80&w=1080",
+    "enlace_original": "https://nvd.nist.gov/vuln/detail/CVE-2026-160013",
+    "fuente": "NVD (NIST)",
+    "dedup_key": "cve:cve-2026-160013",
+    "ttps": [
+      {
+        "id": "T1190",
+        "name": "Exploit Public-Facing Application"
+      },
+      {
+        "id": "T1203",
+        "name": "Exploitation for Client Execution"
+      }
+    ],
+    "iocs": {
+      "cve": [
+        "CVE-2026-160013"
+      ]
+    }
+  },
+  {
     "id": 5021,
     "fecha": "2027-01-02T06:51:36Z",
     "categoria": "Ciberseguridad",
@@ -70816,19 +70843,5 @@
         "CVE-2026-64561"
       ]
     }
-  },
-  {
-    "id": 1955,
-    "fecha": "2026-08-06T23:54:14Z",
-    "categoria": "IA",
-    "severidad": "MEDIA",
-    "titulo": "Actualización de ChatGPT",
-    "resumen": "OpenAI lanza una versión más confiable de ChatGPT, GPT-5.6 Sol, para usuarios Plus y Pro, mientras que los usuarios gratuitos obtienen chats de texto ilimitados con GPT-5.6 Luna, mejorando la experiencia del modelo de lenguaje. Esto puede tener un impacto en la ciberseguridad al potencialmente aumentar la efectividad de ataques de phishing o ingeniería social que utilicen la IA para generar contenido persuasivo.",
-    "url_imagen": "https://images.unsplash.com/photo-1782330389517-e414cbea868c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NDA0MzZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODYwNjA0NTR8&ixlib=rb-4.1.0&q=80&w=1080",
-    "enlace_original": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-rolls-out-a-major-chatgpt-upgrade-even-if-you-dont-pay-for-it/",
-    "fuente": "Bleeping Computer",
-    "dedup_key": "txt:openai rolls out a major chatgpt upgrade even if you don t pay for it",
-    "ttps": [],
-    "iocs": {}
   }
 ]
